@@ -1,0 +1,453 @@
+{
+ "voice": "pt-BR-FranciscaNeural",
+ "scenes": [
+  {
+   "say": "Olá! Este é o tutorial da sua parceria, a ferramenta Faça agora do Aprofundamento sete A. No fim, você sai com a página sete A do seu Dossiê, irmã da página sete.",
+   "actions": [
+    {
+     "card": {
+      "t": "Aprofundamento 7A · Parcerias com a Zion",
+      "s": "Quem entra com o quê, e a área continua sua"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Vamos acompanhar a Marina pelo botão de exemplo. São dados fictícios: o aviso fica no alto de cada tela. Ela tem um terreno e ainda não hospeda ninguém. E o aviso jurídico lembra: o modelo de cada caso é definido com advogado e contador.",
+   "restore": {
+    "url": "http://localhost:8790/trilha1/pilar7a/",
+    "key": "zion-t1-pilar7a",
+    "value": ""
+   },
+   "actions": [
+    {
+     "eval": "localStorage.clear()",
+     "wait": 100
+    },
+    {
+     "goto": "http://localhost:8790/trilha1/pilar7a/"
+    },
+    {
+     "show": "h1",
+     "wait": 1000
+    },
+    {
+     "click": "#ver-exemplo",
+     "wait": 1200
+    },
+    {
+     "show": ".faixa-ex",
+     "wait": 1800
+    },
+    {
+     "text": "Tenho um terreno e ainda não hospedo ninguém",
+     "sel": "label.op",
+     "wait": 1800
+    },
+    {
+     "show": ".juridico",
+     "wait": 2200
+    }
+   ]
+  },
+  {
+   "say": "De onde ela parte: a seis B deu Redesenhar, com investimento de oitocentos e quarenta e quatro mil, seiscentos e cinquenta e cinco reais. Na página sete, ela escreveu que não precisa de sócio. A frase da lição: o dinheiro muda de quem é o risco. Não muda a conta.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": ".lidos",
+     "wait": 1300
+    },
+    {
+     "show": "#r-veredito6b",
+     "wait": 1300
+    },
+    {
+     "show": "#f-investimento",
+     "wait": 1800
+    },
+    {
+     "show": "#r-decisao7",
+     "wait": 1200
+    },
+    {
+     "show": "#r-socio7",
+     "wait": 1500
+    },
+    {
+     "text": "A frase da lição",
+     "sel": "h3",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "say": "O alinhamento começa pelo que ela quer resolver: ver a terra produzindo e deixar para os filhos. A área continuar dela é condição. E ela quer acompanhar, sem operar todo dia.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#fs-querResolver",
+     "wait": 1300
+    },
+    {
+     "text": "Ver a terra produzindo",
+     "sel": "label.op",
+     "wait": 1100
+    },
+    {
+     "text": "Deixar para os filhos",
+     "sel": "label.op",
+     "wait": 1100
+    },
+    {
+     "text": "«A área continua minha» é condição",
+     "sel": "label.op",
+     "wait": 1600
+    },
+    {
+     "text": "Quero acompanhar sem operar todo dia",
+     "sel": "label.op",
+     "wait": 1600
+    }
+   ]
+  },
+  {
+   "say": "As três modalidades. Na um, a Zion é parceira: a Marina entra com a área e a infraestrutura, a Zion com as cabanas, a marca e as reservas. Na dois, investidor, Zion e Marina. Na três, ela e um investidor, e a Zion não é sócia.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#mod-1",
+     "wait": 3200
+    },
+    {
+     "show": "#mod-2",
+     "wait": 2000
+    },
+    {
+     "show": "#mod-3",
+     "wait": 2600
+    }
+   ]
+  },
+  {
+   "say": "As três encaixam com condição, e a condição comum é a conta. A ficha não escolhe por ela: a Marina escolhe a um, deixa a três de alternativa e escreve o motivo.",
+   "actions": [
+    {
+     "show": "#enc-1",
+     "wait": 1500
+    },
+    {
+     "show": "#enc-2",
+     "wait": 1100
+    },
+    {
+     "show": "#enc-3",
+     "wait": 1300
+    },
+    {
+     "show": "#fs-preferida",
+     "wait": 1500
+    },
+    {
+     "show": "#fs-alternativa",
+     "wait": 1100
+    },
+    {
+     "show": "#f-motivo",
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "say": "O quadro de quem entra com o quê: a modalidade sugere só os lados; os valores vêm da seis A dela. A área fica fora da conta. E a linha das cabanas é a cotação fictícia da seis A, não o valor que a Zion põe.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#sugerir",
+     "wait": 1500
+    },
+    {
+     "show": "#it-1",
+     "wait": 1800
+    },
+    {
+     "show": "#it-2",
+     "wait": 1500
+    },
+    {
+     "show": "#it-7",
+     "wait": 1500
+    },
+    {
+     "show": "#rot-cabanas",
+     "wait": 2200
+    }
+   ]
+  },
+  {
+   "say": "As somas: do lado dela, cento e setenta e nove mil e duzentos reais; da Zion, trezentos e vinte e um mil e setecentos; a definir, trezentos e quarenta e três mil, setecentos e cinquenta e cinco. Batem com a seis A e a seis B. Somar mostra o tamanho, não a divisão.",
+   "actions": [
+    {
+     "show": "#soma-voce",
+     "wait": 2200
+    },
+    {
+     "show": "#soma-zion",
+     "wait": 2000
+    },
+    {
+     "show": "#soma-a_definir",
+     "wait": 2400
+    },
+    {
+     "show": "#conferencia",
+     "wait": 2000
+    },
+    {
+     "show": "#leitura-ad",
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "say": "Quem opera? Depende do caso: a Marina leva as duas possibilidades, a pessoa local dela ou um gerente local formado pela Zion.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#fs-opera",
+     "wait": 1500
+    },
+    {
+     "text": "Depende do caso",
+     "sel": "label.op",
+     "wait": 2000
+    },
+    {
+     "show": "#item16",
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "say": "A ficha explica a SCP e a SPE em uma frase, e não recomenda nenhuma. Como a área entra? A Marina marca não sei, e vira pergunta ao advogado. O modelo jurídico é definido com advogado e contador.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#scp",
+     "wait": 1500
+    },
+    {
+     "show": "#spe",
+     "wait": 1500
+    },
+    {
+     "show": "#fs-areaEntra",
+     "wait": 1600
+    },
+    {
+     "show": "#alerta-area",
+     "wait": 1600
+    },
+    {
+     "show": "#fs-querEscrito",
+     "wait": 1600
+    }
+   ]
+  },
+  {
+   "say": "Para a análise, ela já tem a matrícula e o CAR, com data. Faltam a zona confirmada, a consulta prévia e as certidões, cada um com prazo. Cinco ela tem, cinco faltam.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#doc-1",
+     "wait": 1300
+    },
+    {
+     "show": "#doc-2",
+     "wait": 1000
+    },
+    {
+     "show": "#doc-3",
+     "wait": 1300
+    },
+    {
+     "show": "#doc-4",
+     "wait": 1000
+    },
+    {
+     "show": "#doc-9",
+     "wait": 1200
+    },
+    {
+     "show": "#doc-conta",
+     "wait": 1800
+    }
+   ]
+  },
+  {
+   "say": "As perguntas certas, antes de falar de valor: para a Zion, como a da conta em Redesenhar; para o advogado, qual instrumento mantém a área na matrícula dela.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "text": "Para o alinhamento com a Zion",
+     "sel": "h2",
+     "wait": 1200
+    },
+    {
+     "show": "#auto-zion",
+     "wait": 2000
+    },
+    {
+     "text": "Para o advogado",
+     "sel": "h2",
+     "wait": 1100
+    },
+    {
+     "show": "#auto-adv",
+     "wait": 2000
+    },
+    {
+     "show": "#contagem",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "say": "O próximo passo é o cadastro no banco de áreas da Zion. A Marina vai fazer até vinte e oito de dezembro de dois mil e vinte e seis. Não é garantia de investimento nem de sociedade: a Zion avalia cada caso.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#etapas",
+     "wait": 1800
+    },
+    {
+     "text": "Vou fazer",
+     "sel": "label.op",
+     "wait": 1300
+    },
+    {
+     "show": "#f-dataPlanejada",
+     "wait": 1500
+    },
+    {
+     "show": "#texto-cadastro",
+     "wait": 1600
+    },
+    {
+     "show": "#link-cadastro",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "say": "O resultado vem em cinco partes. O primeiro alerta: uma parceria não conserta uma conta que não fecha. A ação de trinta dias é cadastrar o terreno com o Dossiê e a página sete A, levando os redesenhos da seis B.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 1100
+    },
+    {
+     "text": "1 · Resultado",
+     "sel": "h2",
+     "wait": 900
+    },
+    {
+     "show": "#res-mod-1",
+     "wait": 1300
+    },
+    {
+     "text": "3 · Atenção",
+     "sel": "h2",
+     "wait": 800
+    },
+    {
+     "show": "#p-atencao [data-id='T1']",
+     "wait": 1800
+    },
+    {
+     "show": "#p-atencao [data-id='S1']",
+     "wait": 1500
+    },
+    {
+     "show": "#p-atencao [data-id='A1']",
+     "wait": 1300
+    },
+    {
+     "show": "#r-acao",
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "say": "Aqui fica o botão para baixar a página sete A em PDF; salve na pasta Meu Dossiê. Nada se assina antes do advogado. A Zion avalia cada caso, e o modelo jurídico é definido com advogado e contador.",
+   "actions": [
+    {
+     "click": "#avancar",
+     "wait": 900
+    },
+    {
+     "show": "#f-acao30",
+     "wait": 1300
+    },
+    {
+     "show": "#f-prazo",
+     "wait": 1000
+    },
+    {
+     "show": "#criterio",
+     "wait": 1500
+    },
+    {
+     "show": "#pdf",
+     "wait": 2000
+    },
+    {
+     "show": "#lembrete",
+     "wait": 1600
+    },
+    {
+     "show": "#proxima",
+     "wait": 1600
+    }
+   ]
+  },
+  {
+   "say": "Agora é a sua vez: faça a primeira versão com o que você tem hoje. Depois, cadastre o seu terreno no banco de áreas da Zion e leve as suas perguntas ao advogado. Até a próxima.",
+   "actions": [
+    {
+     "card": {
+      "t": "Próximo passo: cadastre o terreno no banco de áreas da Zion e leve as perguntas ao advogado.",
+      "s": "Club Zion Collection · Trilha de Desenvolvimento"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faça agora · A sua parceria</title>
+<meta name="description" content="Faça agora do Aprofundamento 7A do Pilar 7: A sua parceria. As três modalidades com que a Zion trabalha, em qual o seu caso se encaixa, o quadro de quem entra com o quê, o que levar para a análise e as perguntas do alinhamento e do advogado, para baixar a página 7A do seu Dossiê de Desenvolvimento em PDF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<style>
+:root{
+  --verde:#16261C; --verde-2:#22382A; --creme:#F5F1E8; --creme-2:#EBE4D4; --dourado:#E0BE5E;
+  --dourado-escuro:#7A5E12; --texto:#16261C; --texto-2:#46564B; --linha:#D6CDB8; --branco:#FFFDF8;
+  --critico:#9B2C1F; --critico-bg:#F8E3DE; --atencao:#7A5300; --atencao-bg:#FBEFD2; --ok:#1F5A33; --ok-bg:#E1EFE3;
+  --raio:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--texto);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+p{margin:0 0 .8em}
+a{color:var(--verde)}
+.topo{background:var(--verde);color:var(--creme);padding:14px 16px;border-bottom:3px solid var(--dourado)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.marca{font-family:"Playfair Display",Georgia,serif;font-size:1.05rem;letter-spacing:.02em}
+.marca a{color:inherit;text-decoration:none}
+.marca b{color:var(--dourado);font-weight:600}
+.etiqueta{font-size:.78rem;opacity:.85;text-align:right}
+.wrap{max-width:720px;margin:0 auto}
+main{padding:20px 14px 32px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:20px 14px;box-shadow:0 1px 0 rgba(22,38,28,.04)}
+.eyebrow{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dourado-escuro);font-weight:600;margin-bottom:6px}
+.lead{font-size:1.05rem;color:var(--texto-2)}
+.tres{display:grid;gap:10px;margin:18px 0}
+.tres div{background:var(--creme);border-left:4px solid var(--dourado);border-radius:8px;padding:10px 12px}
+.tres b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--verde)}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text],input[type=date],select,textarea{width:100%;font:inherit;color:var(--texto);background:#fff;border:1.5px solid #B9AE95;border-radius:10px;padding:10px 12px;min-height:46px}
+textarea{min-height:80px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--dourado);outline-offset:1px;border-color:var(--verde)}
+.campo-num{display:flex;align-items:stretch;gap:6px}
+.campo-num input{flex:1;min-width:0;font-weight:600}
+.campo-num.grande input{font-size:1.25rem}
+.campo-num .un{display:flex;align-items:center;padding:0 10px;background:var(--creme-2);border-radius:10px;font-weight:600;white-space:nowrap;font-size:.9rem}
+.btn{appearance:none;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer;min-height:48px;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn-p{background:var(--verde);color:var(--creme)}
+.btn-p:hover{background:var(--verde-2)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn-s{background:transparent;color:var(--verde);border:1.5px solid var(--verde)}
+.btn-ouro{background:var(--dourado);color:var(--verde)}
+.btn-ns{background:#fff;color:var(--verde);border:1.5px dashed var(--verde);border-radius:10px;width:100%;margin-top:8px;min-height:44px}
+.btn-ns[aria-pressed=true]{background:var(--verde);color:var(--creme);border-style:solid}
+.btn-ex{background:#FFF7E6;color:var(--verde);border:1.5px solid #E7C980;border-radius:10px;width:100%;margin-top:10px}
+.btn-mini{min-height:40px;padding:8px 14px;font-size:.9rem}
+.nav{display:flex;gap:10px;justify-content:space-between;margin-top:22px}
+.nav .btn{flex:1}
+.progresso{margin:0 0 16px}
+.progresso .txt{display:flex;justify-content:space-between;font-size:.85rem;color:var(--texto-2);margin-bottom:6px}
+.barra{height:8px;background:var(--creme-2);border-radius:99px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--verde);border-radius:99px;transition:width .25s}
+.pergunta{font-size:1.35rem}
+.explica{color:var(--texto-2);margin-top:-2px}
+.caixa{border-radius:12px;padding:12px 14px;margin-top:14px;font-size:.95rem;overflow-wrap:anywhere}
+.caixa h3{font-family:Inter,system-ui,sans-serif;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;margin:0 0 6px}
+.caixa p:last-child,.caixa ul:last-child{margin-bottom:0}
+.caixa ul{padding-left:20px;margin:0 0 .6em}
+.porque{background:var(--creme);border:1px solid var(--linha)}
+.onde{background:#EEF3EC;border:1px solid #C9D8C6}
+.exemplo{background:#fff;border:1px dashed var(--dourado-escuro);font-size:.9rem}
+.exemplo h3{color:var(--dourado-escuro)}
+.faixa-ex{background:var(--dourado);color:var(--verde);border-radius:10px;padding:8px 12px;font-size:.85rem;font-weight:700;margin-bottom:12px}
+.veio{background:#FFF7E6;border:1px solid #E7C980;border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.88rem}
+.opcoes{display:grid;gap:8px;margin-top:6px}
+.op{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1.5px solid #B9AE95;border-radius:10px;padding:11px 12px;cursor:pointer;font-weight:500;margin:0}
+.op input{margin-top:3px;width:20px;height:20px;accent-color:var(--verde);flex:none}
+.op:has(input:checked){border-color:var(--verde);background:#F1F5EF}
+fieldset{border:0;padding:0;margin:14px 0 0;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:6px}
+.erro{color:var(--critico);font-size:.9rem;margin-top:8px;min-height:1.2em}
+.falta{color:var(--texto-2);font-size:.88rem;margin-top:10px;min-height:1.2em}
+section.bloco{margin-top:22px}
+.bloco h2{font-size:1.25rem;border-bottom:2px solid var(--dourado);padding-bottom:6px}
+.numeros{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.num{background:var(--verde);color:var(--creme);border-radius:12px;padding:10px;min-width:0}
+.num.largo{grid-column:1/-1}
+.num small{display:block;font-size:.72rem;opacity:.85;line-height:1.3}
+.num strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.15rem;color:var(--dourado);line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.alerta{border-radius:10px;padding:10px 12px;margin:8px 0;font-size:.93rem;border-left:5px solid;overflow-wrap:anywhere}
+.alerta b{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+.alerta small{display:block;opacity:.75;margin-top:4px;font-size:.75rem}
+.a-bloqueia,.a-critico{background:var(--critico-bg);border-color:var(--critico);color:#4A140D}
+.a-ns{background:var(--atencao-bg);border-color:var(--atencao);color:#3F2B00}
+.a-atencao{background:#FFF7E6;border-color:#B98A1C;color:#3F2B00}
+.a-info{background:#EEF3EC;border-color:var(--ok);color:#173F25}
+table{width:100%;border-collapse:collapse;font-size:.88rem;table-layout:fixed}
+th,td{text-align:left;padding:7px 4px;border-bottom:1px solid var(--linha);vertical-align:top;overflow-wrap:anywhere}
+th{font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:var(--texto-2)}
+td.v,th.v{text-align:right}
+td small{display:block;color:var(--texto-2);font-size:.75rem}
+tr.tot td{font-weight:700;border-top:2px solid var(--verde)}
+tr.parte td{color:var(--texto-2);font-style:italic}
+.dica{font-size:.85rem;color:var(--texto-2)}
+.retomar{background:#EEF3EC;border:1px solid #C9D8C6;border-radius:12px;padding:12px 14px;margin:14px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.aviso{font-size:.85rem;color:var(--texto-2);border-top:1px solid var(--linha);margin-top:18px;padding-top:12px}
+/* linhas dos blocos */
+.lin{border:1.5px solid var(--linha);border-radius:12px;padding:10px 10px 8px;margin-top:12px;background:#fff}
+.lin.na{opacity:.7;background:#FAF7F0}
+.lin-cab{display:flex;gap:6px;align-items:center}
+.lin-cab input{flex:1;min-width:0;font-weight:600}
+.lin-x{flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--linha);background:#fff;color:var(--critico);font-size:1.2rem;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #B9AE95;border-radius:99px;padding:6px 10px;font-size:.82rem;font-weight:600;margin:0;cursor:pointer;background:#fff}
+.chip input{accent-color:var(--verde);margin:0}
+.chip:has(input:checked){border-color:var(--verde);background:var(--verde);color:var(--creme)}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+.grade .inteiro{grid-column:1/-1}
+.lin label{font-size:.8rem;margin:8px 0 3px;font-weight:600;color:var(--texto-2)}
+.lin .check{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:.85rem;color:var(--texto);margin-top:8px}
+.lin .check input{width:20px;height:20px;flex:none;accent-color:var(--verde)}
+.lin-tot{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:.9rem;border-top:1px dashed var(--linha);padding-top:6px}
+.lin-tot b{white-space:nowrap}
+.lin-err{color:var(--critico);font-size:.82rem}
+.lin details{margin-top:6px;font-size:.85rem}
+.lin summary{cursor:pointer;color:var(--texto-2);min-height:32px;display:flex;align-items:center}
+.total-bloco{position:sticky;bottom:0;z-index:2;background:var(--verde);color:var(--creme);border-radius:12px;padding:10px 12px;margin-top:14px;display:flex;justify-content:space-between;gap:10px;align-items:center;box-shadow:0 -4px 10px rgba(22,38,28,.15)}
+.total-bloco b{color:var(--dourado);font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;white-space:nowrap}
+.check-lg{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin-top:14px;background:#fff;border:1.5px solid #B9AE95;border-radius:10px;padding:11px 12px}
+.check-lg input{width:20px;height:20px;flex:none;accent-color:var(--verde);margin-top:2px}
+.regua{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:10px 0}
+.regua span{text-align:center;font-size:.78rem;font-weight:700;padding:8px 2px;border-radius:8px;background:var(--creme-2);color:var(--texto-2)}
+.regua span.on{background:var(--verde);color:var(--dourado)}
+.regua span.diag{outline:2px dashed var(--dourado-escuro);outline-offset:-3px}
+.crit{list-style:none;padding:0;margin:8px 0}
+.crit li{padding:6px 0 6px 30px;position:relative;border-bottom:1px solid var(--linha);font-size:.92rem}
+.crit li::before{content:"";position:absolute;left:4px;top:9px;width:16px;height:16px;border-radius:50%;background:var(--critico-bg);border:2px solid var(--critico)}
+.crit li.ok::before{background:var(--ok);border-color:var(--ok)}
+.selo{display:flex;gap:12px;align-items:center;background:var(--verde);color:var(--creme);border:2px solid var(--dourado);border-radius:14px;padding:14px;margin-top:14px}
+.selo .med{flex:none;width:56px;height:56px;border-radius:50%;background:var(--dourado);color:var(--verde);display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.1rem}
+.selo b{font-family:"Playfair Display",Georgia,serif;font-size:1.15rem;color:var(--dourado);display:block}
+.acoes{display:grid;gap:10px;margin-top:18px}
+.kv{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--linha);padding:6px 0;font-size:.9rem}
+.kv span:last-child{font-weight:600;text-align:right;white-space:nowrap}
+.rodape{font-size:.8rem;color:var(--texto-2);text-align:center;padding:18px 16px 28px;border-top:1px solid var(--linha);margin-top:10px}
+.ref{background:#F3EEE2;border:1px solid var(--linha);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.85rem;color:var(--texto-2)}
+.duas{display:grid;gap:8px;margin:12px 0}
+.duas div{background:#fff;border:1px solid var(--linha);border-radius:10px;padding:10px 12px;font-size:.9rem}
+.passos{padding-left:20px;margin:6px 0}
+.passos li{margin-bottom:6px;font-size:.92rem}
+.num.ok strong{color:#B9E3C2}
+.num.ruim{background:var(--critico)}
+.num.ruim strong{color:#FFE1D9}
+@media (min-width:720px){
+  main{padding:36px 16px 48px}
+  .card{padding:30px 32px}
+  .pergunta{font-size:1.65rem}
+  .tres{grid-template-columns:1fr 1fr 1fr}
+  .numeros{grid-template-columns:repeat(3,1fr)}
+  .num.largo{grid-column:auto}
+  .acoes{grid-template-columns:1fr 1fr}
+  .grade{grid-template-columns:repeat(3,1fr)}
+}
+@media print{.topo,.nav,.acoes{display:none}}
+/* ficha 7A: acréscimos ao molde da 6B */
+.rotulo{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--creme-2);color:var(--texto-2);border-radius:6px;padding:2px 6px;margin-left:4px}
+.kv{align-items:flex-start}
+.kv span:first-child{min-width:0;flex:1 1 50%}
+.kv span:last-child{white-space:normal;overflow-wrap:anywhere;max-width:58%}
+.it .rotulo{margin:6px 0 0 0}
+.modal{border:1.5px solid var(--linha);border-radius:12px;padding:12px;margin-top:12px;background:#fff}
+.modal h3{font-size:1.05rem;margin:0 0 6px}
+.modal p{font-size:.9rem;margin:0 0 6px}
+.modal .enc{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;padding:3px 8px;margin-bottom:6px}
+.enc-encaixa{background:var(--ok-bg);color:var(--ok)}.enc-condicao{background:#FBEFD2;color:#7A5300}.enc-nao{background:var(--critico-bg);color:var(--critico)}
+.modal ul{margin:4px 0 0;padding-left:18px;font-size:.88rem}
+.it{border:1.5px solid var(--linha);border-radius:12px;padding:10px;margin-top:10px;background:#fff}
+.it.sug{border-style:dashed;border-color:var(--dourado-escuro)}
+.it-cab{display:flex;gap:8px;align-items:baseline}
+.it-cab b{flex:1;min-width:0;font-size:.95rem}
+.it-cab small{color:var(--texto-2);font-size:.75rem;white-space:nowrap}
+.it .dica{margin:4px 0 0}
+.it select{margin-top:6px}
+.it .grade{margin-top:4px}
+.it label{font-size:.8rem;margin:6px 0 3px;font-weight:600;color:var(--texto-2)}
+.etapas{list-style:none;padding:0;margin:10px 0;counter-reset:e}
+.etapas li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--linha);font-size:.9rem}
+.etapas li i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--creme-2);color:var(--texto-2);font-style:normal;font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+.etapas li.on i{background:var(--verde);color:var(--dourado)}
+.etapas li.on{font-weight:600}
+.etapas li small{display:block;color:var(--texto-2);font-weight:400}
+.somas{position:sticky;bottom:0;z-index:2;background:var(--verde);color:var(--creme);border-radius:12px;padding:10px 12px;margin-top:14px;box-shadow:0 -4px 10px rgba(22,38,28,.15);font-size:.85rem}
+.somas div{display:flex;justify-content:space-between;gap:8px}
+.somas b{color:var(--dourado);white-space:nowrap}
+.juridico{background:#F3EEE2;border:1px solid var(--dourado-escuro);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:.88rem;color:#3F2B00}
+.juridico b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
+.lidos{display:grid;gap:6px;margin:10px 0}
+.lidos div{font-size:.85rem;border-radius:8px;padding:6px 10px;background:#fff;border:1px solid var(--linha)}
+.lidos div.sim{border-color:#E7C980;background:#FFF7E6}
+.selo-auto{display:inline-block;font-size:.7rem;font-weight:700;background:var(--creme-2);color:var(--texto-2);border-radius:6px;padding:1px 6px;margin-left:4px}
+</style>
+<body>
+<header class="topo"><div class="wrap"><div class="marca"><a href="../index.html"><b>Zion</b> · Método Zion</a></div><div class="etiqueta">Pilar 7<br>Aprofundamento 7A · Parcerias</div></div></header>
+<main><div class="wrap" id="app" aria-live="polite"></div></main>
+<footer class="rodape" id="rodape"></footer>
+
+<script src="logic.js"></script>
+<script>
+/* =====================================================================
+   Zion · Trilha 1 · Pilar 7 · Aprofundamento 7A · "Faça agora · A sua parceria" (página 7A)
+   Toda regra, soma, alerta e texto de leitura vem de logic.js (a mesma lógica testada em Node).
+   Lê, sem alterar: zion-t1-pilar6a, zion-t1-pilar6b, zion-t1-pilar7, zion-t1-pilar5, zion-t1-aula1, zion-t1-pilar6 e zion-t1-marco-zero.
+   Grava só em zion-t1-pilar7a (respostas + resumo.dados). Nada é enviado: tudo fica neste aparelho.
+   O cadastro no banco de áreas da Zion é só um link (o mesmo do Pilar 7 e do Kit do Investidor).
+   ===================================================================== */
+"use strict";
+const Z = window.ZPARC;
+const { brl, dataBR, paraNumero } = Z;
+const NS = Z.NS;
+const CHAVE = "zion-t1-pilar7a";
+const CHAVE_6A = "zion-t1-pilar6a", CHAVE_6B = "zion-t1-pilar6b", CHAVE_P7 = "zion-t1-pilar7", CHAVE_P5 = "zion-t1-pilar5", CHAVE_P1 = "zion-t1-aula1", CHAVE_P6 = "zion-t1-pilar6", CHAVE_MZ = "zion-t1-marco-zero";
+const OUTRAS = [CHAVE_6B, CHAVE_6A, CHAVE_P7, CHAVE_P6, CHAVE_P5, "zion-t1-pilar4", "zion-t1-aula3", "zion-t1-aula2", CHAVE_P1, CHAVE_MZ];
+const TELAS = Z.TELAS;
+const app = document.getElementById("app");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ehNS = (v) => v === NS;
+function hojeISO(desloc = 0) { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + desloc); const p = (n) => String(n).padStart(2, "0"); return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()); }
+const HOJE = hojeISO();
+const TURMA = (() => { try { return new URLSearchParams(window.location.search).get("turma") === "acompanhamento" ? "acompanhamento" : "autonomo"; } catch (e) { return "autonomo"; } })();
+document.getElementById("rodape").textContent = Z.TEXTOS.aviso + " " + Z.TEXTOS.naoEnvia;
+
+/* ---------- estado e salvamento no aparelho ---------- */
+function estadoVazio() {
+  const r = Z.estadoInicial(HOJE); r.turma = TURMA;
+  return { versao: 1, pilar: "7A", pagina: Z.TEXTOS.pagina, perfil: { nome: "", cidade: "" }, respostas: r, passo: 0, iniciado: false, lido: false, veio: {}, achou: {}, resumo: null, atualizado: null };
+}
+let S = estadoVazio();
+function rawDe(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+function carregarChave(k) { try { const raw = rawDe(k); if (!raw) return null; const d = JSON.parse(raw); return d && typeof d === "object" ? d : null; } catch (e) { return null; } }
+function carregar() {
+  const d = carregarChave(CHAVE);
+  if (!d || !d.respostas) return null;
+  const e = Object.assign(estadoVazio(), d);
+  e.respostas = Object.assign(Z.estadoInicial(HOJE), d.respostas);
+  if (!Array.isArray(e.respostas.quadro) || e.respostas.quadro.length !== 18) e.respostas.quadro = Z.quadroInicial();
+  if (!Array.isArray(e.respostas.documentos) || e.respostas.documentos.length !== 12) e.respostas.documentos = Z.documentosIniciais();
+  e.respostas.turma = TURMA;
+  e.veio = Object.assign({}, d.veio || {}); e.achou = Object.assign({}, d.achou || {});
+  e.passo = Number.isInteger(d.passo) ? d.passo : 0;
+  return e;
+}
+const E = () => S.respostas;
+const calc = () => Z.calcular(E(), HOJE);
+function salvar() {
+  S.atualizado = new Date().toISOString();
+  S.perfil.nome = E().nome || ""; S.perfil.cidade = E().cidadeUF || "";
+  try { const C = calc(); S.resumo = { pagina: "7A", tema: "Parcerias", ficha: Z.TEXTOS.tituloCompleto, data: HOJE, dados: Z.resumoDados(E(), C), selo: Z.criterio(E(), C, HOJE).ok }; } catch (e) { S.resumo = null; }
+  const copia = Object.assign({}, S, { passo: S.retomar ? S.passoSalvo : S.passo }); delete copia.retomar; delete copia.passoSalvo;
+  try { window.localStorage.setItem(CHAVE, JSON.stringify(copia)); } catch (e) { /* sem armazenamento: a ficha segue funcionando */ }
+}
+function apagar() { try { window.localStorage.removeItem(CHAVE); } catch (e) {} }
+function recomecar() { apagar(); S = estadoVazio(); semear(); salvar(); S.retomar = false; }
+function mudou() { E().pdfBaixado = false; salvar(); }
+
+/* ---------- leituras das outras páginas do Dossiê (tolerante: se falhar, fica vazio) ---------- */
+function nomeDoPerfil() {
+  let melhor = null;
+  for (const k of OUTRAS) {
+    const d = carregarChave(k); if (!d) continue;
+    const nome = (d.perfil && typeof d.perfil.nome === "string" && d.perfil.nome.trim()) || (typeof d.nome === "string" && d.nome.trim()) || "";
+    if (nome && (!melhor || String(d.atualizado || "") > String(melhor.at || ""))) melhor = { nome, at: d.atualizado };
+  }
+  return melhor ? melhor.nome : "";
+}
+function cidadeDoPerfil() { for (const k of [CHAVE_P7, CHAVE_P6]) { const d = carregarChave(k); const p = d && d.perfil; if (p && p.cidade) return p.cidade + (p.uf ? "/" + p.uf : ""); } return ""; }
+/** Lê uma vez: Marco Zero (situação), perfil (nome), 6A, 6B, páginas 7, 6, 5 e 1. Só preenche o que está vazio. */
+function semear() {
+  if (S.lido || E().exemplo) return;
+  S.lido = true;
+  const r = E();
+  try {
+    const mz = Z.lerMarcoZero(rawDe(CHAVE_MZ));
+    if (mz && mz.situacao && !r.situacao) { r.situacao = mz.situacao; S.veio.situacao = "Marco Zero"; }
+    const nome = nomeDoPerfil();
+    if (nome && !r.nome && nome.length >= 2 && nome.length <= 60) { r.nome = nome; S.veio.nome = "perfil salvo nas outras fichas"; }
+    const cid = cidadeDoPerfil(); if (cid && !r.cidadeUF && cid.length <= 60) { r.cidadeUF = cid; S.veio.cidadeUF = "página 7"; }
+    const L = { p6a: Z.lerPagina6A(rawDe(CHAVE_6A)), p6b: Z.lerPagina6B(rawDe(CHAVE_6B)), p7: Z.lerPagina7(rawDe(CHAVE_P7)), p5: Z.lerPagina5(rawDe(CHAVE_P5)), p1: Z.lerPagina1(rawDe(CHAVE_P1)), p6: Z.lerPagina6(rawDe(CHAVE_P6)) };
+    S.achou = { p6a: r.tem6A, p6b: r.tem6B, p7: r.tem7, p5: r.tem5, p1: r.tem1, p6: r.tem6 };
+    Object.assign(S.veio, Z.aplicarLeituras(r, L));
+    S.achou = { p6a: r.tem6A, p6b: r.tem6B, p7: r.tem7, p5: r.tem5, p1: r.tem1, p6: r.tem6 };
+  } catch (e) { /* leitura tolerante: segue com os campos vazios */ }
+  if (!r.veredito6B) r.veredito6B = Z.VEREDITO_NAO_FIZ;
+}
+const veioTxt = (o) => (o === "Marco Zero" ? "do seu Marco Zero" : o === "perfil salvo nas outras fichas" ? "do perfil salvo nas outras fichas" : "da " + o + " do seu Dossiê");
+const veioHTML = (c) => (S.veio[c] ? `<div class="veio" data-veio="${c}">Veio ${esc(veioTxt(S.veio[c]))}. Confira e corrija se mudou.</div>` : "");
+
+/* ---------- navegação ---------- */
+function render() {
+  const t = TELAS[S.passo] || "abertura";
+  const f = { abertura: telaAbertura, parte: telaParte, resolver: telaResolver, modalidades: telaModalidades, quadro: telaQuadro, opera: telaOpera, sociedade: telaSociedade, documentos: telaDocumentos, perguntas: telaPerguntas, proximo: telaProximo, resultado: telaResultado, acao: telaAcao }[t];
+  return f();
+}
+function irPara(p) { S.passo = Math.max(0, Math.min(p, TELAS.length - 1)); salvar(); render(); window.scrollTo(0, 0); const h = app.querySelector("h1"); if (h) h.focus({ preventScroll: true }); }
+function rerender() { const y = window.scrollY; render(); window.scrollTo(0, y); }
+const faixaExemplo = () => (E().exemplo ? `<div class="faixa-ex" role="note">${esc(Z.TEXTOS.exemplo)}</div>` : "");
+const juridico = () => `<div class="juridico" role="note"><b>Aviso jurídico</b>${esc(Z.TEXTOS.juridico)} ${esc(Z.TEXTOS.avisoFixo)}</div>`;
+function progresso(i) {
+  const n = TELAS.length;
+  return `<div class="progresso" aria-label="Progresso"><div class="txt"><span>Tela ${i + 1} de ${n} · ${esc(Z.NOMES_TELAS[i])}</span><span>${i + 1}/${n}</span></div><div class="barra"><i style="width:${(i / (n - 1)) * 100}%"></i></div></div>`;
+}
+function caixasAjuda(k) {
+  const a = Z.AJUDA[k]; if (!a) return "";
+  return `<div class="caixa porque"><h3>Por que perguntamos isso</h3><p>${esc(a.porque)}</p></div>
+    <div class="caixa onde"><h3>Onde conseguir essa informação</h3><p>${esc(a.onde)}</p></div>
+    <div class="caixa exemplo"><h3>Marina · Exemplo ilustrativo</h3><p>${esc(a.exemplo)}</p><p class="dica">${esc(Z.TEXTOS.exemplo)}</p></div>`;
+}
+const navHTML = (i, rotulo) => `<div class="falta" id="falta" role="status"></div><div class="nav"><button type="button" class="btn btn-s" id="voltar" ${i === 0 ? "disabled" : ""}>Voltar</button><button type="button" class="btn btn-p" id="avancar">${rotulo || "Avançar"}</button></div>`;
+function ligarNav(tela, aoAvancar) {
+  const i = TELAS.indexOf(tela);
+  const bt = document.getElementById("avancar"), vt = document.getElementById("voltar");
+  vt.onclick = () => irPara(i - 1);
+  bt.onclick = () => { const er = Z.validarTela(tela, E(), HOJE); if (er) return; if (aoAvancar) aoAvancar(); irPara(i + 1); };
+  atualizarNav(tela);
+}
+function atualizarNav(tela) {
+  const bt = document.getElementById("avancar"); if (!bt) return;
+  const er = Z.validarTela(tela, E(), HOJE);
+  bt.disabled = !!er;
+  document.getElementById("falta").textContent = er ? "Para avançar: " + er : "";
+}
+/** Liga os campos simples: data-campo (texto, data, rádio, caixa), data-multi (lista) e data-ns (botão Não sei). */
+function ligarCampos(tela, depois) {
+  app.querySelectorAll("[data-campo]").forEach((el) => {
+    const c = el.dataset.campo;
+    const ev = el.type === "radio" || el.type === "checkbox" || el.tagName === "SELECT" || el.type === "date" ? "change" : "input";
+    el.addEventListener(ev, () => {
+      if (el.type === "radio") E()[c] = el.dataset.num ? (el.value === "nenhuma" ? "nenhuma" : Number(el.value)) : el.value;
+      else if (el.type === "checkbox") E()[c] = el.checked;
+      else E()[c] = el.value;
+      mudou(); atualizarNav(tela); if (depois) depois(c, el);
+    });
+  });
+  app.querySelectorAll("[data-multi]").forEach((el) => el.addEventListener("change", () => {
+    const c = el.dataset.multi; let a = Array.isArray(E()[c]) ? E()[c].slice() : [];
+    a = a.filter((x) => String(x) !== el.value); if (el.checked) a.push(el.dataset.num ? Number(el.value) : el.value);
+    if (c === "qInfraExiste" && el.checked) a = el.value === "nada" ? ["nada"] : a.filter((x) => x !== "nada");
+    E()[c] = a; mudou(); atualizarNav(tela); if (depois) depois(c, el);
+  }));
+  app.querySelectorAll("[data-ns]").forEach((b) => b.addEventListener("click", () => { const c = b.dataset.ns; E()[c] = E()[c] === NS ? "" : NS; mudou(); rerender(); }));
+}
+const valorCampo = (c) => (ehNS(E()[c]) || E()[c] === undefined || E()[c] === null ? "" : esc(E()[c]));
+const botaoNS = (c) => { const on = E()[c] === NS; return `<button type="button" class="btn btn-ns" data-ns="${c}" id="ns-${c}" aria-pressed="${on}">${on ? "Marcado: Não sei (toque para desfazer)" : "Não sei"}</button>`; };
+function campoNum(c, rot, o = {}) {
+  const on = ehNS(E()[c]);
+  return `<label for="f-${c}">${esc(rot)}</label><div class="campo-num ${o.grande ? "grande" : ""}">${o.pre ? `<span class="un">${o.pre}</span>` : ""}<input type="text" id="f-${c}" data-campo="${c}" inputmode="decimal" autocomplete="off" placeholder="${esc(o.ph || "")}" value="${valorCampo(c)}" ${on ? "disabled" : ""}>${o.pos ? `<span class="un">${o.pos}</span>` : ""}</div>${o.ns ? botaoNS(c) : ""}${veioHTML(c)}${o.dica ? `<p class="dica" style="margin:6px 0 0">${esc(o.dica)}</p>` : ""}`;
+}
+const radios = (c, opcoes, o = {}) => `<fieldset id="fs-${c}"><legend>${esc(o.legenda || "")}</legend><div class="opcoes">${opcoes.map((x) => `<label class="op"><input type="radio" name="r-${c}" data-campo="${c}" ${o.num ? 'data-num="1"' : ""} value="${esc(String(x.v))}" ${E()[c] !== null && E()[c] !== undefined && String(E()[c]) === String(x.v) ? "checked" : ""}><span>${x.html || esc(x.r)}</span></label>`).join("")}</div></fieldset>`;
+const multi = (c, opcoes, o = {}) => `<fieldset id="fs-${c}"><legend>${esc(o.legenda || "")}</legend><div class="opcoes">${opcoes.map((x) => `<label class="op"><input type="checkbox" data-multi="${c}" ${o.num ? 'data-num="1"' : ""} value="${esc(String(x.v))}" ${(E()[c] || []).map(String).includes(String(x.v)) ? "checked" : ""}><span>${esc(x.r)}</span></label>`).join("")}</div></fieldset>`;
+const kv = (k, v, id) => `<div class="kv"${id ? ` id="${id}"` : ""}><span>${esc(k)}</span><span>${esc(v)}</span></div>`;
+const check = (c, rot) => `<label class="check-lg"><input type="checkbox" data-campo="${c}" id="f-${c}" ${E()[c] === true ? "checked" : ""}><span>${esc(rot)}</span></label>`;
+const etapasHTML = (n) => `<ol class="etapas" id="etapas">${Z.ETAPAS.map((x) => `<li class="${x.n === n ? "on" : ""}"><i>${x.n}</i><span>${esc(x.nome)}${x.n === n ? "<small>Você está aqui.</small>" : x.n === 2 && n === 1 ? "<small>A análise do potencial e da infraestrutura é da Zion.</small>" : x.n >= 3 ? "<small>Depois da análise, se houver aderência.</small>" : ""}</span></li>`).join("")}</ol>`;
+const semPrefixo = (t) => { const x = String(t).split(": ").slice(1).join(": "); return x.charAt(0).toUpperCase() + x.slice(1); };
+const alertaHTML = (x) => `<div class="alerta a-${x.tipo}" data-id="${x.id}"><b>${esc(x.tit)}</b>${esc(x.txt)}<small>Fonte: ${esc(x.fonte)}</small></div>`;
+
+/* ---------- tela 0 · abertura ---------- */
+function telaAbertura() {
+  semear();
+  const temSalvo = !!S.retomar, r = E();
+  app.innerHTML = `${progresso(0)}
+  <div class="card">
+    <div class="eyebrow">Pilar 7 · Aprofundamento 7A · Faça agora</div>
+    <h1 tabindex="-1">${esc(Z.TEXTOS.titulo)}</h1>
+    ${faixaExemplo()}
+    <p class="lead">${esc(Z.TEXTOS.retomada)}</p>
+    <p>${esc(Z.TEXTOS.promessa)}</p>
+    <div class="tres">
+      <div><b>Por que</b>${esc(Z.TEXTOS.fraseCentral)} ${esc(Z.TEXTOS.socioDinheiro)}</div>
+      <div><b>Como</b>As três modalidades, o encaixe do seu caso, o quadro de quem entra com o quê, a sociedade e a área, os documentos e as perguntas.</div>
+      <div><b>Para que</b>Sair com a página 7A do seu Dossiê em PDF, pronta para o cadastro no banco de áreas da Zion e para a conversa com o advogado.</div>
+    </div>
+    <p class="dica">${esc(Z.TEXTOS.tempo)} ${esc(Z.TEXTOS.naoPromete)}</p>
+    ${juridico()}
+    ${temSalvo ? `<div class="retomar"><b>Você já começou esta página.</b><br>As suas respostas ficaram salvas neste aparelho.<div class="nav" style="margin-top:10px"><button class="btn btn-p" id="continuar">Continuar de onde parei</button><button class="btn btn-s" id="zerar">Começar do zero</button></div></div>` : ""}
+    <button type="button" class="btn btn-ex" id="ver-exemplo">Exemplo ilustrativo: ver a Marina preencher</button>
+    <p class="dica" style="margin-top:6px">O botão preenche a ficha com a parceria da Marina, que parte da 6B e da página 7 dela. ${esc(Z.TEXTOS.exemplo)} Para fazer a sua, toque em Refazer do zero no fim da ficha.</p>
+    <label for="f-nome">O seu nome (opcional)</label>
+    <input type="text" id="f-nome" data-campo="nome" autocomplete="name" value="${valorCampo("nome")}">${veioHTML("nome")}
+    <label for="f-projeto">O nome do projeto</label>
+    <input type="text" id="f-projeto" data-campo="projeto" value="${valorCampo("projeto")}" placeholder="Ex.: Cabanas da Serra">
+    <label for="f-cidadeUF">Terreno em (cidade/UF, opcional)</label>
+    <input type="text" id="f-cidadeUF" data-campo="cidadeUF" autocomplete="address-level2" value="${valorCampo("cidadeUF")}" placeholder="Ex.: Urubici/SC">${veioHTML("cidadeUF")}
+    ${radios("situacao", Z.SITUACOES, { legenda: "Qual frase descreve a sua situação?" })}
+    ${S.veio.situacao && r.situacao ? `<div class="veio">Veio do seu Marco Zero. Confira e corrija se mudou.</div>` : ""}
+    ${check("paraOutro", "Estou fazendo para o terreno de outra pessoa")}
+    ${r.situacao === "ideia" ? `<div class="ref" id="aviso-ideia">As modalidades 1 e 2 partem da área de um dono. Leia terrenos com o Pilar 1 antes; a modalidade 3 pode ser vista do lado de quem traz o capital.</div>` : ""}
+    ${r.paraOutro ? `<div class="ref">No quadro, o lado «você» passa a se chamar «o dono». Leve a 7A ao dono; o seu perfil entra como pergunta do alinhamento.</div>` : ""}
+    <h2 style="font-size:1.15rem;margin-top:22px">Quatro perguntas antes da parceria</h2>
+    ${Z.DIAG.map((d) => radios(d.id, d.op, { legenda: d.p })).join("")}
+    ${r.d1 === "sim" && r.d3 === "sim" ? `<p class="dica">Você já cadastrou o terreno e já falou com um advogado: pule para o quadro; o tutorial fica de consulta.</p>` : ""}
+    ${navHTML(0, "Começar")}
+    <p class="aviso">${esc(Z.TEXTOS.aviso)} ${esc(Z.TEXTOS.naoEnvia)} As respostas ficam salvas só neste aparelho.</p>
+  </div>`;
+  if (temSalvo) {
+    document.getElementById("continuar").onclick = () => { const p = S.passoSalvo; S.retomar = false; irPara(p); };
+    document.getElementById("zerar").onclick = () => { recomecar(); render(); };
+  }
+  document.getElementById("ver-exemplo").onclick = () => {
+    if (temSalvo && !E().exemplo && !confirm("Carregar o exemplo da Marina apaga as respostas salvas neste aparelho. Continuar?")) return;
+    S = estadoVazio();
+    S.respostas = Z.exemplo(HOJE); S.respostas.turma = TURMA; S.iniciado = true; S.lido = true;
+    S.veio = Object.assign({}, Z.VEIO_EXEMPLO); S.achou = { p6a: true, p6b: true, p7: true, p5: true, p1: true, p6: false };
+    salvar(); render(); window.scrollTo(0, 0);
+  };
+  ligarCampos("abertura", (c) => { if (c === "situacao" || c === "paraOutro" || c === "d1" || c === "d3") rerender(); });
+  ligarNav("abertura", () => { S.iniciado = true; S.retomar = false; });
+}
+
+/* ---------- tela 1 · de onde você parte ---------- */
+function telaParte() {
+  const a = Z.AJUDA.parte, i = TELAS.indexOf("parte"), r = E(), C = calc();
+  const lido = (k, nome) => `<div class="${S.achou[k] ? "sim" : ""}" id="lido-${k}">${S.achou[k] ? "Encontramos a sua " + esc(nome) + " neste aparelho." : "Sem a " + esc(nome) + " neste aparelho."}</div>`;
+  const t2 = Z.alertas(r, C).find((x) => x.id === "T2");
+  const v6 = r.veredito6B;
+  const vereditoBloco = S.veio.veredito6B
+    ? kv("Veredito da 6B", Z.nomeVeredito(v6), "r-veredito6b") + veioHTML("veredito6B")
+    : radios("veredito6B", Z.VEREDITOS.map((v) => ({ v, r: v })).concat([{ v: Z.VEREDITO_NAO_FIZ, r: "Não fiz a 6B" }]), { legenda: "O veredito da sua 6B (se você fez a 6B no papel ou em outro aparelho, marque aqui)" }) + (r.veredito6Pagina ? `<div class="veio" id="veredito-p6">Sem a 6B, a ficha mostra o veredito da página 6: ${esc(r.veredito6Pagina)}.</div>` : "");
+  const d7 = r.decisao7 ? Z.DECISOES7[r.decisao7] : "ausente", s7 = r.socio7 ? (Z.SOCIO7[r.socio7] || "não sei") : "ausente";
+  const docs1 = (r.docs1 || []).map((v) => (Z.DOCUMENTOS.find((d) => d.docs1 === v) || {}).nome).filter(Boolean);
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 1 · Diagnosticar</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    <div class="lidos">${lido("p6b", "6B")}${lido("p6a", "6A")}${lido("p7", "página 7")}${lido("p5", "página 5")}${lido("p1", "página 1")}</div>
+    ${t2 ? alertaHTML(t2) : ""}
+    ${vereditoBloco}
+    <p class="dica" id="leitura-veredito">${esc(Z.leituraVeredito(v6))}</p>
+    ${campoNum("investimento", "Investimento (CAPEX + giro da 6B, senão da 6A, senão o total da página 6)", { pre: "R$", ph: "Ex.: 840.000", ns: true, grande: true })}
+    ${r.investimentoOrigem ? `<p class="dica" id="origem-invest">Origem: ${esc(r.investimentoOrigem)}${r.investimentoOrigem === "6B" && r.data6B ? ", " + dataBR(r.data6B) : r.investimentoOrigem === "6A" && r.data6A ? ", " + dataBR(r.data6A) : ""}.</p>` : ""}
+    ${campoNum("capex", "CAPEX da fase (o custo de abrir a porta, da 6A)", { pre: "R$", ph: "Ex.: 790.000", ns: true })}
+    <h2 style="font-size:1.1rem;margin-top:20px">O que as suas páginas dizem (só leitura)</h2>
+    ${kv("O que sobra no ano, no cenário medido (6B)", r.sobraCons === null ? "ausente" : brl(r.sobraCons), "r-sobra")}
+    ${kv("Capital de giro", r.giro === null ? "ausente" : brl(r.giro) + (r.giroOrigem ? " (" + r.giroOrigem + ")" : ""), "r-giro")}
+    ${kv("Página 7 · a decisão", d7, "r-decisao7")}${kv("Página 7 · se precisar de sócio", s7, "r-socio7")}
+    ${kv("Página 7 · limite de perda", paraNumero(r.limite7) === null ? "em branco" : brl(paraNumero(r.limite7)), "r-limite7")}
+    ${kv("Página 1 · documentos na mão", docs1.length ? docs1.join(", ") : "ausente", "r-docs1")}
+    ${kv("Unidades da fase · do projeto completo", (r.unidadesFase ?? "-") + " · " + (r.unidadesProjeto ?? "-"), "r-unidades")}
+    ${kv("Terreno (fora da conta, mas não de graça)", r.terreno === null ? "ausente" : brl(r.terreno), "r-terreno")}
+    <div class="caixa porque"><h3>A frase da lição</h3><p>${esc(Z.TEXTOS.fraseCentral)}</p></div>
+    <h2 style="font-size:1.1rem;margin-top:20px">Como a Zion olha um terreno: seis etapas</h2>${etapasHTML(Z.etapaAtual(r))}
+    ${navHTML(i)}${caixasAjuda("parte")}</div>`;
+  ligarCampos("parte", (c) => { if (c === "veredito6B") rerender(); });
+  ligarNav("parte");
+}
+
+/* ---------- tela 2 · o que você quer resolver ---------- */
+function telaResolver() {
+  const a = Z.AJUDA.resolver, i = TELAS.indexOf("resolver"), r = E();
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 2 · Compreender</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    <div class="caixa porque"><p>${esc(Z.TEXTOS.alinhamento)}</p></div>
+    ${multi("querResolver", Z.QUER_RESOLVER, { legenda: "O que você quer resolver com o terreno? (marque um ou mais)" })}
+    ${(r.querResolver || []).includes("outro") ? `<label for="f-querResolverOutro">Outro: o quê?</label><input type="text" id="f-querResolverOutro" data-campo="querResolverOutro" maxlength="120" value="${valorCampo("querResolverOutro")}">` : ""}
+    ${radios("condicaoArea", Z.CONDICAO_AREA, { legenda: "«A área continua minha» é condição para você?" })}
+    ${radios("dedicacao", Z.DEDICACAO, { legenda: "Quanto você quer se envolver na operação?" })}
+    ${campoNum("horizonteAnos", "Por quanto tempo você aceita a área comprometida com o projeto", { pos: "anos", ph: "Sem sugestão", ns: true, dica: "A ficha não sugere prazo." })}
+    ${navHTML(i)}${caixasAjuda("resolver")}</div>`;
+  ligarCampos("resolver", (c) => { if (c === "querResolver") rerender(); });
+  ligarNav("resolver");
+}
+
+/* ---------- tela 3 · as três modalidades ---------- */
+function telaModalidades() {
+  const a = Z.AJUDA.modalidades, i = TELAS.indexOf("modalidades"), r = E();
+  const cartoes = Z.MODALIDADES.map((m) => `<div class="modal" id="mod-${m.m}"><h3>${esc(m.nome)}</h3><p>${esc(m.voce)}</p><p>${esc(m.outro)}</p><p>${esc(m.opera)}</p><p><b>${esc(m.socia)}</b></p>${m.m === 3 ? `<p class="dica">${esc(Z.TEXTOS.loja)}</p>` : ""}${m.m === 2 ? `<p class="dica">Não é oferta de investimento. A Zion avalia cada caso.</p>` : ""}<div id="enc-${m.m}"></div></div>`).join("");
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 2 · Compreender</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    ${cartoes}
+    <h2 style="font-size:1.1rem;margin-top:20px">As perguntas de encaixe</h2>
+    ${radios("qInfra", Z.Q_INFRA, { legenda: Z.PERGUNTAS_ENCAIXE[0].p })}
+    ${multi("qInfraExiste", Z.Q_INFRA_EXISTE, { legenda: "O que já existe no terreno? (opcional)" })}
+    ${radios("qCapital", Z.Q_CAPITAL, { legenda: Z.PERGUNTAS_ENCAIXE[1].p })}
+    ${radios("qDividir", Z.Q_DIVIDIR, { legenda: Z.PERGUNTAS_ENCAIXE[2].p })}
+    ${radios("qConduzir", Z.Q_CONDUZIR, { legenda: Z.PERGUNTAS_ENCAIXE[3].p })}
+    <h2 style="font-size:1.1rem;margin-top:20px">A sua escolha</h2>
+    <p class="dica">${esc(Z.TEXTOS.naoEscolhe)}</p>
+    ${radios("preferida", Z.MODALIDADES.map((m) => ({ v: m.m, r: m.nome })), { legenda: "A sua modalidade preferida", num: true })}
+    ${radios("alternativa", Z.MODALIDADES.filter((m) => m.m !== Number(r.preferida)).map((m) => ({ v: m.m, r: m.nome })).concat([{ v: "nenhuma", r: "Nenhuma" }]), { legenda: "A alternativa (opcional)", num: true })}
+    <label for="f-motivo">O motivo da sua escolha</label><textarea id="f-motivo" data-campo="motivo" maxlength="300" placeholder="Ex.: a maior linha da minha conta muda de lado e a área continua comigo.">${esc(r.motivo)}</textarea>
+    ${navHTML(i)}${caixasAjuda("modalidades")}</div>`;
+  const vivo = () => {
+    Z.calcular(E(), HOJE).encaixe.forEach((x) => {
+      document.getElementById("enc-" + x.m).innerHTML = `<span class="enc enc-${x.status}" data-status="${x.status}">${esc(x.rotulo)}</span>${x.motivos.length || x.notas.length ? `<ul>${x.motivos.concat(x.notas).map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : `<p class="dica">Sem condição nas suas respostas.</p>`}`;
+    });
+  };
+  ligarCampos("modalidades", (c) => { if (c === "preferida") { if (Number(E().alternativa) === Number(E().preferida)) E().alternativa = null; salvar(); rerender(); return; } vivo(); });
+  ligarNav("modalidades");
+  vivo();
+}
+
+/* ---------- tela 4 · quem entra com o quê ---------- */
+function telaQuadro() {
+  const a = Z.AJUDA.quadro, i = TELAS.indexOf("quadro"), r = E(), m = Number(r.preferida);
+  const dono = r.paraOutro === true;
+  const parte = (it) => { const p = r.partes6A; if (!p || !it.chave) return ""; if (it.chave === "giro") return r.giro === null ? "" : `Na sua ${esc(r.giroOrigem || "6B")}: ${brl(r.giro)}.`; const v = p[it.chave]; return v === null || v === undefined ? "" : `Na sua 6A: ${esc(it.parte.split(" e ")[0])} soma ${brl(v)}.`; };
+  const linhas = Z.ITENS.map((it) => {
+    const q = r.quadro[it.id - 1];
+    const opts = Z.ladosPermitidos(r, it.id);
+    const semV = it.semValor || q.lado === "existe" || q.lado === "nao_se_aplica";
+    return `<div class="it ${q.sugerido ? "sug" : ""}" id="it-${it.id}"><div class="it-cab"><b>${it.id}. ${esc(it.nome)}</b><small>${esc(it.parte)}</small></div>
+      ${it.area ? `<p class="dica">Lado: <b>${esc(Z.nomeLado("voce", dono))}</b>, sempre. Fora da conta, mas não de graça${r.terreno !== null ? ` (${brl(r.terreno)}, não somado)` : ""}. Como ela entra se decide na tela 6.</p>` :
+      `<label class="sr" for="lado-${it.id}">Lado</label><select id="lado-${it.id}" data-lado="${it.id}"><option value="">Escolha o lado</option>${opts.map((l) => `<option value="${l}" ${q.lado === l ? "selected" : ""}>${esc(Z.nomeLado(l, dono))}</option>`).join("")}</select>
+      ${q.sugerido ? `<span class="rotulo">sugestão da modalidade, confirme</span>` : ""}
+      ${semV ? (it.semValor ? `<p class="dica">Sem valor no quadro.${it.operacao ? " Segue a tela 5 (quem opera)." : ""}</p>` : "") : `<div class="grade"><div><label for="val-${it.id}">Valor (opcional)</label><div class="campo-num"><span class="un">R$</span><input type="text" id="val-${it.id}" data-valor="${it.id}" inputmode="decimal" value="${esc(q.valor)}" placeholder="em branco"></div></div></div>
+      <div class="chips" role="radiogroup" aria-label="De onde vem o valor">${Z.ORIGENS.map((o) => `<label class="chip"><input type="radio" name="o-${it.id}" data-origem="${it.id}" value="${o.v}" ${q.origem === o.v ? "checked" : ""}>${esc(o.r)}</label>`).join("")}</div>
+      ${parte(it) ? `<p class="dica" id="dica-${it.id}">${parte(it)} A ficha não preenche por você.</p>` : ""}`}`}
+      ${it.id === 7 && (r.exemplo || q.lado === "zion") ? `<p class="dica" id="rot-cabanas">${esc(Z.TEXTOS.cabanas)}</p>` : ""}
+      ${it.id === 7 && m === 3 ? `<p class="dica">${esc(Z.TEXTOS.loja)}</p>` : ""}
+      <div class="lin-err" id="err-${it.id}"></div></div>`;
+  }).join("");
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 4 · Executar</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    <p class="dica">${esc(Z.MODALIDADES[m - 1] ? Z.MODALIDADES[m - 1].nome : "")}${m === 1 ? ": os lados são você e a Zion." : m === 3 ? ": a Zion não é sócia; os lados são você e o investidor." : ": você, a Zion e o investidor."}</p>
+    <button type="button" class="btn btn-s btn-mini" id="sugerir" style="width:100%">Preencher pela modalidade ${m} (só os lados, nunca valor)</button>
+    <div class="ref" id="sugestao-aviso" style="display:none"></div>
+    <div id="itens">${linhas}</div>
+    <div class="somas" id="somas"></div>
+    <p class="dica" style="margin-top:10px">${esc(Z.TEXTOS.somar)}</p>
+    <p class="dica">${esc(Z.TEXTOS.semDivisao)}</p>
+    ${r.exemplo ? `<p class="dica">${esc(Z.TEXTOS.exemplo)}</p>` : ""}
+    ${navHTML(i)}${caixasAjuda("quadro")}</div>`;
+  const vivo = () => {
+    const s = Z.somas(E());
+    const lados = ["voce", "zion", "investidor", "a_definir", "existe"].filter((l) => s.n[l] > 0 && (l !== "existe"));
+    const conf = s.difCapex === null ? "A conferência com a 6A aparece quando o CAPEX existir e todos os itens tiverem valor." : s.bateCapex ? `Conferência: ${brl(s.totalSemGiro)} = CAPEX da 6A. Bate.` : `Não bate com a 6A: diferença de ${brl(s.difCapex)}. Confira se alguma linha ficou de fora ou entrou duas vezes.`;
+    const conf2 = s.difInvest === null ? "" : s.bateInvest ? ` Com o giro, ${brl(s.totalComGiro)} = investimento da 6B. Bate.` : ` Com o giro, diferença de ${brl(s.difInvest)} do investimento.`;
+    document.getElementById("somas").innerHTML = lados.map((l) => `<div id="soma-${l}"><span>${esc(Z.nomeLado(l, dono))} (${s.n[l]} ${s.n[l] === 1 ? "item" : "itens"})</span><b>${brl(s.soma[l])}</b></div>`).join("") + `<div id="soma-total"><span>Total com o giro</span><b>${brl(s.totalComGiro)}</b></div><p style="margin:6px 0 0;font-size:.8rem" id="conferencia">${esc(conf + conf2)}</p><p style="margin:4px 0 0;font-size:.8rem" id="leitura-ad">${esc(s.nADefinir)} em aberto: ${esc(Z.leituraADefinir(s.nADefinir).t)}</p>`;
+    E().quadro.forEach((q) => { const el = document.getElementById("err-" + q.id); if (el) el.textContent = q.lado ? Z.erroItem(E(), q) : ""; });
+    atualizarNav("quadro");
+  };
+  document.getElementById("sugerir").onclick = () => {
+    let res = Z.sugerirQuadro(E(), m);
+    if (res.conflitos.length) {
+      const nomes = res.conflitos.map((id) => Z.item(id).nome).join(", ");
+      if (confirm("Você já escolheu outro lado em: " + nomes + ". Trocar pela sugestão da modalidade?")) res = Z.sugerirQuadro(E(), m, { confirmar: true });
+    }
+    mudou(); rerender();
+    const av = document.getElementById("sugestao-aviso"); av.style.display = "block"; av.textContent = res.conflitos.length ? "Mantivemos o lado que você escolheu em " + res.conflitos.length + " item(ns). Confira a sugestão: ela não é uma decisão." : "Sugestão da modalidade aplicada aos lados. Confira item por item: ela não é uma decisão.";
+  };
+  app.querySelectorAll("[data-lado]").forEach((el) => el.addEventListener("change", () => {
+    const id = Number(el.dataset.lado);
+    if (!el.value) { E().quadro[id - 1].lado = null; mudou(); return rerender(); }
+    const res = Z.setLado(E(), id, el.value);
+    if (!res.ok) { document.getElementById("err-" + id).textContent = res.motivo; el.value = E().quadro[id - 1].lado || ""; return; }
+    mudou(); rerender();
+  }));
+  app.querySelectorAll("[data-valor]").forEach((el) => el.addEventListener("input", () => { const q = E().quadro[Number(el.dataset.valor) - 1]; q.valor = el.value; mudou(); vivo(); }));
+  app.querySelectorAll("[data-origem]").forEach((el) => el.addEventListener("change", () => { const q = E().quadro[Number(el.dataset.origem) - 1]; q.origem = el.value; if (el.value === "branco") { q.valor = ""; mudou(); return rerender(); } mudou(); vivo(); }));
+  ligarNav("quadro");
+  vivo();
+}
+
+/* ---------- tela 5 · quem opera ---------- */
+function telaOpera() {
+  const a = Z.AJUDA.opera, i = TELAS.indexOf("opera"), r = E();
+  const ops = Z.OPERA.filter((o) => Z.operaPermitida(r, o.v));
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 4 · Executar</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    <div class="caixa porque"><p>${esc(Z.TEXTOS.opera)}</p></div>
+    <fieldset id="fs-opera"><legend>Quem opera no seu caso?</legend><div class="opcoes">${ops.map((o) => `<label class="op"><input type="radio" name="r-opera" data-opera="1" value="${o.v}" ${r.opera === o.v ? "checked" : ""}><span>${esc(o.r)}</span></label>`).join("")}</div></fieldset>
+    <p class="dica" id="item16">No quadro, o item 16 (operação do dia a dia) fica: <b>${esc(Z.nomeLado(r.quadro[15].lado, r.paraOutro))}</b>.</p>
+    ${navHTML(i)}${caixasAjuda("opera")}</div>`;
+  app.querySelectorAll("[data-opera]").forEach((el) => el.addEventListener("change", () => { Z.setOpera(E(), el.value); mudou(); rerender(); }));
+  ligarNav("opera");
+}
+
+/* ---------- tela 6 · a sociedade e a área ---------- */
+function telaSociedade() {
+  const a = Z.AJUDA.sociedade, i = TELAS.indexOf("sociedade"), r = E();
+  const op = Z.AREA_ENTRA.map((x) => ({ v: x.v, html: `<b>${esc(x.r)}</b>${x.v === "uso" ? "<br><small>" + esc(semPrefixo(Z.TEXTOS.areaUso)) + "</small>" : x.v === "capital" ? "<br><small>" + esc(semPrefixo(Z.TEXTOS.areaCapital)) + "</small>" : ""}` }));
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 2 · Compreender</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    <div class="duas"><div id="scp">${esc(Z.TEXTOS.scp)}</div><div id="spe">${esc(Z.TEXTOS.spe)}</div></div>
+    <p class="dica">${esc(Z.TEXTOS.panorama)}</p>
+    ${radios("areaEntra", op, { legenda: "Como a área entra no projeto?" })}
+    <div id="alerta-area"></div>
+    ${radios("instrumentoEntender", Z.INSTRUMENTO, { legenda: "O que você quer entender com o advogado (opcional; a ficha não recomenda)" })}
+    ${multi("querEscrito", Z.QUER_ESCRITO, { legenda: "O que você quer por escrito (marque pelo menos 3)" })}
+    <p class="dica">${esc(Z.TEXTOS.laudo)}</p>
+    ${juridico()}
+    ${navHTML(i)}${caixasAjuda("sociedade")}</div>`;
+  const vivo = () => {
+    const L = Z.alertas(E(), calc()).filter((x) => x.id === "A2" || x.id === "A1");
+    document.getElementById("alerta-area").innerHTML = L.map(alertaHTML).join("");
+  };
+  ligarCampos("sociedade", vivo);
+  ligarNav("sociedade");
+  vivo();
+}
+
+/* ---------- tela 7 · o que levar para a análise ---------- */
+function telaDocumentos() {
+  const a = Z.AJUDA.documentos, i = TELAS.indexOf("documentos"), r = E();
+  const max = hojeISO(180);
+  const cards = Z.DOCUMENTOS.map((def, k) => {
+    const d = r.documentos[k];
+    return `<div class="it" id="doc-${def.id}"><div class="it-cab"><b>${def.id}. ${esc(def.nome)}</b></div><p class="dica">Quem emite: ${esc(def.quem)}.</p>
+      <div class="chips" role="radiogroup" aria-label="Situação">${Z.STATUS_DOC.map((s) => `<label class="chip"><input type="radio" name="d-${def.id}" data-doc="${k}:status" value="${s.v}" ${d.status === s.v ? "checked" : ""}>${esc(s.r)}</label>`).join("")}</div>
+      ${S.veio["doc" + def.id] ? `<div class="veio">Veio da página 1 do seu Dossiê. Confira e escreva a data.</div>` : ""}
+      ${def.padraoNA ? `<p class="dica">${esc(Z.TEXTOS.laudo)}</p>` : ""}
+      ${d.status === "tenho" ? `<label for="dd-${def.id}">Data do documento</label><input type="date" id="dd-${def.id}" data-doc="${k}:data" max="${HOJE}" value="${esc(d.data)}">` : ""}
+      ${d.status === "falta" ? `<div class="grade"><div><label for="dq-${def.id}">Com quem</label><input type="text" id="dq-${def.id}" data-doc="${k}:quem" maxlength="60" value="${esc(d.quem)}"></div><div><label for="dp-${def.id}">Prazo</label><input type="date" id="dp-${def.id}" data-doc="${k}:prazo" min="${HOJE}" max="${max}" value="${esc(d.prazo)}"></div></div>` : ""}
+      <div class="lin-err" id="derr-${def.id}"></div></div>`;
+  }).join("");
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 4 · Executar</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    ${cards}
+    <div class="somas" id="doc-conta"></div>
+    ${navHTML(i)}${caixasAjuda("documentos")}</div>`;
+  const vivo = () => {
+    const d = Z.documentos(E(), HOJE);
+    document.getElementById("doc-conta").innerHTML = `<div><span>Tenho</span><b id="n-tenho">${d.nTenho}</b></div><div><span>Faltam</span><b id="n-falta">${d.nFalta}</b></div><div><span>Não se aplica</span><b id="n-na">${d.nNA}</b></div>${d.faltaCritico ? `<p style="margin:6px 0 0;font-size:.8rem">A análise parte da matrícula: matrícula ou CAR faltando.</p>` : ""}`;
+    E().documentos.forEach((x) => { const el = document.getElementById("derr-" + x.id); if (el) el.textContent = x.status ? Z.erroDocumento(x, HOJE) : ""; });
+    atualizarNav("documentos");
+  };
+  app.querySelectorAll("[data-doc]").forEach((el) => {
+    const [k, campo] = el.dataset.doc.split(":");
+    el.addEventListener(el.type === "radio" || el.type === "date" ? "change" : "input", () => { E().documentos[Number(k)][campo] = el.value; mudou(); if (campo === "status") rerender(); else vivo(); });
+  });
+  ligarNav("documentos");
+  vivo();
+}
+
+/* ---------- tela 8 · as suas perguntas ---------- */
+function telaPerguntas() {
+  const a = Z.AJUDA.perguntas, i = TELAS.indexOf("perguntas"), r = E();
+  const lista = (base, campo) => `<div class="opcoes">${base.map((p, k) => `<label class="op"><input type="checkbox" data-multi="${campo}" data-num="1" value="${k}" ${(r[campo] || []).map(Number).includes(k) ? "checked" : ""}><span>${esc(p)}</span></label>`).join("")}</div>`;
+  const props = (campo, pref) => [0, 1, 2].map((k) => `<label class="sr" for="${pref}-${k}">Pergunta própria ${k + 1}</label><input type="text" id="${pref}-${k}" data-prop="${campo}:${k}" maxlength="200" placeholder="Pergunta sua (opcional)" value="${esc((r[campo] || [])[k] || "")}" style="margin-top:6px">`).join("");
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 4 · Executar</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    <h2 style="font-size:1.1rem;margin-top:16px">Para o alinhamento com a Zion</h2>
+    ${lista(Z.PERGUNTAS_ZION, "perguntasZion")}${props("perguntasZionProprias", "pz")}
+    <div id="auto-zion"></div>
+    <h2 style="font-size:1.1rem;margin-top:20px">Para o advogado</h2>
+    ${lista(Z.PERGUNTAS_ADVOGADO, "perguntasAdvogado")}${props("perguntasAdvogadoProprias", "pa")}
+    <div id="auto-adv"></div>
+    <h2 style="font-size:1.1rem;margin-top:20px">Para o contador</h2>
+    <label for="f-perguntaContador">A sua pergunta ao contador (opcional)</label><textarea id="f-perguntaContador" data-campo="perguntaContador" maxlength="300">${esc(r.perguntaContador)}</textarea>
+    <button type="button" class="btn btn-s btn-mini" id="usar-contador" style="margin-top:8px;width:100%">Usar a pergunta do checklist</button>
+    <div class="somas" id="contagem"></div>
+    ${juridico()}
+    ${navHTML(i)}${caixasAjuda("perguntas")}</div>`;
+  const vivo = () => {
+    const P = Z.perguntas(E());
+    const auto = (l) => l.filter((x) => x.origem === "auto");
+    document.getElementById("auto-zion").innerHTML = (auto(P.zion).length ? `<p class="dica" style="margin-top:8px">Vieram das suas respostas:</p><ul>${auto(P.zion).map((x) => `<li>${esc(x.t)} <span class="selo-auto">veio das suas respostas</span></li>`).join("")}</ul>` : "") + (P.conversa.length ? `<p class="dica">O que entra na conversa (os itens «a definir» do quadro): ${esc(Z.juntar(P.conversa.map((x) => x.toLowerCase())))}.</p>` : "");
+    document.getElementById("auto-adv").innerHTML = auto(P.advogado).length ? `<p class="dica" style="margin-top:8px">Vieram das suas respostas:</p><ul>${auto(P.advogado).map((x) => `<li>${esc(x.t)} <span class="selo-auto">veio das suas respostas</span></li>`).join("")}</ul>` : "";
+    document.getElementById("contagem").innerHTML = `<div><span>Perguntas à Zion</span><b id="n-zion">${P.nZion}</b></div><div><span>Perguntas ao advogado</span><b id="n-adv">${P.nAdvogado}</b></div>`;
+    atualizarNav("perguntas");
+  };
+  app.querySelectorAll("[data-prop]").forEach((el) => el.addEventListener("input", () => { const [c, k] = el.dataset.prop.split(":"); const a2 = Array.isArray(E()[c]) ? E()[c].slice() : []; a2[Number(k)] = el.value; E()[c] = a2.map((x) => x || ""); mudou(); vivo(); }));
+  document.getElementById("usar-contador").onclick = () => { E().perguntaContador = Z.PERGUNTA_CONTADOR; mudou(); rerender(); };
+  ligarCampos("perguntas", vivo);
+  ligarNav("perguntas");
+  vivo();
+}
+
+/* ---------- tela 9 · o próximo passo ---------- */
+function telaProximo() {
+  const a = Z.AJUDA.proximo, i = TELAS.indexOf("proximo"), r = E();
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 6 · Entregar</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
+    ${etapasHTML(Z.etapaAtual(r))}
+    ${radios("cadastro", Z.CADASTRO, { legenda: "O cadastro do terreno no banco de áreas da Zion" })}
+    ${r.cadastro === "feito" ? `<label for="f-dataCadastro">Data do cadastro</label><input type="date" id="f-dataCadastro" data-campo="dataCadastro" max="${HOJE}" value="${esc(r.dataCadastro)}">` : ""}
+    ${r.cadastro === "vou_fazer" ? `<label for="f-dataPlanejada">Vou cadastrar até (no máximo ${dataBR(hojeISO(30))})</label><input type="date" id="f-dataPlanejada" data-campo="dataPlanejada" min="${HOJE}" max="${hojeISO(30)}" value="${esc(r.dataPlanejada)}">` : ""}
+    <div class="caixa onde"><p id="texto-cadastro">${esc(Z.TEXTOS.cadastro)}</p></div>
+    <a class="btn btn-ouro" id="link-cadastro" href="${esc(Z.LINK_CADASTRO)}" target="_blank" rel="noopener" style="width:100%;margin-top:12px">Abrir o cadastro do terreno</a>
+    <p class="dica" style="margin-top:6px">O link abre o formulário do banco de áreas da Zion. ${esc(Z.TEXTOS.naoEnvia)}</p>
+    <p class="dica">${esc(Z.TEXTOS.mudouCaminho)}</p>
+    ${navHTML(i, "Ver o resultado")}${caixasAjuda("proximo")}</div>`;
+  ligarCampos("proximo", (c) => { if (c === "cadastro") { if (E().cadastro === "vou_fazer" && !E().dataPlanejada) E().dataPlanejada = hojeISO(30); salvar(); rerender(); } });
+  ligarNav("proximo");
+}
+
+/* ---------- tela 10 · resultado em cinco partes ---------- */
+function telaResultado() {
+  const i = TELAS.indexOf("resultado"), r = E(), C = calc(), Sm = C.somas, L = Z.alertas(r, C), top = Z.tresPrimeiros(L), s = Z.acaoSugerida(r, C), P = C.perguntas, dono = r.paraOutro === true;
+  const lados = ["voce", "zion", "investidor", "a_definir"].filter((l) => Sm.n[l] > 0);
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">${esc(Z.TEXTOS.pagina)} · Dossiê de Desenvolvimento</div><h1 tabindex="-1">${esc(Z.TEXTOS.titulo)} · ${esc(r.projeto)}</h1>${faixaExemplo()}
+    <section class="bloco" id="p-resultado"><h2>1 · Resultado</h2>
+      ${kv("Veredito da 6B", Z.nomeVeredito(r.veredito6B) + (r.veredito6Pagina && r.veredito6B === Z.VEREDITO_NAO_FIZ ? " (página 6: " + r.veredito6Pagina + ")" : ""), "r-v6b")}
+      ${kv("Investimento", paraNumero(r.investimento) === null ? "não sei" : brl(paraNumero(r.investimento)), "r-invest")}
+      ${kv("Página 7 · a decisão", r.decisao7 ? Z.DECISOES7[r.decisao7] : "ausente", "r-d7")}
+      <h3 style="font-size:1rem;margin-top:14px">As três modalidades</h3>
+      ${C.encaixe.map((x) => `<div class="modal" id="res-mod-${x.m}"><h3>${esc(x.nome)}</h3><span class="enc enc-${x.status}" data-status="${x.status}">${esc(x.rotulo)}</span>${x.motivos.length ? `<ul>${x.motivos.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}</div>`).join("")}
+      ${kv("A sua preferida", Z.MODALIDADES[r.preferida - 1] ? Z.MODALIDADES[r.preferida - 1].nome : "em branco", "r-preferida")}
+      ${kv("Alternativa", Z.MODALIDADES[r.alternativa - 1] ? Z.MODALIDADES[r.alternativa - 1].nome : "nenhuma", "r-alternativa")}
+      <h3 style="font-size:1rem;margin-top:14px">Quem entra com o quê</h3>
+      <div class="numeros">${lados.map((l) => `<div class="num"><small>${esc(Z.nomeLado(l, dono))}</small><strong id="r-soma-${l}">${brl(Sm.soma[l])}</strong></div>`).join("")}<div class="num largo"><small>Total com o giro</small><strong id="r-total">${brl(Sm.totalComGiro)}</strong></div></div>
+      <p id="r-conf">${Sm.difCapex === null ? "Sem a conferência com a 6A." : Sm.bateCapex ? `Conferência: ${brl(Sm.totalSemGiro)} = CAPEX da 6A. Bate.` : `Não bate com a 6A: diferença de ${brl(Sm.difCapex)}.`}${Sm.difInvest !== null && Sm.bateInvest ? ` Com o giro, ${brl(Sm.totalComGiro)} = investimento da 6B. Bate.` : ""}</p>
+      <p class="dica">${esc(Z.TEXTOS.somar)} ${esc(Z.TEXTOS.semDivisao)}</p>
+      ${r.exemplo ? `<p class="dica">${esc(Z.TEXTOS.cabanas)}</p>` : ""}
+      ${kv("Itens em aberto", Sm.nADefinir + " · " + C.leituraADefinir.t, "r-aberto")}
+      ${kv("Quem opera", (Z.OPERA.find((o) => o.v === r.opera) || {}).r || "em branco", "r-opera")}
+      ${kv("Como a área entra", (Z.AREA_ENTRA.find((o) => o.v === r.areaEntra) || {}).r || "em branco", "r-area")}
+      ${kv("Documentos: tenho · faltam · não se aplica", C.docs.nTenho + " · " + C.docs.nFalta + " · " + C.docs.nNA, "r-docs")}
+      ${C.docs.prazoPassou.length ? kv("Prazo passou", C.docs.prazoPassou.join(", "), "r-prazo-passou") : ""}
+      ${kv("Perguntas à Zion · ao advogado", P.nZion + " · " + P.nAdvogado, "r-perguntas")}
+      ${r.exemplo ? `<p class="dica">${esc(Z.TEXTOS.previsao)} ${esc(Z.TEXTOS.fraseCentral)}</p>` : ""}
+    </section>
+    <section class="bloco" id="p-significado"><h2>2 · O que significa</h2><p id="r-significado">${esc(Z.significado(r, C))}</p><p class="dica">${esc(C.leituraVeredito)}</p></section>
+    <section class="bloco" id="p-atencao"><h2>3 · Atenção</h2>
+      ${top.length ? top.map(alertaHTML).join("") : `<div class="alerta a-info"><b>Nenhum alerta</b>Nenhuma das conferências disparou.</div>`}
+      ${L.length > 3 ? `<details><summary class="dica" style="cursor:pointer;min-height:40px;display:flex;align-items:center">Ver todos os alertas (${L.length})</summary>${L.slice(3).map(alertaHTML).join("")}</details>` : ""}
+      <div class="alerta a-info" id="info"><b>${esc(Z.INFO.tit)}</b>${esc(Z.INFO.txt)} ${esc(Z.INFO.naoEnvia)}</div>
+    </section>
+    <section class="bloco" id="p-fazer"><h2>4 · O que fazer em 30 dias</h2><p id="r-acao"><b>${esc(s.acao)}</b></p><p class="dica">Na tela da ação você pode editar e escolher o prazo.</p></section>
+    <section class="bloco" id="p-verificar"><h2>5 · Como verificar</h2><p id="r-verifica">${esc(s.verificacao)}</p></section>
+    ${juridico()}
+    ${navHTML(i, "Ação de 30 dias e PDF")}</div>`;
+  ligarNav("resultado");
+}
+
+/* ---------- tela 11 · ação de 30 dias, critério, selo, PDF e a volta ---------- */
+function telaAcao() {
+  const i = TELAS.indexOf("acao"), r = E(), C = calc(), s = Z.acaoSugerida(r, C);
+  if (!r.acaoEditada) { r.acao30 = s.acao; r.verificacao = s.verificacao; }
+  if (!r.prazo) r.prazo = hojeISO(30);
+  salvar();
+  app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 6 · Entregar</div><h1 class="pergunta" tabindex="-1">A sua ação de 30 dias e a página 7A</h1>${faixaExemplo()}
+    <label for="f-acao30">Ação de 30 dias</label><textarea id="f-acao30" maxlength="300">${esc(r.acao30)}</textarea>
+    <button type="button" class="btn btn-s btn-mini" id="usar-sug" style="margin-top:8px;width:100%">Voltar para a ação sugerida</button>
+    <label for="f-prazo">Prazo (até ${dataBR(hojeISO(30))})</label><input type="date" id="f-prazo" min="${HOJE}" max="${hojeISO(30)}" value="${esc(r.prazo)}">
+    <label for="f-verificacao">Como verificar</label><textarea id="f-verificacao" style="min-height:60px">${esc(r.verificacao)}</textarea>
+    <details style="margin-top:6px"><summary class="dica" style="cursor:pointer;min-height:40px;display:flex;align-items:center">Escolher uma verificação da lista</summary><div class="opcoes">${Z.VERIFICACOES.map((v, k) => `<button type="button" class="btn btn-s btn-mini" data-verif="${k}" style="justify-content:flex-start;text-align:left">${esc(v)}</button>`).join("")}</div></details>
+    <div class="falta" id="falta" role="status"></div>
+    <section class="bloco"><h2>Critério de conclusão</h2><ul class="crit" id="criterio"></ul><div id="selo"></div></section>
+    <div class="acoes"><button type="button" class="btn btn-ouro" id="pdf">Baixar a página 7A (PDF)</button></div>
+    <div class="erro" id="erro-pdf" role="alert"></div>
+    <div class="veio" id="lembrete"><b>${esc(Z.TEXTOS.dossie)}</b><br>${esc(Z.TEXTOS.naoEnvia)}</div>
+    ${juridico()}
+    <section class="bloco"><h2>Próxima etapa</h2><p id="proxima">${esc(Z.proximaEtapa(r))}</p>
+      <ol class="passos">${Z.PROXIMOS.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
+      <div class="acoes"><a class="btn btn-p" href="${esc(Z.LINK_CADASTRO)}" target="_blank" rel="noopener" id="link-cadastro-2">Abrir o cadastro do terreno</a><a class="btn btn-s" href="../pilar7/index.html">Abrir a ficha do Pilar 7</a><button type="button" class="btn btn-s" id="revisar">Revisar as respostas</button><button type="button" class="btn btn-s" id="refazer">Refazer do zero</button><button type="button" class="btn btn-s" id="voltar">Voltar ao resultado</button></div>
+    </section>
+    <p class="aviso">${esc(Z.TEXTOS.aviso)} ${esc(Z.TEXTOS.naoPromete)}</p></div>`;
+  const vivo = () => {
+    const cr = Z.criterio(E(), calc(), HOJE);
+    document.getElementById("criterio").innerHTML = cr.itens.map((x) => `<li class="${x.ok ? "ok" : ""}" data-n="${x.n}">${esc(x.txt)}${x.ok ? "" : " <b>(falta)</b>"}</li>`).join("");
+    document.getElementById("selo").innerHTML = cr.ok ? `<div class="selo" id="selo-ok"><div class="med">7A</div><div><b>Pronto para levar ao cadastro e ao advogado</b>Página 7A baixada em ${dataBR(HOJE)}. ${esc(Z.proximaEtapa(E()))}</div></div>` : `<p class="dica">${cr.antesDoPdf ? "Tudo pronto: baixe o PDF para receber o selo." : "Enquanto falta algo, o selo espera. O PDF pode ser baixado a qualquer momento como rascunho."}</p>`;
+    document.getElementById("falta").textContent = Z.validarTela("acao", E(), HOJE);
+  };
+  const liga = (id, fn) => document.getElementById(id).addEventListener(id === "f-prazo" ? "change" : "input", (e) => { fn(e.target.value); mudou(); vivo(); });
+  liga("f-acao30", (x) => { E().acao30 = x; E().acaoEditada = true; });
+  liga("f-prazo", (x) => { E().prazo = x; });
+  liga("f-verificacao", (x) => { E().verificacao = x; E().acaoEditada = true; });
+  document.getElementById("usar-sug").onclick = () => { E().acaoEditada = false; mudou(); rerender(); };
+  app.querySelectorAll("[data-verif]").forEach((b) => b.addEventListener("click", () => { E().verificacao = Z.VERIFICACOES[Number(b.dataset.verif)]; E().acaoEditada = true; document.getElementById("f-verificacao").value = E().verificacao; mudou(); vivo(); }));
+  document.getElementById("revisar").onclick = () => irPara(1);
+  document.getElementById("voltar").onclick = () => irPara(i - 1);
+  document.getElementById("refazer").onclick = () => { if (confirm("Apagar as respostas desta página neste aparelho e começar de novo?")) { recomecar(); render(); window.scrollTo(0, 0); } };
+  document.getElementById("pdf").onclick = () => {
+    try {
+      const antes = Z.criterio(E(), calc(), HOJE).antesDoPdf;
+      const info = gerarPDF();
+      window.__ultimoPDF = info;
+      E().pdfBaixado = antes; salvar();
+      document.getElementById("erro-pdf").textContent = "";
+      vivo();
+    } catch (e) { console.error(e); document.getElementById("erro-pdf").textContent = "Não foi possível gerar o PDF agora. Confira a conexão com a internet e tente de novo."; }
+  };
+  vivo();
+}
+
+/* ---------------------------------------------------------------------
+   PDF A4 com jsPDF: página 1 = página 7A; página 2 = anexo «Perguntas para o advogado»
+   --------------------------------------------------------------------- */
+const VERDE = [22, 38, 28], CREME = [245, 241, 232], OURO = [224, 190, 94], CINZA = [70, 86, 75], VERM = [155, 44, 31], OKC = [31, 90, 51], AMBAR = [150, 110, 20];
+const COR_ALERTA = { critico: VERM, ns: [122, 83, 0], atencao: AMBAR, info: OKC };
+const COR_ENC = { encaixa: OKC, condicao: AMBAR, nao: VERM };
+function gerarPDF() {
+  if (!window.jspdf || !window.jspdf.jsPDF) throw new Error("jsPDF não carregou");
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ unit: "mm", format: "a4" });
+  const pt = (t) => String(t ?? "").replace(/²/g, "2").replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/…/g, "...").replace(/[–—−]/g, "-").replace(/≥/g, ">=").replace(/≤/g, "<=").replace(/→/g, "->");
+  const _text = doc.text.bind(doc), _split = doc.splitTextToSize.bind(doc);
+  doc.text = (t, ...a) => _text(Array.isArray(t) ? t.map(pt) : pt(t), ...a);
+  doc.splitTextToSize = (t, ...a) => _split(pt(t), ...a);
+  const W = 210, H = 297, M = 11, CW = W - 2 * M, LIM = H - 15;
+  const r = E(), C = calc(), cr = Z.criterio(r, C, HOJE), Sm = C.somas, P = C.perguntas, dono = r.paraOutro === true;
+  const SEC = Z.paginaTexto(r, C, HOJE), sec = (t) => (SEC.find((x) => x.titulo === t) || { linhas: [] }).linhas;
+  let y = 0;
+  const fonte = (estilo, tam, cor) => { doc.setFont("helvetica", estilo); doc.setFontSize(tam); doc.setTextColor(...(cor || VERDE)); };
+  const par = (t, o = {}) => { const sz = o.size || 6.6; fonte(o.bold ? "bold" : "normal", sz, o.cor); const ls = doc.splitTextToSize(String(t), o.w || CW); const lh = sz * 0.4; ls.forEach((l, k) => doc.text(l, o.x || M, y + k * lh)); y += ls.length * lh + (o.after ?? 0.5); };
+  const titulo = (t, x = M) => { y += 1.3; doc.setFont("times", "bold"); doc.setFontSize(9.2); doc.setTextColor(...VERDE); doc.text(t, x, y); doc.setDrawColor(...OURO); doc.setLineWidth(0.45); doc.line(x, y + 1, x + 26, y + 1); y += 3.9; };
+  const terreno = r.cidadeUF ? "Terreno em " + r.cidadeUF : "";
+  const cabecalho = (sub) => {
+    doc.setFillColor(...CREME); doc.rect(0, 0, W, H, "F");
+    doc.setFillColor(...VERDE); doc.rect(0, 0, W, 11, "F"); doc.setFillColor(...OURO); doc.rect(0, 11, W, 0.8, "F");
+    fonte("normal", 7.2, CREME); doc.text(sub, M, 7.2); doc.text([r.nome, terreno, dataBR(HOJE)].filter(Boolean).join(" · ").slice(0, 70), W - M, 7.2, { align: "right" });
+    y = 17.5;
+  };
+  // ---------- página 1 · página 7A ----------
+  cabecalho("Zion · Dossiê de Desenvolvimento · Página 7A · Parcerias");
+  doc.setFont("times", "bold"); doc.setFontSize(14); doc.setTextColor(...VERDE); doc.text(doc.splitTextToSize("A sua parceria · " + r.projeto, CW)[0], M, y); y += 4;
+  par("As três modalidades com que a Zion trabalha, o encaixe do seu caso, quem entra com o quê e o que levar para a análise. Página irmã da página 7.", { size: 6.6, cor: CINZA, after: 0.8 });
+  if (r.exemplo) { doc.setFillColor(...OURO); doc.roundedRect(M, y - 2.8, CW, 4.6, 1, 1, "F"); fonte("bold", 6.8); doc.text(Z.TEXTOS.exemplo.toUpperCase(), M + 2.5, y + 0.4); y += 4.2; }
+  titulo("De onde você parte");
+  sec("De onde você parte").forEach((l) => par(l, { size: 6.5, after: 0.3 }));
+  titulo("O que você quer resolver");
+  sec("O que você quer resolver").forEach((l) => par(l, { size: 6.5, after: 0.3 }));
+  titulo("As três modalidades");
+  C.encaixe.forEach((x) => { doc.setFillColor(...(COR_ENC[x.status] || CINZA)); doc.circle(M + 1.2, y - 0.9, 1, "F"); par(x.nome + ": " + x.rotulo + (x.motivos.length ? ". " + x.motivos.join(" ") : "."), { size: 6.3, x: M + 3.5, w: CW - 3.5, after: 0.3 }); });
+  const pm = sec("As três modalidades"); par(pm[pm.length - 2], { size: 6.6, bold: true, after: 0.3 }); par(pm[pm.length - 1], { size: 6.4, after: 0.3 });
+  // o quadro
+  titulo("Quem entra com o quê");
+  const larg = [104, 38, 26, 20];
+  const linhaT = (cols, o = {}) => { fonte(o.bold ? "bold" : "normal", o.size || 6.3, o.cor); let x = M; cols.forEach((cc, k) => { const al = k === 2 ? "right" : "left"; doc.text(doc.splitTextToSize(String(cc), larg[k] - 2)[0], al === "left" ? x + 1 : x + larg[k] - 1, y, { align: al }); x += larg[k]; }); doc.setDrawColor(214, 205, 184); doc.setLineWidth(0.12); doc.line(M, y + 0.9, M + CW, y + 0.9); y += 2.85; };
+  linhaT(["Item", "Lado", "Valor", "Origem"], { bold: true, size: 5.9, cor: CINZA });
+  r.quadro.forEach((q) => { const it = Z.item(q.id), v = Z.valorItem(q); linhaT([it.id + ". " + it.nome, Z.nomeLado(q.lado, dono), it.area ? "fora da conta" : v !== null ? brl(v) : it.semValor ? "sem valor" : "em branco", v !== null ? ((Z.ORIGENS.find((o) => o.v === q.origem) || {}).r || "") : ""]); });
+  const sq = sec("Quem entra com o quê"); sq.slice(18, 20).forEach((l, k) => par(l, { size: 6.5, bold: k < 2, after: 0.3 }));
+  par(Z.TEXTOS.somar + " " + Z.TEXTOS.semDivisao + (r.exemplo ? " " + Z.TEXTOS.cabanas : ""), { size: 5.9, cor: CINZA, after: 0.3 });
+  // duas colunas: quem opera e a área | documentos
+  const colW = (CW - 5) / 2, xR = M + colW + 5;
+  let y0 = y;
+  titulo("Quem opera e como a área entra");
+  sec("Quem opera e como a área entra").forEach((l) => par(l, { size: 6.2, w: colW, after: 0.3 }));
+  titulo("O próximo passo");
+  sec("O próximo passo no banco de áreas da Zion").forEach((l) => par(l, { size: 6.2, w: colW, after: 0.3 }));
+  const yE = y; y = y0;
+  titulo("O que levar para a análise", xR);
+  sec("O que levar para a análise").forEach((l, k, a) => par(l, { size: 5.9, x: xR, w: colW, bold: k === a.length - 1, after: 0.15 }));
+  y = Math.max(y, yE) + 0.3;
+  titulo("Perguntas do alinhamento com a Zion");
+  sec("Perguntas do alinhamento com a Zion").forEach((l) => par("- " + l, { size: 6.1, after: 0.15 }));
+  titulo("Atenção");
+  const top = Z.tresPrimeiros(Z.alertas(r, C));
+  if (!top.length) par("Nenhuma das conferências disparou.", { size: 6.4 });
+  top.forEach((a) => { fonte("normal", 6.1); const ls = doc.splitTextToSize(a.tit.toUpperCase() + ": " + a.txt, CW - 4); const h = ls.length * 2.45 + 0.5; doc.setFillColor(...(COR_ALERTA[a.tipo] || VERDE)); doc.rect(M, y - 2.2, 1, h, "F"); fonte("normal", 6.1); ls.forEach((l, k) => doc.text(l, M + 2.5, y + k * 2.45)); y += h + 0.2; });
+  par(Z.INFO.txt, { size: 5.9, cor: CINZA, after: 0.3 });
+  titulo("O que fazer em 30 dias");
+  par(`${(r.acao30 || "").trim() || "em branco"}  ·  Prazo: ${dataBR(r.prazo) || "em branco"}`, { bold: true, size: 6.6, after: 0.3 });
+  par(`Como verificar: ${(r.verificacao || "").trim() || "em branco"}. ${Z.significado(r, C)}`, { size: 6.3, after: 0.3 });
+  y += 0.8;
+  if (cr.antesDoPdf) { doc.setFillColor(...VERDE); doc.roundedRect(M, y - 3.2, 78, 5.2, 1.5, 1.5, "F"); fonte("bold", 6.6, OURO); doc.text("PRONTO PARA LEVAR AO CADASTRO E AO ADVOGADO", M + 2.5, y + 0.4); fonte("normal", 5.9, CINZA); doc.text(doc.splitTextToSize(Z.proximaEtapa(r), CW - 82).slice(0, 2), M + 81, y - 0.6); y += 4.6; }
+  else par(`Primeira versão: ainda falta ${cr.faltas.length - (r.pdfBaixado ? 0 : 1)} item(ns) do critério de conclusão (veja a ficha).`, { size: 6.2, cor: VERM, after: 0.4 });
+  par(`${Z.TEXTOS.dossie} ${Z.TEXTOS.naoEnvia}`, { size: 6.2, bold: true, after: 0 });
+  const yPagina1 = y;
+  // ---------- página 2 · anexo ----------
+  doc.addPage(); cabecalho("Zion · Dossiê de Desenvolvimento · Página 7A · Anexo · Perguntas para o advogado");
+  doc.setFont("times", "bold"); doc.setFontSize(14); doc.setTextColor(...VERDE); doc.text("Anexo · Perguntas para o advogado", M, y); y += 5;
+  if (r.exemplo) par(Z.TEXTOS.exemplo, { bold: true, size: 7 });
+  par("Leve esta página à conversa com o advogado. Anote a resposta, a data e o nome de quem respondeu. Nada assinado antes. " + Z.TEXTOS.juridico, { size: 7.4, cor: CINZA, after: 1.2 });
+  titulo("Como a área entra");
+  par(sec("Quem opera e como a área entra")[1], { size: 7.4, after: 0.6 });
+  par(Z.TEXTOS.areaUso + " " + Z.TEXTOS.areaCapital, { size: 7, cor: CINZA, after: 0.6 });
+  par(Z.TEXTOS.scp + " " + Z.TEXTOS.spe, { size: 7, cor: CINZA, after: 0.6 });
+  titulo("As perguntas");
+  P.advogado.forEach((x, k) => { par(`${k + 1}. ${x.t}${x.origem === "auto" ? " (veio das suas respostas)" : ""}`, { size: 7.6, bold: true, after: 0.4 }); par("Resposta: ________________________________________________   Data: ___/___/______   Quem respondeu: ____________________", { size: 6.8, cor: CINZA, after: 1.6 }); });
+  titulo("Quero por escrito");
+  par(sec("Quem opera e como a área entra")[2], { size: 7.4, after: 0.6 });
+  titulo("Pergunta para o contador");
+  par(P.contador || "em branco", { size: 7.6, bold: true, after: 0.4 });
+  par("Resposta: ________________________________________________   Data: ___/___/______", { size: 6.8, cor: CINZA, after: 1.2 });
+  titulo("Próxima etapa");
+  Z.PROXIMOS.forEach((x, k) => par(`${k + 1}. ${x}`, { size: 7, after: 0.4 }));
+  par(Z.TEXTOS.aviso, { size: 6.6, cor: CINZA, after: 0.4 });
+  const n = doc.getNumberOfPages();
+  for (let k = 1; k <= n; k++) {
+    doc.setPage(k); doc.setDrawColor(214, 205, 184); doc.setLineWidth(0.2); doc.line(M, H - 12, W - M, H - 12);
+    fonte("normal", 5.8, CINZA); doc.text(doc.splitTextToSize(Z.TEXTOS.avisoFixo + " " + Z.TEXTOS.naoEnvia, CW - 14), M, H - 9);
+    doc.text(`${k}/${n}`, W - M, H - 9, { align: "right" });
+  }
+  const arq = "Pagina-7A-Parcerias-" + (r.projeto || "projeto").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".pdf";
+  doc.save(arq);
+  return { arquivo: arq, paginas: n, yPagina1, limitePagina1: LIM };
+}
+
+/* ---------- início ---------- */
+window.ZionParcerias = { get estado() { return S; }, calcular: calc };
+(function iniciar() {
+  const salvo = carregar();
+  if (salvo) { S = salvo; if (salvo.passo > 0) { S.retomar = true; S.passoSalvo = salvo.passo; S.passo = 0; } }
+  semear();
+  render();
+})();
+</script>
+</body>
+</html>

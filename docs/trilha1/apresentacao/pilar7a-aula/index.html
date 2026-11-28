@@ -1,0 +1,1179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aprofundamento 7A · Parcerias com a Zion</title>
+<link rel="stylesheet" href="../_motor/deck.css">
+<style>
+/* ===== aula principal: interface própria (o motor não muda) ===== */
+.zd-ui,.zd-bar{display:none!important}
+.sv{display:inline-flex;gap:12px;align-items:baseline;font-size:28px;line-height:1.4;padding:16px 22px;border-radius:12px;background:#F8E3DE;color:#4A140D;border-left:7px solid var(--erro);max-width:1500px}
+.sv b{font-size:18px;letter-spacing:3px;text-transform:uppercase;color:var(--erro);flex:none}
+.esc .sv,.foto .sv{background:rgba(181,69,47,.28);color:#F5F1E8}
+.esc .sv b,.foto .sv b{color:#F2B3A6}
+.figs{display:flex;gap:24px;justify-content:center}
+.figs img{height:600px;width:auto;border-radius:18px;box-shadow:0 2px 0 rgba(22,38,28,.06)}
+.lado .figs img{height:640px}
+.lado .figs:not(.um) img{height:470px}
+.lado:has(.figs:not(.um)){grid-template-columns:1.15fr .85fr;gap:48px}
+.docs2 .card{padding:24px 30px;gap:8px}.docs2 .card h3{font-size:34px}.docs2 .card p{font-size:23px}.docs2 .card .n{font-size:40px}.docs2 .sv{font-size:20px!important;padding:8px 14px}
+.lado.l2{grid-template-columns:1fr 1fr}
+.fig-larga{width:100%;max-height:420px;object-fit:contain;border-radius:18px}
+.caixa-txt{font-size:30px;line-height:1.45;max-width:1500px}
+/* vídeo */
+.vid-wrap{display:flex;flex-direction:column;align-items:center;gap:18px}
+.vid{width:1180px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 8px 40px rgba(0,0,0,.35)}
+.lk{color:#E0BE5E;font-weight:600;margin-left:6px}.fz-moldura{width:1600px;max-width:100%;height:620px;border:1.5px solid #B08D3A;border-radius:16px;overflow:hidden;background:#F5F1E8}.fz-moldura iframe{width:100%;height:100%;border:0;display:block}@media (max-width:900px){.fz-moldura{width:100%;height:70vh}}
+.vid iframe{width:100%;height:100%;border:0;display:block}
+.vid-pe{display:flex;gap:28px;align-items:center;font-size:24px;color:#D9D3C4}
+.vid-pe a{color:var(--ouro);font-weight:700}
+/* pergunta */
+.s.q{padding-top:110px;padding-bottom:96px}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"txt dir" "info dir";grid-template-rows:auto 1fr;gap:22px 60px;height:860px}
+.pg-txt{grid-area:txt;display:flex;flex-direction:column;gap:16px}
+.pg-info{grid-area:info;overflow:auto;min-height:0;display:flex;flex-direction:column;gap:12px;padding-right:10px}
+.pg-dir{grid-area:dir;background:#fff;border-radius:22px;padding:30px 34px;border:1px solid rgba(22,38,28,.1);display:flex;flex-direction:column;gap:14px;overflow:auto;min-height:0;align-self:start;max-height:860px}
+.pg .k b{color:var(--tinta)}
+.pg h2{font-size:52px;line-height:1.12}
+.pg .cita{font-size:24px;line-height:1.45;font-style:italic;color:var(--ouro2);border-left:5px solid var(--ouro);padding-left:18px}
+.pg .expl{font-size:25px;line-height:1.45;color:var(--cinza)}
+.cx{border-radius:14px;padding:16px 20px;font-size:21px;line-height:1.5}
+.cx h4{font-size:15px;letter-spacing:3px;text-transform:uppercase;margin:0 0 6px;color:var(--ouro2)}
+.cx p{margin:0 0 6px}.cx ul{margin:0;padding-left:22px}.cx li{margin:4px 0}
+.cx.porque{background:#fff;border:1px solid rgba(22,38,28,.12)}
+.cx.onde{background:#EEF3EC;border:1px solid #C9D8C6}
+.cx.marina{background:#fff;border:2px dashed var(--ouro2)}
+.rot-r{font-size:16px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro2);font-weight:700}
+.cn{display:flex;gap:12px;align-items:stretch}
+.cn input{flex:1;min-width:0;font:600 42px var(--sans);color:var(--tinta);padding:0 24px;height:92px;border:3px solid #B9AE95;border-radius:16px;background:#fff}
+.cn input:disabled{background:var(--creme2);opacity:.6}
+.cn .un{display:flex;align-items:center;padding:0 22px;background:var(--creme2);border-radius:16px;font-size:28px;font-weight:700}
+.pg input:focus,.pg textarea:focus,.pg select:focus,.opc:focus-visible,.perfil input:focus,.perfil select:focus{outline:4px solid var(--ouro);outline-offset:2px}
+.pg textarea{width:100%;font:500 28px/1.4 var(--sans);color:var(--tinta);padding:16px 20px;border:3px solid #B9AE95;border-radius:16px;min-height:150px;resize:vertical}
+.ops2{display:flex;flex-direction:column;gap:10px}
+.opc{font:inherit;font-size:25px;line-height:1.3;text-align:left;padding:14px 20px;border-radius:14px;border:2px solid rgba(22,38,28,.18);background:#fff;color:var(--tinta);cursor:pointer;display:flex;gap:16px;align-items:center;min-height:68px;width:100%;transition:background .15s,border-color .15s}
+.opc:hover{border-color:var(--ouro2)}
+.opc .mk{flex:none;width:32px;height:32px;border-radius:50%;border:3px solid var(--ouro);display:flex;align-items:center;justify-content:center}
+.opc.multi .mk{border-radius:8px}
+.opc[aria-pressed=true]{border-color:var(--verde);background:#EAF1E7}
+.opc[aria-pressed=true] .mk{background:var(--verde);border-color:var(--verde)}
+.opc[aria-pressed=true] .mk::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--ouro)}
+.opc.multi[aria-pressed=true] .mk::after{border-radius:3px}
+.opc.ns{border-style:dashed;justify-content:center;font-weight:700;color:var(--verde)}
+.opc.ns[aria-pressed=true]{background:var(--verde);color:var(--creme)}
+.opc.peq{font-size:21px;min-height:54px;padding:10px 16px}
+.opc.peq .mk{width:26px;height:26px}
+.fonte-bx{display:flex;flex-direction:column;gap:8px}
+.fonte-bx[hidden]{display:none}
+.fb{font-size:23px;line-height:1.45;padding:14px 18px;border-radius:12px;display:none}
+.fb.on{display:block;animation:zdIn .35s}
+.fb b{display:block;font-size:15px;letter-spacing:3px;text-transform:uppercase;margin-bottom:4px}
+.fb.ok{background:#E1EFE3;color:#173F25;border-left:6px solid var(--ok)}
+.fb.at{background:#FBEFD2;color:#3F2B00;border-left:6px solid #B98A1C}
+.fb.er{background:#F8E3DE;color:#4A140D;border-left:6px solid var(--erro)}
+.fb.in{background:var(--creme);color:var(--tinta);border-left:6px solid var(--ouro)}
+.st{font-size:17px;color:var(--cinza);min-height:1.2em}
+.resumo-mini{background:var(--creme);border-radius:12px;padding:10px 16px;font-size:20px}
+.resumo-mini div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid rgba(22,38,28,.12);padding:6px 0}
+.resumo-mini div:last-child{border:0}
+/* perfil */
+.perfil{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;max-width:1500px}
+.perfil label{display:flex;flex-direction:column;gap:8px;font-size:24px;font-weight:600}
+.perfil input,.perfil select{font:500 32px var(--sans);color:var(--tinta);padding:0 20px;height:80px;border:3px solid #B9AE95;border-radius:14px;background:#fff}
+/* resultado */
+.rs{display:grid;grid-template-columns:.95fr 1.05fr;gap:40px;min-height:0;height:830px}
+.rs-esq,.rs-dir{display:flex;flex-direction:column;gap:16px;min-height:0;overflow:auto;padding-right:8px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.nums div{background:var(--verde);color:var(--creme);border-radius:16px;padding:18px 22px}
+.nums small{display:block;font-size:18px;opacity:.85}
+.nums strong{display:block;font-family:var(--serif);font-size:48px;color:var(--ouro);line-height:1.15}
+.leit{background:var(--verde);color:var(--creme);border:3px solid var(--ouro);border-radius:18px;padding:20px 24px;font-size:21px;line-height:1.45}
+.leit .rot{font-family:var(--serif);font-size:42px;color:var(--ouro)}
+.al{border-radius:12px;padding:12px 16px;font-size:19px;line-height:1.45;border-left:6px solid}
+.al b{display:block;font-size:14px;letter-spacing:2px;text-transform:uppercase}
+.al.critico{background:#F8E3DE;border-color:var(--erro);color:#4A140D}
+.al.ns,.al.tarefa{background:#FBEFD2;border-color:#7A5300;color:#3F2B00}
+.al.sem,.al.atencao{background:#FFF7E6;border-color:#B98A1C;color:#3F2B00}
+.al.info,.al.ok{background:#EEF3EC;border-color:var(--ok);color:#173F25}
+.rs h3{font-size:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:17px;padding:6px 12px;border-radius:99px;background:#E1EFE3;color:#173F25;font-weight:600}
+.btn-g{display:inline-flex;align-items:center;justify-content:center;gap:14px;font:700 34px var(--sans);padding:26px 46px;border-radius:999px;background:var(--ouro);color:var(--verde);text-decoration:none;border:0;cursor:pointer;min-height:72px}
+.btn-g:focus-visible{outline:4px solid #fff;outline-offset:3px}
+.btn-s2{font:600 22px var(--sans);padding:12px 22px;border-radius:12px;border:2px solid var(--ouro);background:transparent;color:inherit;cursor:pointer}
+.anote{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;font-size:24px;max-width:1500px}
+.anote div{border-bottom:1px solid rgba(255,255,255,.15);padding:8px 0;display:flex;justify-content:space-between;gap:20px}
+.anote span{color:#BFB8A8}
+.toast{position:fixed;left:50%;top:14px;transform:translateX(-50%);background:var(--verde);color:var(--creme);border:1px solid var(--ouro);padding:10px 18px;border-radius:10px;font:500 15px var(--sans);z-index:60;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.on{opacity:1}
+/* barra de navegação da aula */
+.nav-aula{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;gap:14px;padding:8px 14px;background:rgba(11,19,14,.94);border-top:1px solid rgba(201,168,76,.45);font:600 14px var(--sans);color:#F5F1E8}
+.nav-aula button{font:700 15px var(--sans);min-height:44px;min-width:96px;padding:0 16px;border-radius:10px;border:1px solid var(--ouro);background:transparent;color:#F5F1E8;cursor:pointer}
+.nav-aula button.ir{background:var(--ouro);color:var(--verde)}
+.nav-aula .meio{flex:1;display:flex;flex-direction:column;gap:5px;min-width:0}
+.nav-aula .linha1{display:flex;justify-content:space-between;gap:10px;white-space:nowrap;overflow:hidden}
+.nav-aula #n-sl{opacity:.7}.nav-aula .ct{display:none}
+@media (max-width:820px),(max-height:520px){.nav-aula .ct{display:inline}}
+.nav-aula .trilho{height:7px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden}
+.nav-aula .trilho i{display:block;height:100%;width:0;background:var(--ouro);transition:width .3s}
+.zd-vp{bottom:61px}
+/* ===== celular e telas baixas ===== */
+@media (max-width:820px),(max-height:520px){
+  html,body{overflow:auto;height:auto;background:var(--creme)}
+  .zd-vp{position:static;display:block}
+  .zd-stage{width:auto;height:auto;transform:none!important}
+  .zd-tinta{display:none}
+  .s{position:relative;inset:auto;padding:50px 16px 96px;min-height:100vh;min-height:100dvh}
+  .s.on{display:flex;justify-content:flex-start;gap:16px}
+  .s.q{padding-top:50px;padding-bottom:96px}
+  .s .topo{top:14px;left:16px;right:16px;font-size:10px;letter-spacing:2px}
+  .s .topo img{height:20px}
+  .s .bg::after{background:linear-gradient(180deg,rgba(11,19,14,.9),rgba(11,19,14,.8))}
+  .k{font-size:12px;letter-spacing:2px}
+  h1{font-size:40px} h2{font-size:27px!important;line-height:1.15} h3{font-size:20px}
+  .lead{font-size:17px} .sm{font-size:14px}
+  .lista{font-size:17px!important;gap:10px} .lista li{gap:12px} .lista li::before{width:9px;height:9px;transform:translateY(-2px)}
+  .lista.num li::before{width:28px;height:28px;font-size:15px}
+  .grid.g2,.grid.g3,.grid.g4,.lado,.lado.l2,.trio,.exe,.anote,.perfil,.rs,.nums{grid-template-columns:1fr!important;gap:12px}
+  .card{padding:14px 16px;gap:6px} .card h3{font-size:19px} .card p{font-size:15px} .card .n{font-size:30px}
+  .figs{flex-wrap:wrap;gap:10px} .figs img,.lado .figs img{height:auto;width:calc(50% - 5px);max-width:260px;border-radius:12px}
+  .figs.um img{width:70%}
+  .fig-larga{max-height:220px}
+  .citacao{font-size:21px!important} .citacao::before{font-size:46px;vertical-align:-16px}
+  .caixa-txt{font-size:16px}
+  table.t{font-size:14px!important} table.t th{font-size:10px;letter-spacing:1px;padding:8px 6px} table.t td{padding:8px 6px}
+  .pq{min-height:130px!important} .pq .fr,.pq .vs{padding:14px 16px;gap:6px} .pq .fr h3{font-size:19px!important} .pq .vs p,.pq .fr p{font-size:15px!important} .pq .vs b,.pq .fr .dica{font-size:11px;letter-spacing:2px}
+  .quiz{gap:12px} .quiz .q{font-size:21px!important} .quiz .ops{grid-template-columns:1fr;gap:10px} .quiz .op{font-size:16px;padding:12px 14px;gap:12px} .quiz .op .l{width:30px;height:30px} .quiz .exp{font-size:15px;padding:12px 14px}
+  .conta{font-size:15px!important;gap:8px!important} .conta .eq{padding:10px 12px;gap:10px}
+  .sim{grid-template-columns:1fr!important;gap:14px!important} .sim .ctl{gap:10px!important} .sim label{font-size:15px} .sim label output{font-size:17px} .sim label small{font-size:12px} .sim input[type=range]{height:36px}
+  .sim .res{padding:16px;gap:8px} .sim .linha{font-size:15px;padding-bottom:6px} .sim .linha.tot{font-size:18px} .sim .aviso{font-size:14px;padding:10px 12px} .sim .reset,.btn-s2{font-size:14px;padding:10px 14px} .sim .ajustado{font-size:11px}
+  .selo{font-size:10px;letter-spacing:1px;padding:4px 8px}
+  .num-bg{display:none}
+  .sv{font-size:15px;padding:10px 12px;gap:8px;flex-direction:column} .sv b{font-size:11px;letter-spacing:2px}
+  .vid{width:100%;border-radius:10px} .vid-pe{font-size:14px;flex-wrap:wrap;gap:10px}
+  .pg>*,.rs>*,.s.on>*{min-width:0;max-width:100%}
+  .pg{width:100%;grid-template-columns:minmax(0,1fr);grid-template-areas:"txt" "dir" "info";grid-template-rows:auto;height:auto;gap:14px}
+  .pg-info{overflow:visible;padding:0} .pg-dir{padding:16px;max-height:none;overflow:visible;border-radius:14px;gap:10px}
+  .pg h2{font-size:23px!important} .pg .cita{font-size:14px;padding-left:12px;border-left-width:4px} .pg .expl{font-size:15px}
+  .cx{font-size:14px;padding:12px 14px} .cx h4{font-size:11px;letter-spacing:2px} .rot-r{font-size:11px;letter-spacing:2px}
+  .cn input{font-size:22px;height:56px;padding:0 14px;border-width:2px;border-radius:12px} .cn .un{font-size:15px;padding:0 12px;border-radius:12px}
+  .pg textarea{font-size:16px;min-height:110px;border-width:2px}
+  .opc,.opc.peq{font-size:16px;min-height:52px;padding:10px 14px;gap:12px;border-radius:12px} .opc .mk,.opc.peq .mk{width:22px;height:22px;border-width:2px} .opc[aria-pressed=true] .mk::after{width:8px;height:8px}
+  .fb{font-size:15px;padding:10px 12px} .fb b{font-size:11px;letter-spacing:2px} .st{font-size:13px}
+  .resumo-mini{font-size:14px}
+  .perfil label{font-size:15px} .perfil input,.perfil select{font-size:17px;height:52px;border-width:2px}
+  .rs{height:auto} .rs-esq,.rs-dir{overflow:visible;padding:0}
+  .nums strong{font-size:26px} .nums small{font-size:12px} .nums div{padding:12px 14px}
+  .leit{font-size:15px;padding:14px} .leit .rot{font-size:24px}
+  .al{font-size:14px;padding:10px 12px} .al b{font-size:11px} .rs h3{font-size:19px} .chips span{font-size:13px}
+  .btn-g{font-size:18px;padding:16px 22px;width:100%;min-height:56px}
+  .anote{font-size:15px}
+  .nav-aula{padding:8px 10px;gap:8px} .nav-aula button{min-width:84px;min-height:48px;font-size:15px}
+  .nav-aula .linha1{font-size:12px}
+  .nav-aula .linha1 #n-sl,.nav-aula .lg{display:none}
+}
+/* ===== (molde da 6B) peças próprias desta aula (copiadas da aula da 6A) (o motor não muda) ===== */
+.s.esc.sem-topo{justify-content:center}
+.card .rot{font-size:18px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--ouro2)}
+.esc .card .rot{color:var(--ouro)}
+.card.chave{border-left:8px solid var(--ouro)}
+.card.erro{border-left:8px solid var(--erro)}
+.card.erro .rot{color:var(--erro)}
+.parte .grid.g2 .card h3{font-size:36px;line-height:1.22}
+.parte .grid.g2{max-width:1560px}
+.entra{font-size:26px;line-height:1.5;color:var(--cinza);max-width:1560px}
+.entra b{color:var(--tinta)}
+.citacao.m{font-size:44px;max-width:1560px}
+.citacao.m::before{font-size:96px;vertical-align:-34px}
+.lista.duas-col{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;column-gap:64px;row-gap:22px;max-width:1600px}
+.lista.duas-col.r4{grid-template-rows:repeat(4,auto)}
+.lista.duas-col.r5{grid-template-rows:repeat(5,auto)}
+table.t.compacta{font-size:27px;max-width:1500px}
+table.t.compacta th,table.t.compacta td{padding:7px 18px}
+table.t tr.sub td{font-weight:700;background:rgba(201,168,76,.14)}
+table.t tr.tot td{font-weight:700;background:var(--verde);color:var(--creme)}
+table.t tr.fora td{color:var(--cinza);font-style:italic}
+.pq.cm{min-height:228px}
+.pq.cm .fr h3{font-size:34px;line-height:1.2}
+.pq.cm .vs p{font-size:25px;line-height:1.4}
+.pq.cm .fr,.pq.cm .vs{padding:24px 28px;gap:8px}
+.pq .vs.verde{background:#2F7A4A;color:#fff}
+.pq .vs.amarelo{background:#E2B63F;color:#2B2000}
+.pq .vs.vermelho{background:var(--erro);color:#fff}
+.pq .vs.verde b,.pq .vs.vermelho b{color:#fff}
+.pq .vs.amarelo b{color:#2B2000}
+.quiz.cmp .q{font-size:42px}
+.quiz.cmp .op{font-size:27px;padding:16px 22px}
+.quiz.cmp .op .l{width:44px;height:44px}
+.quiz.cmp .exp{font-size:24px;padding:14px 22px}
+.quiz.op4 .op{font-size:25px;padding:16px 22px}
+.degraus{display:flex;gap:10px;max-width:1600px}
+.degraus div{flex:1;padding:22px 14px;border-radius:14px;text-align:center;font-size:30px;font-weight:700;background:var(--creme2);color:var(--cinza);border:3px solid transparent}
+.degraus div.at{background:var(--verde);color:var(--ouro);border-color:var(--ouro)}
+.degraus small{display:block;font-size:18px;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-top:6px;color:inherit}
+.sim select{grid-column:1/-1;font:600 26px var(--sans);height:64px;padding:0 16px;border:2px solid #B9AE95;border-radius:12px;background:#fff;color:var(--tinta)}
+.pg .lista{font-size:30px;gap:14px}
+.pg h3.perg{font-family:var(--serif);font-size:36px;line-height:1.2}
+.legenda{font-size:22px;line-height:1.5;color:#D9D3C4;max-width:1150px;border-left:4px solid var(--ouro);padding-left:16px}
+.s.foto .lista{max-width:1150px;font-size:34px}
+@media (max-width:820px),(max-height:520px){
+  .card .rot{font-size:11px;letter-spacing:2px}
+  .parte .grid.g2 .card h3{font-size:19px}
+  .entra{font-size:14px}
+  .citacao.m{font-size:19px!important} .citacao.m::before{font-size:40px;vertical-align:-14px}
+  .lista.duas-col{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none!important}
+  table.t.compacta{font-size:13px!important} table.t.compacta th,table.t.compacta td{padding:6px 6px}
+  .pq.cm{min-height:118px!important} .pq.cm .fr h3{font-size:18px!important} .pq.cm .vs p{font-size:14px!important} .pq.cm .fr,.pq.cm .vs{padding:12px 14px;gap:4px}
+  .quiz.cmp .q{font-size:19px!important} .quiz.cmp .op,.quiz.op4 .op{font-size:15px;padding:10px 12px} .quiz.cmp .op .l{width:28px;height:28px} .quiz.cmp .exp{font-size:14px;padding:10px 12px}
+  .degraus{flex-wrap:wrap;gap:6px} .degraus div{flex:1 1 calc(50% - 6px);font-size:15px;padding:10px 6px;border-width:2px} .degraus small{font-size:10px;letter-spacing:1px}
+  .sim select{font-size:16px;height:48px}
+  .pg .lista{font-size:16px!important;gap:8px} .pg h3.perg{font-size:19px}
+  .legenda{font-size:13px;padding-left:10px}
+  .s.foto .lista{font-size:17px!important}
+}
+/* ===== (molde da 6B) os seis degraus (número grande ao fundo, como o .bloco do motor) ===== */
+.s.parte .num-bg{position:absolute;right:80px;bottom:-60px;font-family:var(--serif);font-size:620px;line-height:1;color:rgba(201,168,76,.10);z-index:0;pointer-events:none}
+table.t.p6a{font-size:25px;max-width:1660px}
+table.t.p6a th,table.t.p6a td{padding:9px 18px;vertical-align:top}
+table.t.p6a td:first-child{width:38%}
+table.t.dif{font-size:24px;max-width:1700px}
+table.t.dif th,table.t.dif td{padding:8px 16px}
+table.t td.v{white-space:nowrap;text-align:right}
+table.t td.v.e{text-align:left;white-space:normal}
+.rot-ref{font-size:20px;line-height:1.45;color:var(--cinza);max-width:1600px;font-style:italic}
+.esc .rot-ref{color:#D9D3C4}
+.cx.veio{background:#FFF7E6;border:1px solid #E7C980}
+.cx.veio .btn-s2{margin-top:6px;color:var(--tinta)}
+.cx[hidden]{display:none!important}
+.eco{font-size:26px;line-height:1.45;max-width:1600px;padding:12px 18px;border-radius:12px;background:#EEF3EC;color:#173F25;border-left:6px solid var(--ok)}
+.eco:empty{display:none}
+.conta.media{font-size:30px;max-width:1500px;gap:12px}
+.lista.prox{font-size:26px;gap:10px;max-width:1500px}
+.s.prox .aviso-ed{font-size:18px}
+.s.prox h2{font-size:56px}
+.s.prox{gap:16px}
+.s.prox .sm{max-width:1500px}
+/* a ficha dentro da aula (o mesmo encaixe da aula do Pilar 6) */
+.s.diag{padding:40px 70px 24px;gap:12px;justify-content:flex-start}
+.diag-txt{font-size:27px;line-height:1.4;max-width:1780px;color:var(--tinta);font-weight:500}
+.diag-box{position:relative;width:1780px;height:886px;border-radius:18px;overflow:hidden;background:var(--creme2);border:3px solid var(--ouro);flex:none}
+.diag-box iframe{position:absolute;left:0;top:0;width:1774px;height:880px;border:0;transform-origin:0 0;background:#F5F1E8;display:block}
+.diag-vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:28px;color:var(--cinza);padding:40px;text-align:center}
+.diag-vazio[hidden]{display:none!important}
+.diag-pe{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:21px;color:var(--cinza);width:1780px}
+.diag-pe a{color:var(--ouro2);font-weight:600}
+@media (max-width:820px),(max-height:520px){
+  table.t.p6a,table.t.dif{font-size:12px!important} table.t.p6a th,table.t.p6a td,table.t.dif th,table.t.dif td{padding:6px 5px}
+  .rot-ref{font-size:12px}
+  .eco{font-size:14px;padding:10px 12px}
+  .conta.media{font-size:15px!important}
+  .lista.prox{font-size:15px!important;gap:8px}
+  .s.prox .aviso-ed{font-size:12px}
+  .s.diag{padding:24px 12px 96px;gap:10px}
+  .diag-txt{font-size:15px}
+  .diag-box{width:100%;height:76vh;height:76dvh;border-radius:12px;border-width:2px}
+  .diag-box iframe{width:100%!important;height:100%!important;transform:none!important}
+  .diag-vazio{font-size:15px}
+  .diag-pe{width:100%;font-size:14px;flex-wrap:wrap;gap:8px}
+}
+/* ===== (molde da 6B) ajustes próprios ===== */
+.grid.g3.cinco{grid-template-columns:repeat(3,1fr)}
+table.t.marina{font-size:26px;max-width:1600px}
+table.t.marina th,table.t.marina td{padding:6px 18px}
+table.t.marina td.o{color:var(--cinza);font-size:21px}
+table.t.ano1{font-size:25px;max-width:1700px}
+table.t.ano1 th,table.t.ano1 td{padding:8px 14px}
+.nota-p6{font-size:26px;line-height:1.5;max-width:1600px;padding:16px 22px;border-radius:14px;background:#fff;border:2px dashed var(--ouro2);color:var(--tinta)}
+.nota-p6 b{color:var(--ouro2)}
+.sim .linha.passo b{font-size:30px}
+@media (max-width:820px),(max-height:520px){
+  table.t.marina,table.t.ano1{font-size:12px!important} table.t.marina th,table.t.marina td,table.t.ano1 th,table.t.ano1 td{padding:5px 5px}
+  table.t.marina td.o{font-size:11px}
+  .nota-p6{font-size:14px;padding:10px 12px}
+  .grid.g3.cinco{grid-template-columns:1fr}
+}
+/* ===== 7A: peças próprias desta aula (o motor não muda) ===== */
+.fases .bt span{font-size:24px;max-width:250px}
+.fases .painel{min-height:250px;padding:30px 40px}
+.fases .painel p{font-size:28px}
+.mod .card{gap:10px;padding:28px 32px}
+.mod .card h3{font-size:32px;line-height:1.25}
+.mod .card p{font-size:25px}
+.mod .card.zion{border-left:8px solid var(--ouro)}
+.mod .card.opera{border-left:8px solid var(--verde3, #2B4634)}
+.av7{font-size:22px;line-height:1.45;color:var(--cinza);max-width:1600px}
+.esc .av7{color:#D9D3C4}
+.av7 b{color:var(--ouro2)}
+.esc .av7 b{color:var(--ouro)}
+.juri{display:inline-flex;gap:12px;align-items:baseline;font-size:24px;line-height:1.45;padding:14px 20px;border-radius:12px;background:#FFF7E6;color:#3F2B00;border-left:7px solid #B98A1C;max-width:1600px}
+.juri b{font-size:16px;letter-spacing:3px;text-transform:uppercase;color:#7A5300;flex:none}
+.esc .juri{background:rgba(201,168,76,.18);color:#F5F1E8}
+.esc .juri b{color:var(--ouro)}
+.adv{font-size:28px;line-height:1.4;padding:16px 22px;border-radius:14px;background:#fff;border:2px dashed var(--ouro2);color:var(--tinta);max-width:1600px}
+.adv b{display:block;font-size:16px;letter-spacing:3px;text-transform:uppercase;color:var(--ouro2);margin-bottom:4px}
+.pq.q4{min-height:250px}
+.pq.q4 .fr h3{font-size:38px}
+.pq.q4 .vs p{font-size:25px;line-height:1.4}
+.pq.q4 .fr,.pq.q4 .vs{padding:24px 30px;gap:8px}
+.pq.enc{min-height:330px}
+.pq.enc .fr h3{font-size:32px;line-height:1.2}
+.pq.enc .vs p{font-size:22px;line-height:1.4}
+.pq.enc .vs ul{margin:0;padding-left:22px;font-size:22px;line-height:1.38}
+.pq.enc .fr,.pq.enc .vs{padding:22px 26px;gap:6px}
+table.t.p7{font-size:25px;max-width:1660px}
+table.t.p7 th,table.t.p7 td{padding:8px 16px;vertical-align:top}
+table.t.p7 td.o{color:var(--cinza);font-size:21px}
+table.t.res7{font-size:23px;max-width:1720px}
+table.t.res7 th,table.t.res7 td{padding:8px 14px;vertical-align:top}
+.docs7 .card{padding:22px 26px;gap:8px}
+.docs7 .card h3{font-size:30px}
+.docs7 .card ul{margin:0;padding-left:24px;font-size:22px;line-height:1.45;color:var(--cinza)}
+.docs7 .card ul li{margin:3px 0}
+.perg7 .card{padding:22px 26px;gap:8px}
+.perg7 .card h3{font-size:30px}
+.perg7 .card ul{margin:0;padding-left:24px;font-size:21px;line-height:1.42;color:var(--cinza)}
+.perg7 .card ul li{margin:4px 0}
+.frase7{font-family:var(--serif);font-size:44px;line-height:1.25;color:var(--ouro2);max-width:1600px}
+.esc .frase7{color:var(--ouro)}
+.botoes{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.btn-g.claro{background:transparent;color:var(--creme);border:3px solid var(--ouro)}
+/* o quadro clicável (simulador do motor, com uma escolha por linha) */
+.sim.quadro{grid-template-columns:1.15fr .85fr;gap:44px}
+.quadro table.qd{width:100%;border-collapse:collapse;font-size:18px}
+.quadro table.qd th{font-size:15px;letter-spacing:2px;text-transform:uppercase;text-align:left;color:var(--ouro2);padding:4px 8px;border-bottom:2px solid rgba(22,38,28,.15)}
+.quadro table.qd td{padding:1px 8px;border-bottom:1px solid rgba(22,38,28,.08);vertical-align:middle}
+.quadro table.qd td.v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.quadro table.qd tr.fixo td{color:var(--cinza);font-style:italic}
+.sim.quadro select{grid-column:auto;font:600 16px var(--sans);height:30px;padding:0 8px;border:2px solid #B9AE95;border-radius:9px;background:#fff;color:var(--tinta);width:150px}
+.quadro .res .linha{font-size:24px}
+.quadro .res .linha.tot{font-size:26px}
+.quadro .res .aviso{font-size:20px}
+@media (max-width:820px),(max-height:520px){
+  .fases .linha{flex-wrap:wrap;gap:10px} .fases .linha::before{display:none} .fases .bt{flex:1 1 30%} .fases .bt .bol{width:44px;height:44px;font-size:20px} .fases .bt span{font-size:13px}
+  .fases .painel{grid-template-columns:1fr;gap:10px;padding:14px 16px;min-height:0} .fases .painel p{font-size:15px} .fases .painel h4{font-size:11px} .fases .painel .vazio{font-size:15px}
+  .mod .card{padding:14px 16px;gap:6px} .mod .card h3{font-size:18px} .mod .card p{font-size:14px}
+  .av7{font-size:13px}
+  .juri{font-size:14px;padding:10px 12px;flex-direction:column;gap:4px} .juri b{font-size:11px;letter-spacing:2px}
+  .adv{font-size:15px;padding:10px 12px} .adv b{font-size:11px;letter-spacing:2px}
+  .pq.q4,.pq.enc{min-height:150px!important} .pq.q4 .fr h3,.pq.enc .fr h3{font-size:18px!important} .pq.q4 .vs p,.pq.enc .vs p,.pq.enc .vs ul{font-size:13px!important} .pq.q4 .fr,.pq.q4 .vs,.pq.enc .fr,.pq.enc .vs{padding:12px 14px;gap:4px}
+  .pq.enc{min-height:190px!important}
+  table.t.p7,table.t.res7{font-size:12px!important} table.t.p7 th,table.t.p7 td,table.t.res7 th,table.t.res7 td{padding:5px 5px} table.t.p7 td.o{font-size:11px}
+  .docs7 .card,.perg7 .card{padding:12px 14px} .docs7 .card h3,.perg7 .card h3{font-size:17px} .docs7 .card ul,.perg7 .card ul{font-size:13px;padding-left:18px}
+  .frase7{font-size:20px}
+  .botoes{flex-direction:column;gap:10px;align-items:stretch}
+  .sim.quadro{grid-template-columns:1fr!important}
+  .quadro table.qd{font-size:12px} .quadro table.qd th{font-size:10px;letter-spacing:1px;padding:3px 4px} .quadro table.qd td{padding:3px 4px}
+  .sim.quadro select{font-size:13px;height:32px;width:96px;padding:0 4px;border-radius:7px}
+  .quadro .res .linha,.quadro .res .linha.tot{font-size:14px} .quadro .res .aviso{font-size:13px}
+}
+</style>
+<script>
+/* Trilha 1 · Pilar 7 · Aprofundamento 7A · Parcerias com a Zion · aula interativa (versão 1, 28/11/2026).
+   Roteiro: producao/trilha1-aprofundamento/03-parcerias/ROTEIRO_APRESENTACAO.md (38 slides).
+   Plano: PLANO.md da mesma pasta, seção 5.3 (sequência), seção 7 (o caso da Marina, os únicos números do caso)
+   e seção 13 (o que depende do advogado e de Bruno). A Marina é o exemplo ilustrativo do curso; os números
+   vêm da 6A e da 6B já publicadas, com o rótulo delas. Sem número de divisão em lugar nenhum: somar o quadro
+   mostra o tamanho do que cada lado põe, não a divisão. Material educativo: não é oferta de investimento nem
+   proposta de parceria. A Zion avalia cada caso. Todo o conteúdo jurídico depende da revisão de um advogado. */
+window.ZD = {logoClaro:'../../../brand/zion-logo-claro.png', logoEscuro:'../../../brand/zion-logo-escuro.png', sims:{}, desenha:{}};
+/* Quadro clicável (Bloco 2): quem entra com o quê na modalidade 1 da Marina, com as mesmas 18 linhas, os mesmos
+   lados e o mesmo total da ficha (PLANO 7.4; QUADRO_MARINA em docs/trilha1/pilar7a/logic.js). A área (item 1) fica
+   fixa com a dona e não é somada; os itens 14 a 16 não têm valor no CAPEX. Cada linha escolhe Marina, Zion ou a
+   definir (na modalidade 1 não existe o lado do investidor). Só somas em reais, nunca proporção. O total é sempre o
+   investimento da 6B, R$ 844.655,02: mudar o lado muda quem põe, não a conta. Valores em centavos. */
+const Q7A = {i2:3360000, i3:3690000, i4:3910000, i5:0, i6:6960000, i7:31920000, i8:5220000, i9:7800000, i10:3600000, i11:1074000, i12:1010000, i13:250000, i14:0, i15:0, i16:0, i17:10319100, i18:5352402};
+ZD.sims.quadro = function(v){
+  const s = {marina:0, zion:0, a_definir:0}, n = {marina:0, zion:0, a_definir:0};
+  Object.keys(Q7A).forEach((k) => { const l = s[v[k]] !== undefined ? v[k] : 'a_definir'; s[l] += Q7A[k]; n[l]++; });
+  const total = s.marina + s.zion + s.a_definir;
+  const rs = (c) => 'R$ ' + (c % 100 ? (c / 100).toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2}) : (c / 100).toLocaleString('pt-BR'));
+  const it = (k) => n[k] + (n[k] === 1 ? ' item' : ' itens');
+  const igual = s.marina === 17920000 && s.zion === 32170000;
+  const a = ['ok', (igual ? '<b>O quadro da Marina.</b> ' : '<b>Mudou quem põe.</b> ') + 'Os três lados somam ' + rs(total) + ', o investimento da 6B. Bate. Somar mostra o tamanho do que cada lado põe. Não é a divisão.'];
+  return {marina: rs(s.marina) + ' · ' + it('marina'), zion: rs(s.zion) + ' · ' + it('zion'), adef: rs(s.a_definir) + ' · ' + it('a_definir'), total: rs(total), _aviso: a};
+};
+</script>
+</head>
+<body data-deck="t1-pilar7a-aula" data-titulo="Aprofundamento 7A · Parcerias com a Zion">
+<div class="zd-vp"><div class="zd-stage" data-sem-clique>
+
+<!-- ============ ABERTURA ============ -->
+<section class="s esc sem-topo" data-bloco="Abertura">
+  <img src="../../../brand/zion-logo-claro.png" alt="Zion" style="height:64px;align-self:flex-start">
+  <p class="k">Método Zion · Etapa 4 · Fechar a conta</p>
+  <h1>Aprofundamento 7A<br><i>Parcerias com a Zion</i></h1>
+  <p class="lead" style="max-width:1300px">Quem entra com o quê, e a área continua sua: as três modalidades com que a Zion trabalha, a sociedade em linguagem simples e o que levar para a análise.</p>
+  <aside>20 s. "Esta aula abre a parte «com quem» da página 7. No fim, a ficha Faça agora · A sua parceria abre aqui dentro e você sai com a página 7A do seu Dossiê." A primeira versão sai em uma tarde, com o que você tem hoje: «a definir» e «não sei» são respostas válidas. A análise da Zion, o advogado e o contador levam o tempo deles. Não é oferta de investimento nem proposta de parceria. A Zion avalia cada caso.</aside>
+</section>
+
+<section class="s" data-bloco="Como funciona esta aula">
+  <p class="k">O que você vai fazer aqui</p>
+  <h2>Assistir, responder <i>e sair com a página 7A</i></h2>
+  <div class="grid g3">
+    <div class="card"><span class="n">1</span><h3>Assistir</h3><p>Um trecho por vez. Cada clique revela o próximo.</p></div>
+    <div class="card"><span class="n">2</span><h3>Responder</h3><p>Uma pergunta por tela. Cada resposta fica salva na hora, neste aparelho.</p></div>
+    <div class="card"><span class="n">3</span><h3>Sair com a página 7A</h3><p>No fim, a ficha abre aqui dentro e gera a página 7A em PDF.</p></div>
+  </div>
+  <p class="sv" style="background:#EEF3EC;color:#173F25;border-color:var(--ok)"><b style="color:var(--ok)">Dica</b><span>Tenha à mão a sua página 7 e as suas páginas 6A e 6B. Use os botões lá embaixo, ou as setas do teclado, para avançar.</span></p>
+  <aside>25 s. Cerca de 18 minutos. A ficha Faça agora · A sua parceria abre dentro da aula, no fim, com as suas respostas.</aside>
+</section>
+
+<!-- ============ RETOMADA · PILAR 7 ============ -->
+<section class="s esc" data-bloco="Retomada · Pilar 7">
+  <p class="k">Antes de começar · sem olhar as anotações</p>
+  <h2>Você já fez a página 7 no Pilar 7. <i>Aqui ela ganha uma página irmã, a 7A, que abre a parte "com quem".</i></h2>
+  <p class="lead">A pergunta continua a mesma: como pagar, com quem, e avançar, ajustar ou parar? Antes, três perguntas do Pilar 7. Responda de cabeça. Errar aqui também ensina.</p>
+  <aside>30 s. A 7A não muda a contagem de sete páginas do Dossiê: é irmã da página 7. Não repetimos os exercícios do Pilar 7; retomamos o que ele deixou escrito, e o que a Marina trouxe da 6B.</aside>
+</section>
+<section class="s q" data-q="r_dinheiro" data-bloco="Retomada · Pilar 7"><aside>30 s. "Não confunda precisar de dinheiro com precisar de um sócio." (Pilar 7). Dinheiro pode vir de seis fontes; um sócio entra para ficar.</aside></section>
+<section class="s q" data-q="r_socio" data-bloco="Retomada · Pilar 7"><aside>30 s. "O sócio leva resultado, decisão, informação e saída." (Pilar 7). É por isso que uma sociedade se escreve antes de começar.</aside></section>
+<section class="s q" data-q="r_banco" data-bloco="Retomada · Pilar 7"><aside>30 s. A mesma pergunta do quiz do Pilar 7. O banco de áreas é a vitrine de terrenos estruturados. Estar nele não garante investimento, venda ou sociedade. A Zion avalia cada caso.</aside></section>
+
+<section class="s" data-bloco="Retomada · Pilar 7" style="gap:16px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · os números já publicados na 6A e na 6B</span>
+  <h2 style="font-size:58px">O que a Marina <i>trouxe da 6B</i></h2>
+  <table class="t p7">
+    <tr><th>A conta dela, aberta na 6A e na 6B</th><th style="text-align:right">Valor</th></tr>
+    <tr class="f"><td>6A · custo de abrir a porta (CAPEX)</td><td class="v">R$&nbsp;791.131,00</td></tr>
+    <tr class="f"><td>6B · investimento refeito, com o giro</td><td class="v">R$&nbsp;844.655,02</td></tr>
+    <tr class="f"><td>6B · o que sobra por ano, no conservador</td><td class="v">R$&nbsp;57.819,79</td></tr>
+    <tr class="f"><td>6B · tempo de volta em escada</td><td class="v">15,0 anos</td></tr>
+    <tr class="f tot" data-foco><td>Veredito escrito por ela</td><td class="v">Redesenhar</td></tr>
+    <tr class="f"><td>Cenário ajustado, com premissas a provar <span class="o">· mostrado como</span></td><td class="v">8,3 anos · Testar</td></tr>
+  </table>
+  <p class="av7 f">Na página 7, escrita antes da conta aberta, ela decidiu avançar e disse que procura dinheiro, não sócio.</p>
+  <aside>1 min. Números já publicados na 6A e na 6B, com o rótulo delas: exemplo ilustrativo, dados fictícios. Critério para parar que ela escreveu na 6B: "Se nenhum redesenho passar de 12 para 8 anos com premissas provadas, eu não assino a obra." O ajustado, com a diária da hipótese do Pilar 3, mais semana e a cesta de café, dá 8,3 anos: pela régua, Ajustar; com premissas ainda não provadas, a ficha mostra Testar. A ação de 30 dias da 6B continua: os três redesenhos, até 28/12/2026. Na 7A ela não decide pela parceria: olha as três modalidades para saber o que levar à análise.</aside>
+</section>
+<section class="s q" data-q="previsao" data-bloco="Retomada · Pilar 7"><aside>40 s. Dê 20 segundos de silêncio. Não revele: a resposta vem no Bloco 2. A previsão fica salva neste aparelho e volta no slide «O dinheiro muda de quem é o risco».</aside></section>
+
+<!-- ============ BLOCO 1 · AS TRÊS MODALIDADES E A SOCIEDADE ============ -->
+<section class="s esc" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Bloco 1 · As três modalidades e a sociedade</p>
+  <p class="citacao">"Terra, trabalho, conhecimento: <i>também tem o que pôr na mesa.</i>"</p>
+  <p class="sm">Pilar 7 · Capital e Dossiê</p>
+  <p class="lead f">O Pilar 7 abriu a sexta fonte: a parceria com quem opera. A 7A mostra como a Zion olha um terreno e as três modalidades com que trabalha.</p>
+  <aside>30 s. "Quem opera é a primeira pergunta de qualquer banco ou investidor." (Pilar 7, «Pré-venda e parceria»). Uma parceria não é prêmio nem promessa: é uma sociedade, com o que cada um põe escrito. A Zion avalia cada caso.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">A jornada da parceria · clique em cada etapa, ou avance</p>
+  <h2>Como a Zion olha um terreno: <i>seis etapas</i></h2>
+  <div class="fases passo">
+    <div class="linha">
+      <button class="bt"><span class="bol">1</span><span>Cadastro no banco de áreas</span><div class="fx"><div><h4>Quem faz</h4><p>Você, pelo formulário, com o Dossiê anexado.</p></div><div><h4>O que sai</h4><p>O terreno entra na vitrine de áreas. Não é promessa de nada.</p></div></div></button>
+      <button class="bt"><span class="bol">2</span><span>Potencial e infraestrutura</span><div class="fx"><div><h4>Quem faz</h4><p>A Zion, na análise.</p></div><div><h4>O que olha primeiro</h4><p>O aproveitamento e o custo por m², o equilíbrio contra a região e o tempo de volta no conservador.</p></div></div></button>
+      <button class="bt"><span class="bol">3</span><span>Alinhamento de perspectiva</span><div class="fx"><div><h4>Quem faz</h4><p>Você e a equipe Zion, se houver aderência.</p></div><div><h4>O que sai</h4><p>O que você quer resolver, quanto quer operar e a sua condição sobre a área.</p></div></div></button>
+      <button class="bt"><span class="bol">4</span><span>O instrumento jurídico explicado</span><div class="fx"><div><h4>Quem faz</h4><p>O advogado, com as partes.</p></div><div><h4>O que sai</h4><p>Qual instrumento serve ao caso, em linguagem simples.</p></div></div></button>
+      <button class="bt"><span class="bol">5</span><span>A área é sua, por escrito</span><div class="fx"><div><h4>Quem faz</h4><p>O advogado, com você.</p></div><div><h4>O que sai</h4><p>Como a área entra, com prazo e saída escritos.</p></div></div></button>
+      <button class="bt"><span class="bol">6</span><span>As etapas do desenvolvimento</span><div class="fx"><div><h4>Quem faz</h4><p>Todos, por marcos.</p></div><div><h4>O que sai</h4><p>Projeto, licença, obra, pré-abertura e abertura, com marcos que se verificam.</p></div></div></button>
+    </div>
+    <div class="painel"><p class="vazio">Clique em cada etapa, ou avance: quem faz e o que sai.</p></div>
+  </div>
+  <p class="av7">Estar no banco de áreas não garante investimento, venda ou sociedade. <b>A Zion avalia cada caso.</b></p>
+  <aside>1 min 20 s. A ordem é a da estratégia da Zion. O que a análise olha primeiro vem do Kit do Investidor («Como a Zion lê este documento»): índice de aproveitamento e custo por m² contra o preço do mercado; ocupação de equilíbrio contra a ocupação da região; tempo de volta no conservador. As etapas 3 a 6 só acontecem depois da análise, se houver aderência. Os marcos da etapa 6 são os do Pilar 7: licença emitida, unidades entregues, abertura.</aside>
+</section>
+
+<section class="s esc" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Etapa 3 · o alinhamento de perspectiva</p>
+  <p class="citacao m">"Não é quanto você quer pelo terreno. <i>É o que você quer resolver com esse terreno.</i>"</p>
+  <p class="sm">Volume 04 · Estratégia, capítulo 10</p>
+  <ul class="lista duas-col r3" style="font-size:32px;grid-template-rows:repeat(3,auto)">
+    <li class="f"><span>Renda mensal</span></li>
+    <li class="f"><span>Um valor de uma vez</span></li>
+    <li class="f"><span>Deixar para os filhos</span></li>
+    <li class="f"><span>Ver a terra produzindo</span></li>
+    <li class="f"><span>Continuar morando ao lado</span></li>
+    <li class="f"><span>Outro, com as suas palavras</span></li>
+  </ul>
+  <p class="av7 f">E mais: quanto você quer operar, por quanto tempo aceita a área comprometida e a sua condição sobre a área.</p>
+  <aside>45 s. O alinhamento começa por aqui, antes de qualquer número. A ficha não sugere prazo: "por quanto tempo você aceita a área comprometida com o projeto" é resposta sua, e «não sei» vale. As seis perguntas do Pilar 7 antes de dividir continuam valendo.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">As três modalidades com que a Zion trabalha</p>
+  <h2>Três jeitos <i>de fazer junto</i></h2>
+  <div class="grid g3 mod">
+    <div class="card f"><span class="n">1</span><h3>A Zion como parceira</h3><p>Você entra com a área e a infraestrutura. A Zion, com as cabanas, a marca e a gestão.</p></div>
+    <div class="card f"><span class="n">2</span><h3>Investidor, Zion e você</h3><p>A partir da sua matrícula, a Zion avalia buscar investimento para estruturar o projeto na sua área.</p></div>
+    <div class="card f"><span class="n">3</span><h3>Você e um investidor, com o método</h3><p>Você faz com um investidor seu, seguindo o curso e a plataforma. A Zion não é sócia.</p></div>
+  </div>
+  <p class="av7 f"><b>A Zion avalia cada caso. Não é oferta de investimento nem proposta de parceria.</b></p>
+  <aside>40 s. As três modalidades são as que Bruno descreveu em 28/11/2026. Em todas, a área é do dono. O que muda é quem entra com o quê, quem opera e se a Zion é sócia. Os próximos três slides abrem cada uma.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Modalidade 1</p>
+  <h2>A Zion <i>como parceira</i></h2>
+  <div class="grid g3 mod">
+    <div class="card f"><span class="rot">Você entra com</span><h3>A área e a infraestrutura</h3><p>Deck, luz, água, internet, fossa e mobília.</p></div>
+    <div class="card zion f"><span class="rot">A Zion entra com</span><h3>As cabanas e a marca</h3><p>A reputação, o sistema e a gestão das reservas, a formação da equipe.</p></div>
+    <div class="card opera f"><span class="rot">Quem opera</span><h3>Depende do caso</h3><p>Você, ou alguém contratado por você; ou um gerente local contratado e formado pela Zion.</p></div>
+  </div>
+  <p class="av7 f">É uma sociedade: as seis perguntas do Pilar 7 valem antes de dividir. <b>A Zion avalia cada caso. Não é oferta de investimento.</b></p>
+  <aside>50 s. Se você ainda não hospeda: a infraestrutura da unidade é a sua parte; a conta é a da sua 6A. Se você já opera e quer crescer: a infraestrutura que já existe entra no quadro como «já existe», e a conta é a da ampliação. O que é "mobília" e "infraestrutura" além da lista (cozinha, metais, enxoval, áreas comuns) fica «a definir» no quadro. Quem opera depende do caso: a ficha mostra as duas possibilidades.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Modalidade 2</p>
+  <h2>Investidor, <i>Zion e você</i></h2>
+  <div class="grid g3 mod">
+    <div class="card f"><span class="rot">Você entra com</span><h3>A área</h3><p>Tudo parte da sua matrícula, atualizada.</p></div>
+    <div class="card zion f"><span class="rot">Investidor e Zion</span><h3>O papel de cada um sai da análise</h3><p>A Zion avalia buscar investimento para estruturar o projeto na sua área.</p></div>
+    <div class="card opera f"><span class="rot">Quem opera</span><h3>Depende do caso</h3><p>Pode ser você, alguém contratado por você ou um gerente local formado pela Zion.</p></div>
+  </div>
+  <p class="juri f"><b>Atenção</b><span>Não é oferta de investimento. Antes de qualquer investidor, a conta precisa sustentar o pedido. A Zion avalia cada caso.</span></p>
+  <aside>50 s. Do Pilar 7: "Três sim, ou um não basta." Nenhum investidor lê só a área: lê a conta. Por isso a 6A e a 6B vão junto. A lição não detalha o papel da Zion nesta modalidade além de "buscar investimento para estruturar o projeto": o resto sai da análise de cada caso.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Modalidade 3</p>
+  <h2>Você e um investidor, <i>com o método</i></h2>
+  <div class="grid g3 mod">
+    <div class="card f"><span class="rot">Você e o seu investidor</span><h3>Fazem o projeto</h3><p>Com as instruções da Zion: o próprio curso e a plataforma.</p></div>
+    <div class="card zion f"><span class="rot">A Zion</span><h3>Não é sócia</h3><p>A Zion também vende esse tipo de estrutura. Compare com as outras cotações, como na 6A.</p></div>
+    <div class="card opera f"><span class="rot">Quem opera</span><h3>Você, ou quem você contratar</h3><p>Com o método do curso.</p></div>
+  </div>
+  <p class="av7 f">Começa pelo seu limite de perda e pelo mapa das fontes do Pilar 7. <b>A Zion avalia cada caso. Não é oferta de investimento.</b></p>
+  <aside>45 s. "Escolha o sócio pela década, não pelo cheque." (Pilar 7). Comprar estruturas na loja da Zion é compra, como de qualquer fornecedor, com três cotações (6A): não cria sociedade e não é argumento para escolher a modalidade nem a estrutura.</aside>
+</section>
+
+<section class="s" data-bloco="Quiz relâmpago">
+  <p class="k">Quiz relâmpago · clique numa resposta</p>
+  <div class="quiz passo cmp">
+    <p class="q">Em qual modalidade a Zion não é sócia?</p>
+    <div class="ops">
+      <button class="op">1 · A Zion como parceira</button>
+      <button class="op">2 · Investidor, Zion e você</button>
+      <button class="op" data-certa>3 · Você e um investidor, com o método</button>
+    </div>
+    <p class="exp">Na 3, você faz com um investidor seu, seguindo o curso e a plataforma. Se comprar estruturas da loja da Zion, é compra, não sociedade.</p>
+  </div>
+  <aside>30 s. Nas modalidades 1 e 2 há uma sociedade, a definir com advogado. Na 3, a Zion não aparece como lado no quadro de quem entra com o quê.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">A sociedade em quatro cartões · diga antes de virar</p>
+  <h2>O que se escreve <i>antes de começar</i></h2>
+  <div class="grid g2">
+    <div class="pq q4 passo"><div class="in"><div class="fr"><h3>O que é</h3><span class="dica">Vire o cartão</span></div><div class="vs"><b>Uma sociedade</b><p>Junta o que cada um põe num projeto, com as regras escritas.</p></div></div></div>
+    <div class="pq q4 passo"><div class="in"><div class="fr"><h3>Quem entra com o quê</h3><span class="dica">Vire o cartão</span></div><div class="vs"><b>Cada contribuição</b><p>Capital, área, trabalho e marca, cada um com valor e critério escritos.</p></div></div></div>
+    <div class="pq q4 passo"><div class="in"><div class="fr"><h3>Quem decide</h3><span class="dica">Vire o cartão</span></div><div class="vs"><b>Participação não é poder</b><p>O que se decide sozinho, com duas assinaturas e com todos.</p></div></div></div>
+    <div class="pq q4 passo"><div class="in"><div class="fr"><h3>Como se sai</h3><span class="dica">Vire o cartão</span></div><div class="vs"><b>A saída e o projeto que não sai do papel</b><p>Prazo, avaliação, pagamento, preferência, morte ou incapacidade.</p></div></div></div>
+  </div>
+  <aside>1 min. "Sociedade desfeita raramente se desfaz por dinheiro. Desfaz-se porque o que cada um entregou nunca foi escrito." (Volume 04 · Estratégia, cap. 11). "Participação não é poder." (D06, cap. 05). Pagar a mercado e também contar como contribuição é cobrar duas vezes. O projeto que não sai do papel: o capital não gasto e os projetos já pagos precisam de dono escrito. O modelo de cada caso é definido com advogado e contador.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Os dois nomes que o advogado vai usar</p>
+  <h2>SCP e SPE, <i>em linguagem simples</i></h2>
+  <div class="grid g2 mod">
+    <div class="card f"><span class="rot">Sociedade em conta de participação, a SCP</span><h3>Organiza a entrada de sócio participante</h3><p>Um sócio aparece e opera; os outros entram e participam do resultado.</p></div>
+    <div class="card zion f"><span class="rot">Sociedade de propósito específico, a SPE</span><h3>Uma empresa para um só empreendimento</h3><p>Separa o projeto do seu patrimônio.</p></div>
+  </div>
+  <p class="citacao m f" style="font-size:34px">"Escolha a mais simples que resolva o seu risco real, e confirme com advogado e contador."</p>
+  <p class="juri f"><b>Aviso jurídico</b><span>Definições para você entender a conversa. Não é parecer jurídico nem recomendação de instrumento. O modelo de cada caso é definido com advogado e contador.</span></p>
+  <aside>1 min. "SPE separa o projeto do seu patrimônio. SCP organiza a entrada de sócio participante." (Panorama). Na SCP, o sócio que aparece e opera é o ostensivo. A frase da citação é do Volume 04 · Estratégia, cap. 09. "A estrutura jurídica não é o freio do negócio. É o chassi." (Volume 05, edição do projeto). Registro, impostos, responsabilidade e o que acontece com os bens: advogado e contador. A ficha não sugere SCP nem SPE: só anota o que você quer entender com o advogado.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">A área continua sua: como isso fica escrito</p>
+  <h2>Dois jeitos <i>de a área entrar</i></h2>
+  <div class="grid g2 mod">
+    <div class="card f"><span class="rot">Por contrato de uso</span><h3>A área segue na sua matrícula</h3><p>O projeto usa a área pelo prazo e nas condições do contrato.</p></div>
+    <div class="card zion f"><span class="rot">No capital da sociedade</span><h3>A área passa à sociedade</h3><p>Integralizar é transferir um bem ao capital de uma empresa.</p></div>
+  </div>
+  <p class="adv f"><b>Pergunta ao seu advogado</b>"Qual instrumento mantém a área na minha matrícula nesta modalidade?"</p>
+  <p class="av7 f">O modelo de cada caso é definido com advogado e contador.</p>
+  <aside>1 min. As fontes mostram esses dois jeitos (Volume 04 · Estratégia, cap. 10, citado no D06). Qual instrumento de uso vale no seu caso, por quanto tempo, se precisa de registro e o que acontece com as cabanas no fim: ninguém afirma aqui, é pergunta ao advogado. Duas fontes podem pedir o mesmo terreno (Pilar 7): se a área for garantia de um empréstimo, pergunte também isso.</aside>
+</section>
+
+<section class="s" data-bloco="Quiz relâmpago">
+  <p class="k">Quiz relâmpago · clique numa resposta</p>
+  <div class="quiz passo cmp">
+    <p class="q">A área entrou no capital da sociedade. Ela continua só sua?</p>
+    <div class="ops">
+      <button class="op">Sim: a área é sempre do dono</button>
+      <button class="op" data-certa>Não: passou à sociedade. Para continuar sua, ela entra por contrato de uso</button>
+    </div>
+    <p class="exp">Integralizar é transferir. Quem confirma o instrumento no seu caso é o advogado.</p>
+  </div>
+  <aside>30 s. Se "a área continua minha" é condição para você, escreva isso na ficha: se você marcar ao mesmo tempo que ela entra no capital, a ficha aponta a contradição e manda a pergunta ao advogado.</aside>
+</section>
+
+<section class="s esc" data-bloco="Bloco 1 · As três modalidades e a sociedade">
+  <p class="k">Sem números aqui</p>
+  <h2>A divisão: <i>o que entra na conversa</i></h2>
+  <ul class="lista duas-col r4" style="font-size:30px">
+    <li class="f"><span>O que cada um põe</span></li>
+    <li class="f"><span>O risco, a responsabilidade e a dedicação</span></li>
+    <li class="f"><span>Sobre qual número da conta se divide</span></li>
+    <li class="f"><span>Quem cobre o primeiro ano</span></li>
+    <li class="f"><span>Quem paga a reserva de reposição</span></li>
+    <li class="f"><span>Quem paga quem opera</span></li>
+    <li class="f"><span>Por quanto tempo</span></li>
+    <li class="f"><span>A saída e o projeto que não sai do papel</span></li>
+  </ul>
+  <p class="juri f"><b>Sem número</b><span>Sem número de divisão: ela se define caso a caso, depois da análise e da conta (6A e 6B).</span></p>
+  <aside>1 min. "Não existe percentual universal: pesa o que cada um põe, o risco, a responsabilidade e a dedicação." (Pilar 7). Dividir sobre a receita bruta, sobre o resultado antes da reserva ou sobre o que sobra muda tudo: são degraus diferentes da 6B. "Liste as cláusulas críticas antes de falar de valor." (Volume 04 · Estratégia, cap. 10). A proporção do que cada um pôs é o ponto de partida da negociação, não o fim.</aside>
+</section>
+
+<!-- ============ BLOCO 2 · A PARCERIA DA MARINA ============ -->
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina" style="gap:16px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios. Não são preços de referência.</span>
+  <h2 style="font-size:60px">Bloco 2 · A parceria <i>da Marina</i></h2>
+  <table class="t p7">
+    <tr><th>De onde ela parte</th><th>O que está escrito</th></tr>
+    <tr class="f"><td>Página 7</td><td>Avançar com a fase um · procura dinheiro, não sócio · limite de perda em branco</td></tr>
+    <tr class="f"><td>6B</td><td>Redesenhar · ajustado em Testar · três redesenhos até 28/12/2026</td></tr>
+    <tr class="f"><td>O que ela quer resolver</td><td>Ver a terra produzindo e deixar para os filhos</td></tr>
+    <tr class="f sub"><td>A condição dela</td><td>A área continua dela</td></tr>
+    <tr class="f"><td>Quanto quer operar</td><td>Acompanhar, sem operar todo dia · por quanto tempo: não sei</td></tr>
+  </table>
+  <aside>1 min. Fatos de continuidade: 3 cabanas para casal, 38 m² + 16 m² de deck, abre com 3 e desenha para 5, opera com uma pessoa local, terreno dela de R$ 600 mil, matrícula de 50.000 m², primeira obra. Ela tem a matrícula atualizada e o CAR. No Pilar 7 ela decidiu avançar porque a página 7 foi escrita antes da conta aberta; a 6B mostrou que o critério dela dispara. Na 7A ela não decide pela parceria: olha as três modalidades para saber o que levar à análise.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap"><p class="k">Encaixa? · vote antes de virar</p><span class="selo">Exemplo ilustrativo · dados fictícios</span></div>
+  <h2 style="font-size:56px">As três modalidades <i>no caso dela</i></h2>
+  <div class="grid g3">
+    <div class="pq enc passo"><div class="in"><div class="fr"><h3>1 · A Zion como parceira</h3><span class="dica">Encaixa?</span></div><div class="vs"><b>1 · Encaixa com condição</b><ul><li>infraestrutura: em parte</li><li>dividir: depende</li><li>a 6B deu Redesenhar: a conta vem antes</li></ul></div></div></div>
+    <div class="pq enc passo"><div class="in"><div class="fr"><h3>2 · Investidor, Zion e você</h3><span class="dica">Encaixa?</span></div><div class="vs"><b>2 · Encaixa com condição</b><ul><li>dividir: depende</li><li>a 6B deu Redesenhar: nenhum investidor lê só a área, lê a conta</li></ul></div></div></div>
+    <div class="pq enc passo"><div class="in"><div class="fr"><h3>3 · Você e um investidor, com o método</h3><span class="dica">Encaixa?</span></div><div class="vs"><b>3 · Encaixa com condição</b><ul><li>capital: não sei; limite de perda em branco</li><li>vai contratar quem conduza</li><li>a 6B deu Redesenhar</li></ul></div></div></div>
+  </div>
+  <p class="av7 f">A ficha não escolhe. <b>Ela escolheu a 1, com a 3 de alternativa:</b> "A maior linha da minha 6A, as cabanas, muda de lado e a área continua comigo."</p>
+  <aside>1 min 10 s. Nenhuma das três encaixa sem condição, e a condição comum é a conta. O motivo inteiro dela: "A maior linha da minha 6A, as cabanas, muda de lado e a área continua comigo; a pessoa local pode seguir. A 3 fica de alternativa se eu escrever o limite de perda." A Zion avalia cada caso. Não é oferta de investimento.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina" style="gap:14px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios. Não são preços de referência.</span>
+  <h2 style="font-size:54px">Quem entra com o quê <i>na modalidade 1</i></h2>
+  <table class="t p7">
+    <tr><th>Lado · itens do quadro</th><th style="text-align:right">Soma, da 6A e da 6B</th></tr>
+    <tr class="f"><td>Marina · deck, luz, água e esgoto, internet, mobília</td><td class="v">R$&nbsp;179.200</td></tr>
+    <tr class="f"><td>Zion · as cabanas e a formação da equipe <span class="o">· e mais a marca, a reputação e o sistema de reservas, sem valor no CAPEX</span></td><td class="v">R$&nbsp;321.700</td></tr>
+    <tr class="f"><td>A definir · infraestrutura comum, apoio, projetos, enxoval, pré-abertura, operação, reserva do imprevisto e giro <span class="o">· R$ 187.040 sem a reserva e o giro</span></td><td class="v">R$&nbsp;343.755,02</td></tr>
+    <tr class="f tot" data-foco><td>Os lados somam o investimento da 6B</td><td class="v">R$&nbsp;844.655,02</td></tr>
+  </table>
+  <p class="av7 f">A linha das cabanas é a cotação fictícia da 6A. Não é o preço nem o valor da unidade que a Zion põe: tipo e valor saem da análise de cada caso. <b>Somar mostra o tamanho do que cada lado põe. Não é a divisão.</b></p>
+  <aside>1 min 10 s. Oito itens em aberto: normal antes da análise. Conferência: 179.200 + 321.700 + 187.040 = 687.940, o subtotal da 6A; + 103.191 da reserva do imprevisto = 791.131, o CAPEX da 6A; + 53.524,02 do giro da 6B = 844.655,02, o investimento da 6B. Bate. Linha a linha: 33.600 + 31.500 + 5.400 + 19.800 + 14.500 + 4.800 + 0 + 69.600 = 179.200; 319.200 + 2.500 = 321.700. Bate. Sem número de divisão: ela se define caso a caso, depois da análise e da conta (6A e 6B).</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap"><p class="k">Mexa você · troque o lado de uma linha</p><span class="selo">Começa no quadro da Marina · dados fictícios</span></div>
+  <h2 style="font-size:52px">O quadro muda de lado. <i>O total, não.</i></h2>
+  <div class="sim quadro" data-sim="quadro">
+    <div class="ctl">
+      <table class="qd">
+        <tr><th>Item</th><th style="text-align:right">Da 6A e 6B</th><th>Lado</th></tr>
+        <tr class="fixo"><td>A área</td><td class="v">fora da conta</td><td>Marina, sempre</td></tr>
+        <tr><td>Deck das unidades</td><td class="v">33.600</td><td><select name="i2"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Luz</td><td class="v">36.900</td><td><select name="i3"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Água e esgoto</td><td class="v">39.100</td><td><select name="i4"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Internet</td><td class="v">0</td><td><select name="i5"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Mobília da unidade</td><td class="v">69.600</td><td><select name="i6"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>As cabanas</td><td class="v">319.200</td><td><select name="i7"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Infraestrutura comum</td><td class="v">52.200</td><td><select name="i8"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Apoio e áreas comuns</td><td class="v">78.000</td><td><select name="i9"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Projetos e licenças</td><td class="v">36.000</td><td><select name="i10"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Enxoval e utensílios</td><td class="v">10.740</td><td><select name="i11"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Pré-abertura</td><td class="v">10.100</td><td><select name="i12"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Formação da equipe</td><td class="v">2.500</td><td><select name="i13"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Marca e reputação</td><td class="v">sem valor</td><td><select name="i14"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Sistema e reservas</td><td class="v">sem valor</td><td><select name="i15"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Operação do dia a dia</td><td class="v">sem valor</td><td><select name="i16"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Reserva do imprevisto</td><td class="v">103.191</td><td><select name="i17"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Capital de giro (6B)</td><td class="v">53.524,02</td><td><select name="i18"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+      </table>
+    </div>
+    <div class="res">
+      <div class="linha"><span>Marina põe</span><b data-r="marina"></b></div>
+      <div class="linha"><span>Zion põe</span><b data-r="zion"></b></div>
+      <div class="linha"><span>A definir</span><b data-r="adef"></b></div>
+      <div class="linha tot"><span>Os três lados somam</span><b data-r="total"></b></div>
+      <div class="aviso" data-aviso></div>
+      <div><button class="reset">Voltar ao quadro da Marina</button> <span class="ajustado">Ajustado por você</span></div>
+    </div>
+  </div>
+  <aside>1 min 10 s. O quadro tem as mesmas 18 linhas, os mesmos lados e o mesmo total da ficha (PLANO 7.4): Marina R$ 179.200 (5 itens), Zion R$ 321.700 (4 itens, dois sem valor no CAPEX), a definir R$ 343.755,02 (8 itens em aberto). Conferência: 179.200 + 321.700 + 343.755,02 = 844.655,02, o investimento da 6B. Bate. Peça que alguém passe o deck para o lado da Zion: Marina R$ 145.600, Zion R$ 355.300, a definir R$ 343.755,02; sem a reserva e o giro, 145.600 + 355.300 + 187.040 = 687.940, o subtotal da 6A. Bate. É o exercício E3 do e-book. Isso muda a divisão? Não se sabe: a divisão não é a proporção do que cada um pôs. Na modalidade 1, o lado do investidor não existe; a área fica sempre com a dona. A tecla R volta ao quadro da Marina. O simulador nunca grava nada.</aside>
+</section>
+
+<section class="s esc" data-bloco="Bloco 2 · A parceria da Marina" style="gap:18px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios</span>
+  <p class="citacao m">"O dinheiro muda de quem é o risco. <i>Não muda a conta.</i>"</p>
+  <p class="sm">Pilar 7 · Capital e Dossiê, capítulo 00</p>
+  <div class="conta media f">
+    <div class="eq"><span>Para abrir a porta, nas três modalidades</span><span>R$ 791.131,00</span></div>
+    <div class="eq"><span>O que sobra por ano, no cenário medido</span><span>R$ 57.819,79</span></div>
+    <div class="eq tot"><span>Tempo de volta do projeto inteiro</span><span>15,0 anos</span></div>
+  </div>
+  <p class="lead f">A parceria muda quem põe e quem leva. Os 15 anos são do projeto, não de um lado.</p>
+  <p class="eco" id="prev-eco"></p>
+  <aside>1 min. A resposta à previsão: não sozinha. Na modalidade 1, o que muda é quem põe a maior linha e quem leva parte do que sobra; a divisão só reparte os 15 anos entre os lados. Conferência: 179.200 + 321.700 + 343.755,02 = 844.655,02, o mesmo investimento da 6B, e nenhuma linha de receita ou custo da 6B mudou. Bate. O que pode mudar a conta é premissa: se alguém disser que a marca ou o sistema de reservas mudam a diária ou a semana, isso entra no ajustado da 6B como «a provar». A 7A não afirma que a marca muda número nenhum. "Quando a conta não fecha, a conta está certa." (Jornada do COMO, citada na 6B).</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios</span>
+  <h2>Quem opera <i>e como a área entra</i></h2>
+  <div class="grid g2 mod">
+    <div class="card opera f"><span class="rot">Quem opera · depende do caso</span><h3>As duas possibilidades vão ao alinhamento</h3><p>A pessoa local dela, ou um gerente local contratado e formado pela Zion.</p></div>
+    <div class="card zion f"><span class="rot">Como a área entra · não sei</span><h3>Vira pergunta ao advogado</h3><p>"Qual instrumento mantém a área na minha matrícula nesta modalidade?"</p></div>
+  </div>
+  <p class="citacao m f" style="font-size:34px">"Quem opera é a primeira pergunta de qualquer banco ou investidor."</p>
+  <aside>50 s. Frase do Pilar 7, «Pré-venda e parceria». Como essa pessoa é contratada e paga não tem resposta pronta: vai para as perguntas do alinhamento. Sobre a sociedade, ela quer entender as duas, SCP e SPE, e quer escrito: o valor de cada contribuição, quem decide o quê, como se sai, o projeto que não sai do papel, o que acontece com as cabanas no fim e que a área continua dela. O modelo de cada caso é definido com advogado e contador.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina" style="gap:16px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios</span>
+  <h2 style="font-size:56px">O que levar <i>para a análise</i></h2>
+  <div class="grid g3 docs7">
+    <div class="card f"><span class="rot">Tenho · 5</span><h3>Com data</h3><ul><li>Matrícula atualizada</li><li>CAR com o mapa</li><li>Fotos do terreno</li><li>O Dossiê das páginas 0 a 7</li><li>A 6A e a 6B</li></ul></div>
+    <div class="card erro f"><span class="rot">Falta · 5</span><h3>Com quem e prazo</h3><ul><li>Zona confirmada · 15/01/2027</li><li>Consulta prévia · 31/01/2027</li><li>Certidões · 20/12/2026</li><li>ITR e CCIR · 20/12/2026</li><li>Topografia · 31/01/2027</li></ul></div>
+    <div class="card f"><span class="rot">Não se aplica agora · 2</span><h3>Por quê</h3><ul><li>Infraestrutura existente: não há</li><li>Laudo de avaliação: só se a área entrar no capital, e depois da conversa</li></ul></div>
+  </div>
+  <aside>50 s. Datas fictícias. A matrícula e o CAR estão na mão: a análise parte da matrícula. Quem emite: prefeitura (zona e consulta prévia), cartório (certidões), a própria Marina (ITR e CCIR) e o topógrafo (o levantamento já cotado na 6A). Os documentos pessoais vão só para quem precisa. Lista a partir do Pilar 1, do Kit do Investidor (pasta 1 do data room) e do capítulo 07 do Pilar 7.</aside>
+</section>
+
+<section class="s" data-bloco="Bloco 2 · A parceria da Marina" style="gap:16px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios</span>
+  <h2 style="font-size:56px">As perguntas, <i>antes de falar de valor</i></h2>
+  <div class="grid g3 perg7">
+    <div class="card f"><span class="rot">À Zion</span><h3>No alinhamento</h3><ul><li>Quais modalidades fazem sentido para o meu terreno?</li><li>Sobre qual número da conta a divisão é feita?</li><li>Quem cobre o primeiro ano?</li></ul></div>
+    <div class="card zion f"><span class="rot">Ao advogado</span><h3>Antes de assinar</h3><ul><li>Qual instrumento mantém a área na minha matrícula?</li><li>SCP ou SPE: qual é a mais simples para o meu risco?</li><li>De quem são as cabanas no fim?</li></ul></div>
+    <div class="card opera f"><span class="rot">Ao contador</span><h3>Sobre impostos</h3><ul><li>Se eu entrar numa sociedade com a minha área, como eu recebo e qual imposto incide no meu caso?</li></ul></div>
+  </div>
+  <p class="av7 f">"Liste as cláusulas críticas antes de falar de valor." <b>Volume 04 · Estratégia, capítulo 10</b></p>
+  <aside>1 min. Algumas entram sozinhas, pelas respostas dela: "Quem opera no meu caso, e como essa pessoa é paga?", "Com a minha conta em Redesenhar, faz sentido conversar agora ou depois dos redesenhos?" e os oito itens em aberto, em «O que entra na conversa». Ao advogado também vai: "O que acontece se o projeto não sair do papel?". O menor saldo do primeiro ano dela, na 6B, é − R$ 22.356,81: daí a pergunta sobre quem cobre o primeiro ano.</aside>
+</section>
+
+<section class="s esc" data-bloco="Bloco 2 · A parceria da Marina" style="gap:18px">
+  <span class="selo" style="align-self:flex-start">Exemplo ilustrativo · dados fictícios</span>
+  <h2 style="font-size:56px">O próximo passo: <i>o cadastro no banco de áreas</i></h2>
+  <div class="conta media f">
+    <div class="eq"><span>Cadastro do terreno</span><span>vou fazer, até 28/12/2026</span></div>
+    <div class="eq"><span>No campo «Dossiê do curso»</span><span>o Dossiê e a página 7A</span></div>
+    <div class="eq"><span>Junto, quando ficarem prontos</span><span>os três redesenhos da 6B</span></div>
+  </div>
+  <p class="frase7 f">"Eu levo à análise a modalidade 1, com a 3 de alternativa, a área como condição e oito itens em aberto."</p>
+  <p class="av7 f">A Zion avalia cada caso. Não é promessa de investimento, crédito, compra ou sociedade.</p>
+  <aside>50 s. A frase completa da página 7A dela: "Eu levo à análise a modalidade 1, com a 3 de alternativa, a área como condição e oito itens em aberto. A minha conta está em Redesenhar: o dinheiro muda de quem é o risco, não muda a conta." Se o formulário tem um campo próprio para a 7A ainda está a confirmar; até lá, ela vai junto do Dossiê. No cadastro, você decide se autoriza apresentar o seu terreno caso a caso.</aside>
+</section>
+
+<section class="s" data-bloco="Quiz relâmpago">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap"><p class="k">Quiz relâmpago · clique numa resposta</p><span class="selo">Exemplo ilustrativo · dados fictícios</span></div>
+  <div class="quiz passo op4">
+    <p class="q">Qual é a ação de 30 dias da Marina?</p>
+    <div class="ops">
+      <button class="op">Assinar um contrato de parceria antes de falar com o advogado.</button>
+      <button class="op" data-certa>Cadastrar o terreno no banco de áreas da Zion, anexando o Dossiê e a página 7A.</button>
+      <button class="op">Pedir à Zion um número de divisão.</button>
+      <button class="op">Esperar a 6B dar Avançar para escrever a 7A.</button>
+    </div>
+    <p class="exp">Ela já tem a matrícula e o CAR. Prazo: 28/12/2026. Como verificar: o cadastro enviado, com a data, e o PDF da 7A anexado.</p>
+  </div>
+  <aside>30 s. A ficha sugere a ação pela primeira situação verdadeira numa ordem fixa: matrícula ou CAR faltando, cadastro não feito, conta em Redesenhar ou Pausar, como a área entra em aberto, documentos faltando, montar a pasta da análise. Os redesenhos continuam sendo a ação da 6B e vão junto quando ficarem prontos.</aside>
+</section>
+
+<!-- ============ RESUMO, O 7A EM CINCO FRASES, A SUA PÁGINA 7A E PRÓXIMO ============ -->
+<section class="s" data-bloco="Resumo" style="gap:16px">
+  <p class="k">As três modalidades lado a lado</p>
+  <h2 style="font-size:56px">O que muda, <i>e o que não muda</i></h2>
+  <table class="t res7">
+    <tr><th></th><th>1 · A Zion como parceira</th><th>2 · Investidor, Zion e você</th><th>3 · Você e um investidor</th></tr>
+    <tr class="f"><td><b>A área</b></td><td>Sua; como entra: advogado</td><td>Sua; como entra: advogado</td><td>Sua; como entra: advogado</td></tr>
+    <tr class="f"><td><b>Quem opera</b></td><td>Depende do caso</td><td>Depende do caso</td><td>Você, ou quem você contratar</td></tr>
+    <tr class="f"><td><b>A Zion é sócia?</b></td><td>Sim, numa sociedade a definir com advogado</td><td>Sim, a definir com advogado</td><td>Não</td></tr>
+    <tr class="f"><td><b>A divisão</b></td><td>Sem número: sai da análise</td><td>Sem número: sai da análise</td><td>Sem número: com advogado</td></tr>
+    <tr class="f tot"><td>A conta do projeto</td><td>A mesma da 6B</td><td>A mesma da 6B</td><td>A mesma da 6B</td></tr>
+  </table>
+  <p class="av7 f"><b>A Zion avalia cada caso. Não é oferta de investimento nem proposta de parceria.</b></p>
+  <aside>45 s. Uma linha por clique. A última linha é a lição inteira: em qualquer modalidade, a conta do projeto é a da 6B. Na 3, as cabanas podem vir da loja da Zion, como de qualquer fornecedor, com três cotações (6A).</aside>
+</section>
+
+<section class="s esc" data-bloco="O 7A em cinco frases">
+  <p class="k">O 7A em cinco frases</p>
+  <h2>O que <i>ficou</i></h2>
+  <ul class="lista" style="font-size:30px;gap:14px">
+    <li class="f">A 7A abre a parte "com quem" da página 7: em qual modalidade o seu caso se encaixa e o que levar à análise.</li>
+    <li class="f">Três modalidades. Em todas, a área é sua, e quem opera depende do caso.</li>
+    <li class="f">Uma sociedade se escreve antes: quem entra com o quê, quem decide e como se sai. O instrumento se decide com advogado e contador.</li>
+    <li class="f">Somar o quadro mostra o tamanho do que cada lado põe. Não é a divisão: ela sai da análise.</li>
+    <li class="f">O dinheiro muda de quem é o risco. Não muda a conta. O próximo passo é o cadastro.</li>
+  </ul>
+  <aside>40 s. Leia uma frase por clique e pergunte qual delas muda a sua página 7. O resultado é de aprendizagem: você sabe o que levar à análise e ao advogado. Não é promessa de parceria, investimento, investidor, renda, retorno, ocupação, crédito nem entrada no banco de áreas.</aside>
+</section>
+
+<section class="s q" data-q="cadastro" data-bloco="A sua página 7A"><aside>35 s. Os quatro critérios aparecem um por clique (Avançar ou seta). Depois, cada pessoa responde: já cadastrou o terreno no banco de áreas da Zion? É a mesma pergunta do diagnóstico da ficha, e a resposta já vai para lá. O selo não exige cadastro feito.</aside></section>
+<section class="s q" data-q="advogado" data-bloco="A sua página 7A"><aside>25 s. Também é uma pergunta do diagnóstico da ficha. O selo não exige advogado consultado: exige as perguntas escritas.</aside></section>
+
+<section class="s" data-bloco="A sua página 7A">
+  <p class="k">Para a página sair com o seu nome</p>
+  <h2>O seu nome <i>na página 7A</i></h2>
+  <div class="perfil" data-sem-clique style="grid-template-columns:1fr">
+    <label>O seu nome (opcional)<input type="text" id="p-nome" autocomplete="name" maxlength="60"></label>
+  </div>
+  <p class="sm" id="p-st">Fica salvo neste aparelho e já vai para a ficha. Sem e-mail: esta ficha não envia nada, o PDF fica só com você.</p>
+  <aside>20 s. Se o nome já foi escrito em outra página do Dossiê, ele aparece aqui. A ficha pede o nome do projeto e a cidade logo na primeira tela.</aside>
+</section>
+
+<section class="s diag sem-topo" data-bloco="A sua página 7A" id="s-diag">
+  <p class="diag-txt">Faça agora · A sua parceria. A página 7, a 6B, as suas respostas e o seu nome já estão na ficha. Monte o quadro de quem entra com o quê e baixe a página 7A.</p>
+  <div class="diag-box" data-sem-clique>
+    <iframe id="diag-fr" data-sem-clique title="Faça agora · A sua parceria" loading="eager"></iframe>
+    <div class="diag-vazio" id="diag-vazio">Abrindo a ficha Faça agora · A sua parceria...</div>
+  </div>
+  <div class="diag-pe" data-sem-clique><span>A ficha salva neste aparelho: volte quando o advogado responder e refaça o PDF.</span><a id="diag-cheia" href="../../pilar7a/" target="_blank" rel="noopener">Abrir em tela cheia</a></div>
+  <aside>A primeira passada leva de 25 a 35 minutos. «A definir» e «não sei» valem: viram perguntas. O botão de exemplo da ficha mostra a Marina, com os mesmos números desta aula.</aside>
+</section>
+
+<section class="s esc prox" data-bloco="Próximo">
+  <p class="k">Próximo</p>
+  <h2>O cadastro no banco de áreas <i>e o advogado</i></h2>
+  <ol class="lista num prox">
+    <li><span>Baixe a página 7A em PDF, na ficha.</span></li>
+    <li><span id="passo2">Cadastre o terreno no banco de áreas da Zion, anexando o Dossiê e a página 7A.</span></li>
+    <li><span>Leve as perguntas ao advogado e ao contador. Nada assinado antes.</span></li>
+    <li><span>Se a 6B deu Redesenhar ou Testar, os redesenhos e os 90 dias do Pilar 7 vão junto.</span></li>
+  </ol>
+  <p class="sv" style="max-width:1500px;background:rgba(62,142,90,.32);border-color:var(--ok)"><b style="color:#BFE3C8">Lembre</b><span>Salve o PDF da página 7A na pasta Meu Dossiê, ao lado da página 7. Esta ficha não envia nada: o PDF fica só com você.</span></p>
+  <div class="botoes">
+    <a class="btn-g" id="abrir-cadastro" href="https://airtable.com/appNazhHg9mqWAt9h/pageylHbg89JNYm81/form" target="_blank" rel="noopener" data-sem-clique>Abrir o cadastro do terreno</a>
+    <a class="btn-g claro" id="abrir-ficha" href="../../pilar7a/" data-sem-clique>Abrir a ficha</a>
+  </div>
+  <p class="sm aviso-ed">Material educativo. Não é oferta de investimento, proposta de parceria nem recomendação de sociedade ou de qualquer fonte de capital. Não é promessa de parceria, investimento, investidor, renda, retorno, ocupação, crédito, compra, venda ou entrada no banco de áreas da Zion. Sociedade, contratos, uso da área, garantias e impostos: quem confirma no seu caso é o advogado e o contador. A Zion avalia cada caso.</p>
+  <aside>30 s. O link do cadastro é o mesmo do slide final do Pilar 7 e do Kit do Investidor. A ficha só mostra o link: não preenche nem envia o formulário. Se a 7A mudar a sua resposta «O meu caminho» da página 7, refaça a página 7 na ficha do Pilar 7. Turma de acompanhamento (a aula aberta com ?turma=acompanhamento): o passo 2 vira "leve as páginas 7 e 7A ao encontro do Pilar 7 e cadastre o terreno depois do comentário da equipe".</aside>
+</section>
+
+</div></div>
+<div class="nav-aula" data-sem-clique>
+  <button type="button" id="n-ant" aria-label="Voltar">‹ Voltar</button>
+  <div class="meio"><div class="linha1"><span id="n-resp">Perguntas respondidas</span><span id="n-sl"></span></div><div class="trilho"><i id="n-bar"></i></div></div>
+  <button type="button" class="ir" id="n-prox" aria-label="Avançar">Avançar ›</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+"use strict";
+/* ===================================================================
+   Aula do Aprofundamento 7A: as perguntas dentro dos slides, no molde da
+   aula da 6B. Grava na chave da ficha "Faça agora · A sua parceria"
+   (../../pilar7a/, chave "zion-t1-pilar7a"), sem apagar o resto, e só em
+   três campos que a ficha também usa (PLANO 6.1, tela 0):
+     respostas.d1    "já cadastrei o terreno no banco de áreas": "sim", "nao" ou "nao_sei";
+     respostas.d3    "já falei com um advogado sobre o projeto": "sim" ou "nao";
+     respostas.nome  o nome que vai para o PDF.
+   Tudo o que é só da aula fica em aulaExtras: as três perguntas da
+   retomada, a previsão, cópias das duas respostas do diagnóstico e o slide
+   onde a pessoa parou. Nada é enviado: tudo fica neste aparelho.
+   Cada gravação relê a chave antes de escrever, para não desfazer o que a
+   ficha (aberta dentro da aula ou em outra aba) acabou de salvar.
+   =================================================================== */
+const CHAVE = "zion-t1-pilar7a";
+const Q = new URLSearchParams(location.search);
+const TURMA = Q.get("turma") === "acompanhamento";
+const APR = Q.has("apresentador"), VISTA = Q.has("vista");
+const HASH0 = /^#\d/.test(location.hash); // lido antes do motor, que escreve o número do slide no endereço
+const FICHA = "../../pilar7a/" + (TURMA ? "?turma=acompanhamento" : "");
+const PAGINAS = ["zion-t1-pilar7", "zion-t1-pilar6b", "zion-t1-pilar6a", "zion-t1-pilar6", "zion-t1-pilar5", "zion-t1-pilar4", "zion-t1-aula3", "zion-t1-aula2", "zion-t1-aula1", "zion-t1-marco-zero"];
+/* Os dois campos do diagnóstico da ficha que a aula grava (pergunta da aula -> campo de respostas). */
+const CAMPO = { cadastro: "d1", advogado: "d3" };
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+/* ---------- estado: relido antes de cada gravação, sem apagar o que a ficha guardou ---------- */
+let S = {};
+function lerChave(k) {
+  try { const raw = window.localStorage.getItem(k); if (!raw) return null; const d = JSON.parse(raw); return d && typeof d === "object" ? d : null; } catch (e) { return null; }
+}
+function carregar() {
+  try { const raw = window.localStorage.getItem(CHAVE); if (!raw) return {}; const d = JSON.parse(raw); return d && typeof d === "object" ? d : {}; }
+  catch (e) { return S; } // sem armazenamento, ou JSON quebrado: segue com o que está na memória
+}
+function garantir(o) {
+  o = o || S;
+  if (!o.respostas || typeof o.respostas !== "object") o.respostas = {};
+  if (!o.aulaExtras || typeof o.aulaExtras !== "object") o.aulaExtras = {};
+  return o;
+}
+function mexer(fn) {
+  const D = garantir(VISTA || APR ? S : carregar());
+  fn(D);
+  S = D;
+  if (VISTA || APR) return; // as miniaturas do modo apresentador não gravam
+  D.atualizado = new Date().toISOString();
+  try { window.localStorage.setItem(CHAVE, JSON.stringify(D)); } catch (e) { /* sem armazenamento: a aula segue funcionando */ }
+}
+
+/* ---------- o nome já salvo em outra página do Dossiê ---------- */
+function nomeDeOutraPagina() {
+  let melhor = null;
+  for (const k of PAGINAS) {
+    const d = lerChave(k); if (!d) continue;
+    const nome = (d.perfil && d.perfil.nome) || d.nome || (d.respostas && typeof d.respostas.nome === "string" && d.respostas.nome) || "";
+    if (String(nome).trim().length >= 2 && (!melhor || String(d.atualizado || "") > String(melhor.at || ""))) melhor = { nome: String(nome).trim(), at: d.atualizado };
+  }
+  return melhor ? melhor.nome : "";
+}
+
+/* ---------- as perguntas ---------- */
+const T = (rot) => ({ rot });
+const PREVISAO = {
+  fecha: "Sim: com a Zion pondo as cabanas, a conta passa a fechar",
+  nao: "Não sozinha: muda quem põe e quem leva, e a conta do projeto continua a mesma",
+  divisao: "Depende só da divisão que for combinada",
+};
+const DQ = {
+  r_dinheiro: { tipo: "quiz", rotulo: "Retomada do Pilar 7",
+    pergunta: "\"Não confunda precisar de dinheiro com…\"", explica: "Complete a frase do Pilar 7. Responda de cabeça.",
+    opcoes: { a: T("precisar de um banco"), b: Object.assign(T("precisar de um sócio"), { certa: true }), c: T("precisar de um investidor") },
+    exp: "Não confunda precisar de dinheiro com precisar de um sócio. O dinheiro pode vir de seis fontes; o sócio entra para ficar.",
+    porque: "A 7A abre a parte \"com quem\". Antes de olhar uma parceria, separe o que falta: dinheiro, gestão ou operação." },
+  r_socio: { tipo: "quiz", rotulo: "Retomada do Pilar 7",
+    pergunta: "O sócio leva quatro coisas. Quais?", explica: "Do Pilar 7. Responda de cabeça.",
+    opcoes: { a: Object.assign(T("Resultado, decisão, informação e saída"), { certa: true }), b: T("Só uma parte do resultado"), c: T("O terreno, a obra, a marca e o caixa") },
+    exp: "O sócio leva resultado, decisão, informação e saída. Por isso uma sociedade se escreve antes de começar.",
+    porque: "Nas modalidades 1 e 2 há uma sociedade. Saber o que o sócio leva é o começo da conversa." },
+  r_banco: { tipo: "quiz", rotulo: "Retomada do Pilar 7",
+    pergunta: "Um terreno com o Dossiê feito entrou no banco de áreas da Zion. O que isso garante?", explica: "Do Pilar 7. Responda de cabeça.",
+    opcoes: { a: T("Investimento no projeto"), b: T("A compra do terreno"), c: Object.assign(T("Nenhuma das duas: a Zion avalia cada caso"), { certa: true }) },
+    exp: "O banco de áreas é a vitrine de terrenos estruturados. Estar nele não garante investimento, venda ou sociedade. A Zion avalia cada caso.",
+    porque: "A jornada da parceria começa pelo cadastro, e nenhuma etapa é promessa." },
+  previsao: { tipo: "previsao", rotulo: "Previsão", curto: "A sua previsão",
+    pergunta: "A conta da Marina deu Redesenhar na 6B. Se a Zion entrar com as cabanas, a conta do projeto passa a fechar?",
+    explica: "Escolha antes de ver o quadro dela. A resposta vem no Bloco 2.",
+    opcoes: PREVISAO,
+    porque: "Prever antes de ver a conta faz a resposta grudar. Errar a previsão também ensina." },
+  cadastro: { tipo: "escolha", rotulo: "Critério de conclusão", curto: "O cadastro",
+    titulo: "Pronto <i>para levar ao cadastro e ao advogado</i>",
+    lista: ["O que você quer resolver e a sua condição sobre a área, escritos.", "As três modalidades com o encaixe; a preferida escolhida por você, com o motivo.", "O quadro com um lado em cada item, ou «a definir»; quem opera e como a área entra.", "Documentos com data, as perguntas, a ação de 30 dias e o PDF da página 7A."],
+    pergunta: "Você já cadastrou o terreno no banco de áreas da Zion?",
+    opcoes: {
+      sim: { rot: "Sim, já cadastrei", fb: ["ok", "Anote a data do cadastro na ficha. A página 7A vai junto do Dossiê. A Zion avalia cada caso."] },
+      nao: { rot: "Ainda não", fb: ["at", "O cadastro pode ser a sua ação de 30 dias. Marque a data na ficha."] },
+      nao_sei: { rot: "Não sei", fb: ["at", "Onde não souber, marque \"Não sei\": vira a sua tarefa da semana. Confira se o formulário foi enviado."] },
+    },
+    porque: "O selo não exige cadastro feito nem advogado consultado: exige que a página diga, por escrito, o que está aberto." },
+  advogado: { tipo: "escolha", rotulo: "A sua página 7A", curto: "O advogado",
+    pergunta: "Você já falou com um advogado sobre o projeto?", explica: "A mesma pergunta do diagnóstico da ficha.",
+    opcoes: {
+      sim: { rot: "Sim", fb: ["ok", "Leve a lista de perguntas da 7A e anote as respostas, com a data e o nome de quem respondeu."] },
+      nao: { rot: "Ainda não", fb: ["at", "A 7A monta a lista para a primeira conversa. Nada assinado antes do advogado."] },
+    },
+    porque: "Como a área entra, a sociedade e a saída: quem confirma no seu caso é o advogado, com o contador." },
+};
+
+/* Onde cada resposta mora: no campo da ficha (respostas.d1, respostas.d3) e, em cópia, em aulaExtras. */
+function ler(id) {
+  garantir();
+  const r = S.respostas, x = S.aulaExtras;
+  if (CAMPO[id]) return r[CAMPO[id]] || x[id];
+  return x[id];
+}
+function gravarResp(id, v) {
+  mexer((D) => {
+    const r = D.respostas, x = D.aulaExtras;
+    const vazio = v === undefined || v === "";
+    if (CAMPO[id]) {
+      if (vazio) { delete r[CAMPO[id]]; delete x[id]; } else { r[CAMPO[id]] = v; x[id] = v; }
+    } else if (vazio) delete x[id];
+    else x[id] = v;
+  });
+}
+function completa(id) {
+  const v = ler(id);
+  if (v === undefined || v === null || v === "") return false;
+  return !!DQ[id].opcoes[v];
+}
+
+/* ---------- montagem dos slides de pergunta ---------- */
+const slidesQ = Array.from(document.querySelectorAll(".s.q[data-q]"));
+const IDS = slidesQ.map((s) => s.dataset.q);
+const TOTAL = IDS.length;
+function opcaoHTML(v, rot) { return `<button type="button" class="opc" data-v="${esc(v)}" aria-pressed="false"><span class="mk"></span><span>${esc(rot)}</span></button>`; }
+function rotOpcao(o) { return typeof o === "string" ? o : o.rot; }
+function montar(sl, n) {
+  const id = sl.dataset.q, d = DQ[id];
+  const aside = sl.querySelector("aside");
+  const txt = d.titulo
+    ? `<p class="k">${esc(d.rotulo)} · <b>pergunta ${n} de ${TOTAL}</b></p><h2>${d.titulo}</h2><ul class="lista">${d.lista.map((t) => `<li class="f">${esc(t)}</li>`).join("")}</ul>`
+    : `<p class="k">${esc(d.rotulo)} · <b>pergunta ${n} de ${TOTAL}</b></p><h2>${esc(d.pergunta)}</h2><p class="expl">${esc(d.explica)}</p>`;
+  sl.innerHTML = `<div class="pg" data-sem-clique>
+      <div class="pg-txt">${txt}</div>
+      <div class="pg-dir">
+        <span class="rot-r">A sua resposta</span>
+        ${d.titulo ? `<h3 class="perg">${esc(d.pergunta)}</h3>` : ""}
+        <div class="ops2">${Object.entries(d.opcoes).map(([v, o]) => opcaoHTML(v, rotOpcao(o))).join("")}</div>
+        <div class="fb" role="status" aria-live="polite"></div>
+        <p class="st"></p>
+      </div>
+      <div class="pg-info">
+        <div class="cx porque"><h4>Por que perguntamos isso</h4><p>${esc(d.porque)}</p></div>
+      </div>
+    </div>`;
+  if (aside) sl.append(aside);
+  ligar(sl, id);
+}
+function feedback(id) {
+  const d = DQ[id], v = ler(id);
+  if (v === undefined || v === null || v === "") return null;
+  const o = d.opcoes[v]; if (!o) return null;
+  if (d.tipo === "quiz") {
+    const certa = Object.values(d.opcoes).find((x) => x.certa);
+    return o.certa ? ["ok", "<b>Isso</b>" + esc(d.exp)] : ["er", "<b>A resposta é outra</b>" + esc(certa.rot) + ". " + esc(d.exp)];
+  }
+  if (d.tipo === "previsao") return ["in", "<b>Previsão guardada</b>" + esc(o) + ". A resposta vem no Bloco 2, quando a Marina monta o quadro dela."];
+  return [o.fb[0], esc(o.fb[1])];
+}
+function pintar(sl) {
+  const id = sl.dataset.q, v = ler(id);
+  sl.querySelectorAll(".opc[data-v]").forEach((b) => b.setAttribute("aria-pressed", String(v === b.dataset.v)));
+  const fb = sl.querySelector(".fb"), f = feedback(id);
+  if (f) { fb.className = "fb on " + f[0]; fb.innerHTML = f[1]; } else { fb.className = "fb"; fb.innerHTML = ""; }
+  sl.querySelector(".st").textContent = completa(id) ? "Salvo neste aparelho." : "";
+}
+function ligar(sl, id) {
+  sl.addEventListener("click", (e) => {
+    const b = e.target.closest(".opc");
+    if (!b || !sl.contains(b)) return;
+    e.stopPropagation();
+    gravarResp(id, b.dataset.v);
+    pintar(sl); atualizaNav();
+  });
+}
+
+/* ---------- a previsão volta no slide "O dinheiro muda de quem é o risco" ---------- */
+function pintarEco() {
+  const el = document.getElementById("prev-eco"); if (!el) return;
+  const v = ler("previsao");
+  if (!PREVISAO[v]) { el.textContent = ""; return; }
+  el.textContent = "A sua previsão: " + PREVISAO[v].charAt(0).toLowerCase() + PREVISAO[v].slice(1) + ". " + (v === "nao" ? "Foi isso: a parceria muda quem põe e quem leva; a conta do projeto continua em Redesenhar." : "A conta do projeto continua a mesma da 6B, em qualquer modalidade: a previsão errada também ensina.");
+}
+
+/* ---------- o nome ---------- */
+function pintarNome() {
+  const x = document.getElementById("p-nome"), st = document.getElementById("p-st");
+  garantir();
+  let nome = typeof S.respostas.nome === "string" ? S.respostas.nome : "";
+  if (!nome) {
+    const outro = nomeDeOutraPagina();
+    if (outro) { mexer((D) => { if (!D.respostas.nome) D.respostas.nome = outro.slice(0, 60); }); nome = S.respostas.nome || ""; st.textContent = "Trouxemos o seu nome de outra página do Dossiê. Fica salvo neste aparelho e já vai para a ficha. Sem e-mail: esta ficha não envia nada, o PDF fica só com você."; }
+  }
+  if (document.activeElement !== x) x.value = nome;
+}
+function ligarNome() {
+  const x = document.getElementById("p-nome");
+  x.addEventListener("input", () => { const t = x.value.trim(); mexer((D) => { if (t) D.respostas.nome = t; else delete D.respostas.nome; }); });
+}
+
+/* ---------- a ficha dentro da aula ---------- */
+let sujo = true;
+function ajustaDiag() {
+  const fr = document.getElementById("diag-fr"); if (!fr) return;
+  if (window.matchMedia("(max-width:820px),(max-height:520px)").matches) { fr.style.width = ""; fr.style.height = ""; fr.style.transform = ""; return; }
+  const k = Math.min(innerWidth / 1920, Math.max(200, innerHeight - 61) / 1080) || 1;
+  // A ficha fica no tamanho de leitura normal: o iframe desfaz a escala do palco.
+  fr.style.width = (1774 * k) + "px"; fr.style.height = (880 * k) + "px"; fr.style.transform = "scale(" + (1 / k) + ")";
+}
+function abrirDiag() {
+  const fr = document.getElementById("diag-fr"), vazio = document.getElementById("diag-vazio");
+  ajustaDiag();
+  if (!fr.getAttribute("src")) { fr.addEventListener("load", () => { if (vazio) vazio.hidden = true; }, { once: true }); fr.setAttribute("src", FICHA); sujo = false; return; }
+  if (sujo) { try { fr.contentWindow.location.reload(); } catch (e) { fr.setAttribute("src", FICHA); } sujo = false; }
+}
+
+/* ---------- navegação, teclado e toque ---------- */
+const slides = Array.from(document.querySelectorAll(".s"));
+function toast(t) { const el = document.getElementById("toast"); el.textContent = t; el.classList.add("on"); setTimeout(() => el.classList.remove("on"), 3600); }
+function atualizaNav() {
+  if (!document.getElementById("n-resp")) return; // janela do modo apresentador
+  const n = IDS.filter(completa).length;
+  document.getElementById("n-resp").innerHTML = `<span class="lg">Perguntas respondidas: </span><span class="ct">Respondidas </span>${n} de ${TOTAL}`;
+  document.getElementById("n-bar").style.width = (n / TOTAL * 100) + "%";
+  const i = slides.findIndex((s) => s.classList.contains("on"));
+  document.getElementById("n-sl").textContent = `Tela ${i + 1} de ${slides.length}`;
+  document.getElementById("n-ant").disabled = i <= 0;
+  const ult = i >= slides.length - 1;
+  const bp = document.getElementById("n-prox");
+  bp.textContent = ult ? "Abrir a ficha ›" : "Avançar ›";
+  bp.setAttribute("aria-label", ult ? "Abrir a ficha Faça agora · A sua parceria" : "Avançar");
+}
+let atual = -1, prontoMotor = false;
+function aoTrocarSlide() {
+  const i = slides.findIndex((s) => s.classList.contains("on"));
+  if (i < 0 || i === atual) return;
+  const ant = slides[atual];
+  atual = i;
+  const sl = slides[i];
+  if (ant && ant.id === "s-diag") sujo = true; // ao voltar à ficha, ela relê as respostas da aula
+  if (sl.dataset.q) pintar(sl);
+  if (sl.querySelector("#prev-eco")) pintarEco();
+  if (sl.querySelector("#p-nome") && prontoMotor) pintarNome();
+  if (sl.id === "s-diag" && prontoMotor) abrirDiag();
+  if (window.matchMedia("(max-width:820px),(max-height:520px)").matches) window.scrollTo(0, 0);
+  if (prontoMotor) mexer((D) => { D.aulaExtras.slide = i; });
+  atualizaNav();
+}
+const obs = new MutationObserver(aoTrocarSlide);
+slides.forEach((s) => obs.observe(s, { attributes: true, attributeFilter: ["class"] }));
+
+// As teclas do motor não disparam dentro de campos nem dentro da ficha; espaço e Enter não avançam sobre um botão de resposta.
+document.addEventListener("keydown", (e) => {
+  const t = e.target;
+  if (!t || !t.matches) return;
+  if (t.matches("iframe") || (document.activeElement && document.activeElement.tagName === "IFRAME")) { e.stopPropagation(); return; }
+  if (t.matches("input, textarea, select, [contenteditable]")) {
+    e.stopPropagation();
+    if (e.key === "Enter" && t.matches("input") && !t.matches("input[type=range]") && window.ZD && ZD.proximo) { e.preventDefault(); t.blur(); ZD.proximo(); }
+    return;
+  }
+  if (t.matches("button, a") && (e.key === " " || e.key === "Enter" || /^[a-z0-9]$/i.test(e.key))) e.stopPropagation();
+}, true);
+// Mexer num campo, no quadro ou rolar a ficha não troca de slide.
+document.addEventListener("touchstart", (e) => { if (e.target.closest && e.target.closest("input, textarea, select, .sim, .pg-dir, .diag-box")) e.stopPropagation(); }, { passive: true });
+// Quando a ficha (dentro da aula ou em outra aba) grava, a aula lê o estado novo.
+window.addEventListener("storage", (e) => {
+  if (e.key !== CHAVE || APR) return;
+  S = garantir(carregar());
+  slidesQ.forEach(pintar); pintarEco(); atualizaNav();
+});
+
+/* ---------- início ---------- */
+S = garantir(carregar());
+slidesQ.forEach((sl, k) => montar(sl, k + 1));
+slidesQ.forEach(pintar);
+ligarNome();
+if (TURMA) document.getElementById("passo2").textContent = "Leve as páginas 7 e 7A ao encontro do Pilar 7 e cadastre o terreno depois do comentário da equipe.";
+document.getElementById("abrir-ficha").setAttribute("href", FICHA);
+document.getElementById("diag-cheia").setAttribute("href", FICHA);
+document.getElementById("n-ant").addEventListener("click", () => ZD.anterior && ZD.anterior());
+document.getElementById("n-prox").addEventListener("click", () => {
+  const i = slides.findIndex((s) => s.classList.contains("on"));
+  if (i >= slides.length - 1) { location.href = FICHA; return; }
+  ZD.proximo && ZD.proximo();
+});
+
+function escalaAula() {
+  const st = document.querySelector(".zd-stage"); if (!st) return;
+  const h = Math.max(200, innerHeight - 61);
+  st.style.transform = "scale(" + Math.min(innerWidth / 1920, h / 1080) + ")";
+  ajustaDiag();
+}
+window.AULA = {
+  depoisDoMotor() {
+    if (APR) return; // a janela do modo apresentador é montada pelo motor
+    addEventListener("resize", escalaAula); escalaAula();
+    prontoMotor = true;
+    const volta = S.aulaExtras && S.aulaExtras.slide;
+    if (!VISTA && !HASH0 && typeof volta === "number" && volta > 0 && volta < slides.length) {
+      ZD.vai(volta);
+      toast("Voltamos ao ponto onde você parou. As suas respostas estão salvas.");
+    }
+    atual = -1; aoTrocarSlide(); atualizaNav();
+  },
+  IDS, completa, get estado() { return S; },
+};
+</script>
+<script src="../_motor/deck.js"></script>
+<script>AULA.depoisDoMotor();</script>
+</body>
+</html>
