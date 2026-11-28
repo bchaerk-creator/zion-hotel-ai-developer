@@ -341,12 +341,12 @@ table.t.res7 th,table.t.res7 td{padding:8px 14px;vertical-align:top}
 .btn-g.claro{background:transparent;color:var(--creme);border:3px solid var(--ouro)}
 /* o quadro clicável (simulador do motor, com uma escolha por linha) */
 .sim.quadro{grid-template-columns:1.15fr .85fr;gap:44px}
-.quadro table.qd{width:100%;border-collapse:collapse;font-size:21px}
+.quadro table.qd{width:100%;border-collapse:collapse;font-size:18px}
 .quadro table.qd th{font-size:15px;letter-spacing:2px;text-transform:uppercase;text-align:left;color:var(--ouro2);padding:4px 8px;border-bottom:2px solid rgba(22,38,28,.15)}
-.quadro table.qd td{padding:3px 8px;border-bottom:1px solid rgba(22,38,28,.08);vertical-align:middle}
+.quadro table.qd td{padding:1px 8px;border-bottom:1px solid rgba(22,38,28,.08);vertical-align:middle}
 .quadro table.qd td.v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .quadro table.qd tr.fixo td{color:var(--cinza);font-style:italic}
-.sim.quadro select{grid-column:auto;font:600 19px var(--sans);height:38px;padding:0 8px;border:2px solid #B9AE95;border-radius:9px;background:#fff;color:var(--tinta);width:150px}
+.sim.quadro select{grid-column:auto;font:600 16px var(--sans);height:30px;padding:0 8px;border:2px solid #B9AE95;border-radius:9px;background:#fff;color:var(--tinta);width:150px}
 .quadro .res .linha{font-size:24px}
 .quadro .res .linha.tot{font-size:26px}
 .quadro .res .aviso{font-size:20px}
@@ -378,20 +378,21 @@ table.t.res7 th,table.t.res7 td{padding:8px 14px;vertical-align:top}
    mostra o tamanho do que cada lado põe, não a divisão. Material educativo: não é oferta de investimento nem
    proposta de parceria. A Zion avalia cada caso. Todo o conteúdo jurídico depende da revisão de um advogado. */
 window.ZD = {logoClaro:'../../../brand/zion-logo-claro.png', logoEscuro:'../../../brand/zion-logo-escuro.png', sims:{}, desenha:{}};
-/* Quadro clicável (Bloco 2): quem entra com o quê na modalidade 1 da Marina (PLANO 7.4), itens 2 a 13,
-   com os valores da 6A. Cada linha escolhe um lado: Marina, Zion ou a definir (na modalidade 1 não existe
-   o lado do investidor; a área fica sempre com a dona). Só somas em reais, nunca proporção. O total é sempre
-   o subtotal da 6A, R$ 687.940: mudar o lado muda quem põe, não a conta. */
-const Q7A = {i2:33600, i3:36900, i4:39100, i5:0, i6:69600, i7:319200, i8:52200, i9:78000, i10:36000, i11:10740, i12:10100, i13:2500};
+/* Quadro clicável (Bloco 2): quem entra com o quê na modalidade 1 da Marina, com as mesmas 18 linhas, os mesmos
+   lados e o mesmo total da ficha (PLANO 7.4; QUADRO_MARINA em docs/trilha1/pilar7a/logic.js). A área (item 1) fica
+   fixa com a dona e não é somada; os itens 14 a 16 não têm valor no CAPEX. Cada linha escolhe Marina, Zion ou a
+   definir (na modalidade 1 não existe o lado do investidor). Só somas em reais, nunca proporção. O total é sempre o
+   investimento da 6B, R$ 844.655,02: mudar o lado muda quem põe, não a conta. Valores em centavos. */
+const Q7A = {i2:3360000, i3:3690000, i4:3910000, i5:0, i6:6960000, i7:31920000, i8:5220000, i9:7800000, i10:3600000, i11:1074000, i12:1010000, i13:250000, i14:0, i15:0, i16:0, i17:10319100, i18:5352402};
 ZD.sims.quadro = function(v){
   const s = {marina:0, zion:0, a_definir:0}, n = {marina:0, zion:0, a_definir:0};
   Object.keys(Q7A).forEach((k) => { const l = s[v[k]] !== undefined ? v[k] : 'a_definir'; s[l] += Q7A[k]; n[l]++; });
   const total = s.marina + s.zion + s.a_definir;
-  const r0 = (x) => 'R$ ' + Math.round(x).toLocaleString('pt-BR');
+  const rs = (c) => 'R$ ' + (c % 100 ? (c / 100).toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2}) : (c / 100).toLocaleString('pt-BR'));
   const it = (k) => n[k] + (n[k] === 1 ? ' item' : ' itens');
-  const igual = s.marina === 179200 && s.zion === 321700;
-  const a = ['ok', (igual ? '<b>O quadro da Marina.</b> ' : '<b>Mudou quem põe.</b> ') + 'Os três lados somam ' + r0(total) + ', o subtotal da 6A. Bate. Somar mostra o tamanho do que cada lado põe. Não é a divisão.'];
-  return {marina: r0(s.marina) + ' · ' + it('marina'), zion: r0(s.zion) + ' · ' + it('zion'), adef: r0(s.a_definir) + ' · ' + it('a_definir'), total: r0(total), _aviso: a};
+  const igual = s.marina === 17920000 && s.zion === 32170000;
+  const a = ['ok', (igual ? '<b>O quadro da Marina.</b> ' : '<b>Mudou quem põe.</b> ') + 'Os três lados somam ' + rs(total) + ', o investimento da 6B. Bate. Somar mostra o tamanho do que cada lado põe. Não é a divisão.'];
+  return {marina: rs(s.marina) + ' · ' + it('marina'), zion: rs(s.zion) + ' · ' + it('zion'), adef: rs(s.a_definir) + ' · ' + it('a_definir'), total: rs(total), _aviso: a};
 };
 </script>
 </head>
@@ -650,10 +651,9 @@ ZD.sims.quadro = function(v){
   <h2 style="font-size:54px">Quem entra com o quê <i>na modalidade 1</i></h2>
   <table class="t p7">
     <tr><th>Lado · itens do quadro</th><th style="text-align:right">Soma, da 6A e da 6B</th></tr>
-    <tr class="f"><td>Marina · deck, luz, água e esgoto, internet, mobília</td><td class="v">R$&nbsp;179.200,00</td></tr>
-    <tr class="f"><td>Zion · as cabanas e a formação da equipe <span class="o">· e mais a marca, a reputação e o sistema de reservas, sem valor no CAPEX</span></td><td class="v">R$&nbsp;321.700,00</td></tr>
-    <tr class="f"><td>A definir · infraestrutura comum, apoio, projetos, enxoval, pré-abertura</td><td class="v">R$&nbsp;187.040,00</td></tr>
-    <tr class="f"><td>A definir · reserva do imprevisto e giro <span class="o">· e a operação do dia a dia</span></td><td class="v">R$&nbsp;156.715,02</td></tr>
+    <tr class="f"><td>Marina · deck, luz, água e esgoto, internet, mobília</td><td class="v">R$&nbsp;179.200</td></tr>
+    <tr class="f"><td>Zion · as cabanas e a formação da equipe <span class="o">· e mais a marca, a reputação e o sistema de reservas, sem valor no CAPEX</span></td><td class="v">R$&nbsp;321.700</td></tr>
+    <tr class="f"><td>A definir · infraestrutura comum, apoio, projetos, enxoval, pré-abertura, operação, reserva do imprevisto e giro <span class="o">· R$ 187.040 sem a reserva e o giro</span></td><td class="v">R$&nbsp;343.755,02</td></tr>
     <tr class="f tot" data-foco><td>Os lados somam o investimento da 6B</td><td class="v">R$&nbsp;844.655,02</td></tr>
   </table>
   <p class="av7 f">A linha das cabanas é a cotação fictícia da 6A. Não é o preço nem o valor da unidade que a Zion põe: tipo e valor saem da análise de cada caso. <b>Somar mostra o tamanho do que cada lado põe. Não é a divisão.</b></p>
@@ -666,7 +666,7 @@ ZD.sims.quadro = function(v){
   <div class="sim quadro" data-sim="quadro">
     <div class="ctl">
       <table class="qd">
-        <tr><th>Item</th><th style="text-align:right">Da 6A</th><th>Lado</th></tr>
+        <tr><th>Item</th><th style="text-align:right">Da 6A e 6B</th><th>Lado</th></tr>
         <tr class="fixo"><td>A área</td><td class="v">fora da conta</td><td>Marina, sempre</td></tr>
         <tr><td>Deck das unidades</td><td class="v">33.600</td><td><select name="i2"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
         <tr><td>Luz</td><td class="v">36.900</td><td><select name="i3"><option value="marina" selected>Marina</option><option value="zion">Zion</option><option value="a_definir">A definir</option></select></td></tr>
@@ -680,6 +680,11 @@ ZD.sims.quadro = function(v){
         <tr><td>Enxoval e utensílios</td><td class="v">10.740</td><td><select name="i11"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
         <tr><td>Pré-abertura</td><td class="v">10.100</td><td><select name="i12"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
         <tr><td>Formação da equipe</td><td class="v">2.500</td><td><select name="i13"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Marca e reputação</td><td class="v">sem valor</td><td><select name="i14"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Sistema e reservas</td><td class="v">sem valor</td><td><select name="i15"><option value="marina">Marina</option><option value="zion" selected>Zion</option><option value="a_definir">A definir</option></select></td></tr>
+        <tr><td>Operação do dia a dia</td><td class="v">sem valor</td><td><select name="i16"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Reserva do imprevisto</td><td class="v">103.191</td><td><select name="i17"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
+        <tr><td>Capital de giro (6B)</td><td class="v">53.524,02</td><td><select name="i18"><option value="marina">Marina</option><option value="zion">Zion</option><option value="a_definir" selected>A definir</option></select></td></tr>
       </table>
     </div>
     <div class="res">
@@ -691,7 +696,7 @@ ZD.sims.quadro = function(v){
       <div><button class="reset">Voltar ao quadro da Marina</button> <span class="ajustado">Ajustado por você</span></div>
     </div>
   </div>
-  <aside>1 min 10 s. Peça que alguém passe o deck para o lado da Zion: Marina R$ 145.600, Zion R$ 355.300, a definir R$ 187.040. Conferência: 145.600 + 355.300 + 187.040 = 687.940. Bate. É o exercício E3 do e-book. Isso muda a divisão? Não se sabe: a divisão não é a proporção do que cada um pôs. Na modalidade 1, o lado do investidor não existe; a área fica sempre com a dona. A reserva do imprevisto e o giro ficam fora deste quadro, a definir. A tecla R volta ao quadro da Marina. O simulador nunca grava nada.</aside>
+  <aside>1 min 10 s. O quadro tem as mesmas 18 linhas, os mesmos lados e o mesmo total da ficha (PLANO 7.4): Marina R$ 179.200 (5 itens), Zion R$ 321.700 (4 itens, dois sem valor no CAPEX), a definir R$ 343.755,02 (8 itens em aberto). Conferência: 179.200 + 321.700 + 343.755,02 = 844.655,02, o investimento da 6B. Bate. Peça que alguém passe o deck para o lado da Zion: Marina R$ 145.600, Zion R$ 355.300, a definir R$ 343.755,02; sem a reserva e o giro, 145.600 + 355.300 + 187.040 = 687.940, o subtotal da 6A. Bate. É o exercício E3 do e-book. Isso muda a divisão? Não se sabe: a divisão não é a proporção do que cada um pôs. Na modalidade 1, o lado do investidor não existe; a área fica sempre com a dona. A tecla R volta ao quadro da Marina. O simulador nunca grava nada.</aside>
 </section>
 
 <section class="s esc" data-bloco="Bloco 2 · A parceria da Marina" style="gap:18px">

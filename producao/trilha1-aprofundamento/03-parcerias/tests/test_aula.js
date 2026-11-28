@@ -13,8 +13,9 @@
    cadastro, advogado, nome, ficha embutida), teclado, toque, notas, modo apresentador e salvamento local
    depois de recarregar, gravando só respostas.d1, respostas.d3 e respostas.nome na chave da ficha
    (zion-t1-pilar7a), sem apagar o que a ficha guardou.
-   Qualquer domínio externo é bloqueado e anotado. As mensagens da ficha embutida (../../pilar7a/, que está
-   sendo construída em paralelo) são anotadas à parte e não contam como erro da aula.
+   Qualquer domínio externo é bloqueado e anotado. A ficha embutida (../../pilar7a/, construída e testada em
+   paralelo) é servida por uma página substituta, para que um erro dela não conte como erro da aula.
+   As somas do quadro clicável são comparadas com o PLANO 7.4 e com o caso da Marina da ficha (QUADRO_MARINA).
    Salva capturas a 1x em ../demonstracao/aula-*.png. */
 'use strict';
 const { chromium } = require('playwright');
@@ -35,6 +36,32 @@ const URL_CADASTRO = 'https://airtable.com/appNazhHg9mqWAt9h/pageylHbg89JNYm81/f
 const N_SLIDES = 38;
 // índices (base 0) dos slides usados nas interações
 const SL = { retomada1: 3, retomada2: 4, retomada3: 5, previsao: 7, jornada: 9, modalidades: 11, quiz1: 15, sociedade: 16, quiz2: 19, encaixe: 22, quadroTab: 23, quadro: 24, risco: 25, quiz3: 30, cadastro: 33, advogado: 34, nome: 35, ficha: 36 };
+
+/* As somas do quadro da Marina, lidas do plano (PLANO 7.4, «Somas por lado») e do caso da ficha (QUADRO_MARINA), em centavos. */
+const centavos = (t) => Math.round(parseFloat(String(t).replace(/\./g, '').replace(',', '.')) * 100);
+function referencias() {
+  const md = fs.readFileSync(path.resolve(__dirname, '../PLANO.md'), 'utf8');
+  const sec = md.slice(md.indexOf('**Somas por lado**'), md.indexOf('**Conferência (primeira vez'));
+  const pega = (re) => { const m = sec.match(re); return m ? centavos(m[1]) : NaN; };
+  const plano = { marina: pega(/- Marina[^\n]*\*\*R\$ ([\d.,]+)\*\*/), zion: pega(/- Zion[^\n]*\*\*R\$ ([\d.,]+)\*\*/), adef: pega(/- A definir, com reserva e giro[^\n]*\*\*R\$ ([\d.,]+)\*\*/) };
+  plano.total = plano.marina + plano.zion + plano.adef;
+  const m6b = md.match(/investimento refeito \*\*R\$ ([\d.,]+)\*\*/);
+  plano.investimento6B = m6b ? centavos(m6b[1]) : NaN;
+  let ficha = null;
+  const fp = path.join(RAIZ, 'docs/trilha1/pilar7a/logic.js');
+  if (fs.existsSync(fp)) {
+    const js = fs.readFileSync(fp, 'utf8');
+    const m = js.match(/var QUADRO_MARINA = (\[[\s\S]*?\]\]);/);
+    if (m) {
+      const arr = JSON.parse(m[1]);
+      ficha = { voce: 0, zion: 0, a_definir: 0, linhas: arr.length };
+      arr.forEach((x) => { if (x[1] !== '' && ficha[x[0]] !== undefined) ficha[x[0]] += centavos(x[1]); });
+      ficha.total = ficha.voce + ficha.zion + ficha.a_definir;
+    }
+  }
+  return { plano, ficha };
+}
+const REF = referencias();
 
 const resultado = { ok: 0, falhas: [], bloqueados: new Set(), erros: [], daFicha: [] };
 function confere(cond, nome, detalhe) {
@@ -63,6 +90,8 @@ async function novoContexto(browser, vp, extra) {
   const ctx = await browser.newContext(Object.assign({ viewport: vp, deviceScaleFactor: 1 }, extra || {}));
   await ctx.route('**/*', (route) => {
     const u = new URL(route.request().url());
+    // a ficha embutida (construída e testada em paralelo) é trocada por uma página simples: um erro dela não conta como erro da aula
+    if (u.hostname === '127.0.0.1' && u.pathname === '/trilha1/pilar7a/') return route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><meta charset="utf-8"><title>Faça agora · A sua parceria</title><p>ficha (substituta no teste da aula)</p>' });
     if (u.hostname === '127.0.0.1' || u.protocol === 'data:' || u.protocol === 'blob:') return route.continue();
     resultado.bloqueados.add(u.hostname);
     return route.abort();
@@ -202,15 +231,19 @@ async function interacoes(page, rotulo, celular) {
   const poe = (nome, v) => page.evaluate(({ nome, v }) => { const el = document.querySelector(`.s.on [name="${nome}"]`); el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); }, { nome, v });
   const leQ = () => page.evaluate(() => { const s = document.querySelector('.s.on .sim'); const t = (k) => s.querySelector(`[data-r=${k}]`).textContent; return { marina: t('marina'), zion: t('zion'), adef: t('adef'), total: t('total'), txt: s.querySelector('[data-aviso]').textContent, opts: Array.from(s.querySelectorAll('select option')).map((o) => o.value) }; });
   let q = await leQ();
-  confere(q.marina === 'R$ 179.200 · 5 itens' && q.zion === 'R$ 321.700 · 2 itens' && q.adef === 'R$ 187.040 · 5 itens' && q.total === 'R$ 687.940' && /Bate/.test(q.txt) && /Não é a divisão/.test(q.txt), `${rotulo}: quadro começa no da Marina (179.200 / 321.700 / 187.040)`, q);
+  confere(q.marina === 'R$ 179.200 · 5 itens' && q.zion === 'R$ 321.700 · 4 itens' && q.adef === 'R$ 343.755,02 · 8 itens' && q.total === 'R$ 844.655,02' && /investimento da 6B/.test(q.txt) && /Bate/.test(q.txt) && /Não é a divisão/.test(q.txt), `${rotulo}: quadro começa no da Marina (179.200 / 321.700 / 343.755,02 = 844.655,02)`, q);
+  // as três somas por lado e o total batem com o plano (PLANO 7.4) e com o caso da Marina da ficha (QUADRO_MARINA)
+  const fmt = (c) => 'R$ ' + (c % 100 ? (c / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : (c / 100).toLocaleString('pt-BR'));
+  confere(q.marina.startsWith(fmt(REF.plano.marina) + ' ·') && q.zion.startsWith(fmt(REF.plano.zion) + ' ·') && q.adef.startsWith(fmt(REF.plano.adef) + ' ·') && q.total === fmt(REF.plano.total), `${rotulo}: somas por lado e total do quadro = PLANO 7.4`, { aula: q, plano: REF.plano });
+  if (REF.ficha) confere(q.marina.startsWith(fmt(REF.ficha.voce) + ' ·') && q.zion.startsWith(fmt(REF.ficha.zion) + ' ·') && q.adef.startsWith(fmt(REF.ficha.a_definir) + ' ·') && q.total === fmt(REF.ficha.total) && REF.ficha.linhas === 18, `${rotulo}: somas por lado e total do quadro = caso da Marina da ficha (QUADRO_MARINA, 18 linhas)`, { aula: q, ficha: REF.ficha });
   confere(!q.opts.includes('investidor') && q.opts.every((o) => ['marina', 'zion', 'a_definir'].includes(o)), `${rotulo}: na modalidade 1 não existe o lado do investidor`, Array.from(new Set(q.opts)));
   await poe('i2', 'zion'); q = await leQ();
-  confere(q.marina === 'R$ 145.600 · 4 itens' && q.zion === 'R$ 355.300 · 3 itens' && q.adef === 'R$ 187.040 · 5 itens' && q.total === 'R$ 687.940', `${rotulo}: deck para a Zion (E3): 145.600 / 355.300 / 187.040, total igual`, q);
+  confere(q.marina === 'R$ 145.600 · 4 itens' && q.zion === 'R$ 355.300 · 5 itens' && q.adef === 'R$ 343.755,02 · 8 itens' && q.total === 'R$ 844.655,02', `${rotulo}: deck para a Zion (E3): 145.600 / 355.300 / 343.755,02, total igual`, q);
   await poe('i7', 'a_definir'); q = await leQ();
-  confere(q.total === 'R$ 687.940' && !/%/.test(q.marina + q.zion + q.adef + q.txt), `${rotulo}: qualquer troca mantém o total e nunca mostra percentual`, q);
+  confere(q.total === 'R$ 844.655,02' && !/%/.test(q.marina + q.zion + q.adef + q.txt), `${rotulo}: qualquer troca mantém o total e nunca mostra percentual`, q);
   confere(await page.locator('.s.on .sim.mexeu').count() === 1, `${rotulo}: aparece "Ajustado por você"`);
   await page.click('.s.on .reset'); q = await leQ();
-  confere(q.marina === 'R$ 179.200 · 5 itens' && q.zion === 'R$ 321.700 · 2 itens', `${rotulo}: botão volta ao quadro da Marina`, q);
+  confere(q.marina === 'R$ 179.200 · 5 itens' && q.zion === 'R$ 321.700 · 4 itens' && q.total === 'R$ 844.655,02', `${rotulo}: botão volta ao quadro da Marina`, q);
 
   // slide 34: critério de conclusão e cadastro (respostas.d1)
   await vai(SL.cadastro);
@@ -350,10 +383,10 @@ async function estrutura(page, rotulo) {
   confere(!/—/.test(e.tela), `${rotulo}: sem travessão no texto da tela`);
   confere(!/<img[^>]+(fotos|operacoes)\//.test(e.html) && !/data-bg=/.test(e.html), `${rotulo}: sem fotos de hospedagem nem de pessoas`);
   // os números do caso da Marina
-  const numeros = ['791.131', '844.655,02', '57.819,79', '15,0 anos', '8,3 anos', '179.200', '321.700', '187.040', '156.715,02', '687.940', '28/12/2026'];
+  const numeros = ['791.131', '844.655,02', '57.819,79', '15,0 anos', '8,3 anos', '179.200', '321.700', '187.040', '343.755,02', '28/12/2026'];
   const faltam = numeros.filter((n) => !e.tela.includes(n));
   confere(faltam.length === 0, `${rotulo}: os números do caso da Marina (PLANO, seção 7) aparecem na tela`, faltam);
-  confere(/Conferência: 179\.200 \+ 321\.700 \+ 187\.040 = 687\.940/.test(e.notas) && /Bate\./.test(e.notas), `${rotulo}: a conferência do quadro fecha com «Bate.» nas notas`);
+  confere(/Conferência: 179\.200 \+ 321\.700 \+ 187\.040 = 687\.940/.test(e.notas) && /179\.200 \+ 321\.700 \+ 343\.755,02 = 844\.655,02/.test(e.notas) && /Bate\./.test(e.notas), `${rotulo}: a conferência do quadro fecha com «Bate.» nas notas`);
 }
 
 (async () => {
@@ -362,6 +395,8 @@ async function estrutura(page, rotulo) {
   fs.mkdirSync(DEMO, { recursive: true });
   try {
     const nRoteiro = slidesDoRoteiro();
+    confere(REF.plano.marina === 17920000 && REF.plano.zion === 32170000 && REF.plano.adef === 34375502 && REF.plano.total === REF.plano.investimento6B, 'o plano fecha o quadro da Marina no investimento da 6B (R$ 844.655,02)', REF.plano);
+    confere(!!REF.ficha, 'a ficha (docs/trilha1/pilar7a/logic.js) tem o caso da Marina (QUADRO_MARINA)', REF.ficha);
     for (const [rotulo, vp, celular, extra] of [
       ['celular 390x844', { width: 390, height: 844 }, true, { hasTouch: true, isMobile: true }],
       ['computador 1280x800', { width: 1280, height: 800 }, false, {}],

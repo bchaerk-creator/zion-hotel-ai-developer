@@ -194,14 +194,14 @@ Total: cerca de 18 minutos de aula, mais a ficha.
 - **Fonte:** PLANO 6.2.1 e 7.3.
 
 ### Slide 24 · Quem entra com o quê na modalidade 1
-- **Tela:** tabela clique a clique: Marina (deck, luz, água e esgoto, internet, mobília) R$ 179.200,00 · Zion (as cabanas e a formação da equipe; e mais marca, reputação e sistema de reservas, sem valor no CAPEX) R$ 321.700,00 · a definir (infraestrutura comum, apoio, projetos, enxoval, pré-abertura) R$ 187.040,00 · a definir (reserva do imprevisto e giro; e a operação do dia a dia) R$ 156.715,02 · **os lados somam o investimento da 6B, R$ 844.655,02**. Rótulo da linha das cabanas e «Somar mostra o tamanho do que cada lado põe. Não é a divisão.»
+- **Tela:** tabela clique a clique, com os mesmos lados e somas do PLANO 7.4 e da ficha (`QUADRO_MARINA`): Marina (deck, luz, água e esgoto, internet, mobília) R$ 179.200 · Zion (as cabanas e a formação da equipe; e mais marca, reputação e sistema de reservas, sem valor no CAPEX) R$ 321.700 · a definir (infraestrutura comum, apoio, projetos, enxoval, pré-abertura, operação, reserva do imprevisto e giro; R$ 187.040 sem a reserva e o giro) R$ 343.755,02 · **os lados somam o investimento da 6B, R$ 844.655,02**. Rótulo da linha das cabanas e «Somar mostra o tamanho do que cada lado põe. Não é a divisão.»
 - **Notas:** oito itens em aberto; conferência por lado e linha a linha. **Bate.**
 - **Fonte:** PLANO 6.2.3 e 7.4.
 
 ### Slide 25 · Mexa você · o quadro muda de lado, o total não
 - **Molde:** `.sim[data-sim=quadro]` do motor, com uma escolha (`select`) por linha; a lógica em `ZD.sims.quadro`, na própria página.
-- **Interação:** os itens 2 a 13 do quadro da Marina, cada um com o lado Marina, Zion ou a definir (na modalidade 1 não existe o lado do investidor; a área fica fixa com a dona). Saídas: quanto cada lado põe e quantos itens, e o total. Aviso fixo: «Os três lados somam R$ 687.940, o subtotal da 6A. Bate. Somar mostra o tamanho do que cada lado põe. Não é a divisão.» Botão «Voltar ao quadro da Marina»; tecla R.
-- **Conferência (testada):** início 179.200 / 321.700 / 187.040 · deck para a Zion (E3): 145.600 / 355.300 / 187.040 · qualquer troca: total R$ 687.940, nenhum percentual.
+- **Interação:** as mesmas 18 linhas, os mesmos lados e o mesmo total do quadro da Marina na ficha (PLANO 7.4; `QUADRO_MARINA` em `docs/trilha1/pilar7a/logic.js`): a área (item 1) fixa com a dona, fora da conta; os itens 2 a 18 com o lado Marina, Zion ou a definir (na modalidade 1 não existe o lado do investidor); marca, sistema e operação sem valor no CAPEX; reserva do imprevisto R$ 103.191 e giro da 6B R$ 53.524,02. Saídas: quanto cada lado põe e quantos itens, e o total. Aviso fixo: «Os três lados somam R$ 844.655,02, o investimento da 6B. Bate. Somar mostra o tamanho do que cada lado põe. Não é a divisão.» Botão «Voltar ao quadro da Marina»; tecla R.
+- **Conferência (testada, e comparada pelo teste com o PLANO 7.4 e com a ficha):** início Marina R$ 179.200 (5 itens) / Zion R$ 321.700 (4 itens) / a definir R$ 343.755,02 (8 itens) = R$ 844.655,02 · deck para a Zion (E3): 145.600 / 355.300 / 343.755,02 (sem a reserva e o giro, 145.600 + 355.300 + 187.040 = 687.940, o subtotal da 6A) · qualquer troca: total R$ 844.655,02, nenhum percentual.
 - **Fonte:** PLANO 5.3 (simuladores) e 5.4 (E3).
 
 ### Slide 26 · O dinheiro muda de quem é o risco
