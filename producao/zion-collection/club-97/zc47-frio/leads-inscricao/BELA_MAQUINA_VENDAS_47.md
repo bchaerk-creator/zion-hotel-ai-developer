@@ -81,3 +81,25 @@ Leads recebidos (Meta), importados (CRM), atendidos, tempo até o primeiro atend
 4. Teste completo (seção 6).
 5. Ativar a jornada; depois os fluxos de recuperação, um por um.
 6. Modelos novos enviados à Meta em paralelo.
+
+## 9. Executado após as diretrizes de Bruno (28/11, noite)
+- **Regra da sessão estratégica (Bruno):** quem concluir integralmente a estruturação tem sessão estratégica com a equipe, mediante agendamento e disponibilidade; serve para conhecer o projeto, direcionar e identificar oportunidades; não é mentoria ilimitada; investimento/parceria/sociedade só para projetos que atenderem aos critérios de qualificação, sem garantia.
+- **Bela `a8a076d4…` atualizada (ativa, vale na hora):** narrativa oficial, "não estamos vendendo um curso", Formação/Estruturação/Qualificação, Meu Projeto Hoteleiro, regra da sessão estratégica, link `https://www.zionhotelgroup.com/inscricao`, removida a menção ao vídeo de boas-vindas, mostrar o produto antes de fechar, sem mockup como documento real. Regras de transparência, opt-out e passagem para a equipe mantidas. Segunda Bela `adf143ae…` não usada.
+- **Jornada `b1961186…` (continua RASCUNHO):** gatilho inclui a etiqueta do formulário novo `98989b7a…`; 1 execução por contato a cada 7 dias; e-mail +30 min reescrito ("veja o que você recebe: Meu Projeto Hoteleiro", com a imagem do card marcada como ilustração); e-mail +8 h reescrito ("o valor do seu Meu Projeto Hoteleiro, com ou sem parceria"). WhatsApp D0/+2h/+23h seguem os modelos aprovados `zc47_abertura_bela`, `zc47_duvida_bela`, `zc47_ultima`. Interrupções: montar no editor (a API não cria condição).
+- **Integração:** pedido enviado à sessão do Funil Zion (`session_01BzUk5bYdjCT6eSVqUG9zKZ`) para incluir o formulário 1341552788042214 na rotina horária, corrigir telefone (`phone`) e recuperar o lead 1508845254472203 e telefones vazios. Integração nativa existe: ClickMax → Tráfego → Formulários de anúncio (liga só pela tela; ver seção 10).
+- **Modelos novos em RASCUNHO (não enviados à Meta):** `zc47_pagamento_recusado` (UTILITY) `ba03c39d…`; `zc47_comprador_acesso` (UTILITY) `55d149e3…`; `zc47_reativacao_lead` (MARKETING, com "Não quero receber") `060797f4…`.
+
+## 10. Integração nativa Meta Lead Ads (passo a passo para Bruno, na tela do ClickMax)
+1. Tráfego Pago → Contas: conferir o Meta conectado com a Página Zion Glamping Collection marcada (quem conecta precisa ser admin da Página com acesso aos leads; se a conexão for antiga, reconectar).
+2. Tráfego → Formulários de anúncio → Páginas e formulários → Atualizar formulários.
+3. Ligar o formulário **1341552788042214**; em "Para onde vai cada resposta", nome/e-mail/telefone sugeridos e as 12 perguntas em campos personalizados; Tags: `META | FORM ZC2 INSCRIÇÃO PLATAFORMA`; Leads antigos: **Importar últimos 90 dias** (entram sem disparar automações).
+4. Repetir para terreno 1627911948376725 e pousada 1127602653227754, com as tags atuais deles.
+Efeito: o lead entra em segundos, com utm_campaign e utm_content (campanha e anúncio), e dispara a jornada pela etiqueta. A rotina horária fica como contingência (o ClickMax junta por e-mail/telefone, sem duplicar).
+
+## 11. Ainda pendente
+- Montar as interrupções da jornada no editor e testar com contato de teste (seção 6).
+- Fluxos de recuperação com mensagem (checkout abandonado, Pix pendente, pagamento recusado, comprador sem acesso): a criar em rascunho depois da aprovação dos modelos.
+- Demonstração real do Meu Projeto Hoteleiro: gerar um projeto fictício na plataforma exige login de membro e navegador na área de membros; precisa de um acesso de teste liberado por Bruno (sem senha no chat: criar membro de teste no ClickMax e usar o link de primeiro acesso).
+- Página de inscrição: hoje diz que a reunião "poderá" ser marcada "só para projetos qualificados"; alinhar ao texto da regra nova (página mantida por outra sessão).
+- Rotina diária de reativação (outra sessão, `trig_01EUCnkX416hJbSX8boida1T`) ainda usa mensagem de R$ 97: pedir a correção naquela conversa.
+- Rastreamento: o gateway da oferta de R$ 47 é a Ticto dentro do ClickMax (não o Asaas, que cuida de Land Bank/Método/Dossiê). Pixel e API de Conversões ainda não configurados (Etapas B/C de `PASSO_A_PASSO_CAPI.md`).
