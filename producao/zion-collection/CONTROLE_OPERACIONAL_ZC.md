@@ -81,6 +81,17 @@ Conciliação da oferta R$ 47: **Meta × ClickMax × Ticto**. Asaas continua nas
 ## 8. Interrupções obrigatórias (montar no editor, antes de CADA mensagem da jornada)
 Antes de cada um dos 5 envios, um passo de Condição com: etiqueta de pagamento `98a59958…` NÃO aplicada; etiqueta `3cb67b0e…` (atendimento humano) NÃO aplicada; etiqueta ZC \| NÃO RECEBER MENSAGEM NÃO aplicada; contato SEM mensagem recebida desde a entrada (condição "Janela de 24h do WhatsApp = fechada" ou "silencioso"); consentimento = sim no formulário; não está em outra automação comercial ativa. "Não" encerra o fluxo. A API do ClickMax não cria esse passo (registrado em `zion-sales-engine/05-funis/FLUXOS_HIB.md`).
 
+
+## 10. Recuperação dos campeões na campanha original (28/11, noite, "EXECUÇÃO AUTORIZADA")
+Campanha `120250521777310016` (pausada), públicos históricos preservados (Brasil 25-65, interesse investimentos imobiliários + Empresário + viajantes frequentes + iPhone 14, Advantage+ off).
+| Anúncio | ID (mantido) | Criativo | Formulário | Conjunto / orçamento | Status |
+|---|---|---|---|---|---|
+| Vídeo 02 Dono de Terreno | `120250521991370016` | vídeo `1105173169013482`, título "Inscreva o seu terreno na Zion Collection.", copy nova | 1341552788042214 | `120250521780340016` R$ 15 | pausado, pronto |
+| Vídeo 01 Terreno Capital | `120250521979600016` | mesmo vídeo, título "Seu terreno pode ser o próximo destino da Zion.", copy nova | 1341552788042214 | `120250521780340016` (mesmo) | pausado, pronto |
+| Carrossel C campeão | `120250522199990016` | 7 cards originais; só o card 7 trocado (R$ 270 → R$ 47, `carrossel-c-card-7-r47.png`) | 1341552788042214 | `120250522198120016` R$ 25 | pausado, pronto |
+| V12b Camila (campanha nova, LAL 1%) | `120250619235230016` | copy nova | 1341552788042214 | `120250619221780016` R$ 20 | **ativo** |
+Bloqueios para ativar (condição de Bruno): integração do formulário com o ClickMax não ativa (nativa desligada; rotina horária ainda sem o 1341552788042214); tela final do formulário abre o WhatsApp humano 9883, não o 1061 da Bela.
+
 ## 9. Status geral
 - Campanha no ar; **leads da campanha nova ainda não entram no CRM** (integração pendente).
 - Bela atualizada; jornada, recuperação e modelos novos **desligados** até teste de ponta a ponta e "aprovado".
