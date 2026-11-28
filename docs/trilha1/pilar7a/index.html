@@ -165,6 +165,11 @@ tr.parte td{color:var(--texto-2);font-style:italic}
 }
 @media print{.topo,.nav,.acoes{display:none}}
 /* ficha 7A: acréscimos ao molde da 6B */
+.rotulo{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--creme-2);color:var(--texto-2);border-radius:6px;padding:2px 6px;margin-left:4px}
+.kv{align-items:flex-start}
+.kv span:first-child{min-width:0;flex:1 1 50%}
+.kv span:last-child{white-space:normal;overflow-wrap:anywhere;max-width:58%}
+.it .rotulo{margin:6px 0 0 0}
 .modal{border:1.5px solid var(--linha);border-radius:12px;padding:12px;margin-top:12px;background:#fff}
 .modal h3{font-size:1.05rem;margin:0 0 6px}
 .modal p{font-size:.9rem;margin:0 0 6px}
@@ -303,7 +308,7 @@ const faixaExemplo = () => (E().exemplo ? `<div class="faixa-ex" role="note">${e
 const juridico = () => `<div class="juridico" role="note"><b>Aviso jurídico</b>${esc(Z.TEXTOS.juridico)} ${esc(Z.TEXTOS.avisoFixo)}</div>`;
 function progresso(i) {
   const n = TELAS.length;
-  return `<div class="progresso" aria-label="Progresso"><div class="txt"><span>Tela ${i + 1} de ${n} · ${esc(Z.NOMES_TELAS[i])}</span><span>${Math.round((i / (n - 1)) * 100)}%</span></div><div class="barra"><i style="width:${(i / (n - 1)) * 100}%"></i></div></div>`;
+  return `<div class="progresso" aria-label="Progresso"><div class="txt"><span>Tela ${i + 1} de ${n} · ${esc(Z.NOMES_TELAS[i])}</span><span>${i + 1}/${n}</span></div><div class="barra"><i style="width:${(i / (n - 1)) * 100}%"></i></div></div>`;
 }
 function caixasAjuda(k) {
   const a = Z.AJUDA[k]; if (!a) return "";
@@ -356,6 +361,7 @@ const multi = (c, opcoes, o = {}) => `<fieldset id="fs-${c}"><legend>${esc(o.leg
 const kv = (k, v, id) => `<div class="kv"${id ? ` id="${id}"` : ""}><span>${esc(k)}</span><span>${esc(v)}</span></div>`;
 const check = (c, rot) => `<label class="check-lg"><input type="checkbox" data-campo="${c}" id="f-${c}" ${E()[c] === true ? "checked" : ""}><span>${esc(rot)}</span></label>`;
 const etapasHTML = (n) => `<ol class="etapas" id="etapas">${Z.ETAPAS.map((x) => `<li class="${x.n === n ? "on" : ""}"><i>${x.n}</i><span>${esc(x.nome)}${x.n === n ? "<small>Você está aqui.</small>" : x.n === 2 && n === 1 ? "<small>A análise do potencial e da infraestrutura é da Zion.</small>" : x.n >= 3 ? "<small>Depois da análise, se houver aderência.</small>" : ""}</span></li>`).join("")}</ol>`;
+const semPrefixo = (t) => { const x = String(t).split(": ").slice(1).join(": "); return x.charAt(0).toUpperCase() + x.slice(1); };
 const alertaHTML = (x) => `<div class="alerta a-${x.tipo}" data-id="${x.id}"><b>${esc(x.tit)}</b>${esc(x.txt)}<small>Fonte: ${esc(x.fonte)}</small></div>`;
 
 /* ---------- tela 0 · abertura ---------- */
@@ -503,7 +509,7 @@ function telaQuadro() {
       ${q.sugerido ? `<span class="rotulo">sugestão da modalidade, confirme</span>` : ""}
       ${semV ? (it.semValor ? `<p class="dica">Sem valor no quadro.${it.operacao ? " Segue a tela 5 (quem opera)." : ""}</p>` : "") : `<div class="grade"><div><label for="val-${it.id}">Valor (opcional)</label><div class="campo-num"><span class="un">R$</span><input type="text" id="val-${it.id}" data-valor="${it.id}" inputmode="decimal" value="${esc(q.valor)}" placeholder="em branco"></div></div></div>
       <div class="chips" role="radiogroup" aria-label="De onde vem o valor">${Z.ORIGENS.map((o) => `<label class="chip"><input type="radio" name="o-${it.id}" data-origem="${it.id}" value="${o.v}" ${q.origem === o.v ? "checked" : ""}>${esc(o.r)}</label>`).join("")}</div>
-      ${parte(it) ? `<p class="dica" id="dica-${it.id}">${parte(it)} A ficha não preenche por você.</p>` : ""}`}
+      ${parte(it) ? `<p class="dica" id="dica-${it.id}">${parte(it)} A ficha não preenche por você.</p>` : ""}`}`}
       ${it.id === 7 && (r.exemplo || q.lado === "zion") ? `<p class="dica" id="rot-cabanas">${esc(Z.TEXTOS.cabanas)}</p>` : ""}
       ${it.id === 7 && m === 3 ? `<p class="dica">${esc(Z.TEXTOS.loja)}</p>` : ""}
       <div class="lin-err" id="err-${it.id}"></div></div>`;
@@ -565,7 +571,7 @@ function telaOpera() {
 /* ---------- tela 6 · a sociedade e a área ---------- */
 function telaSociedade() {
   const a = Z.AJUDA.sociedade, i = TELAS.indexOf("sociedade"), r = E();
-  const op = Z.AREA_ENTRA.map((x) => ({ v: x.v, html: `<b>${esc(x.r)}</b>${x.v === "uso" ? "<br><small>" + esc(Z.TEXTOS.areaUso) + "</small>" : x.v === "capital" ? "<br><small>" + esc(Z.TEXTOS.areaCapital) + "</small>" : ""}` }));
+  const op = Z.AREA_ENTRA.map((x) => ({ v: x.v, html: `<b>${esc(x.r)}</b>${x.v === "uso" ? "<br><small>" + esc(semPrefixo(Z.TEXTOS.areaUso)) + "</small>" : x.v === "capital" ? "<br><small>" + esc(semPrefixo(Z.TEXTOS.areaCapital)) + "</small>" : ""}` }));
   app.innerHTML = `${progresso(i)}<div class="card"><div class="eyebrow">Etapa 2 · Compreender</div><h1 class="pergunta" tabindex="-1">${esc(a.titulo)}</h1>${faixaExemplo()}<p class="explica">${esc(a.explica)}</p>
     <div class="duas"><div id="scp">${esc(Z.TEXTOS.scp)}</div><div id="spe">${esc(Z.TEXTOS.spe)}</div></div>
     <p class="dica">${esc(Z.TEXTOS.panorama)}</p>
