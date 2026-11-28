@@ -4,6 +4,20 @@
 
 Regras que não mudam: não duplicar agentes, fluxos, integrações ou campanhas; disparos a leads, ativação de automações, gasto e aumento de orçamento só com "aprovado" de Bruno; sem promessa de investimento, parceria, renda ou aprovação; dados pessoais nunca no repositório.
 
+
+## 0. CANAIS DE WHATSAPP · CONFIGURAÇÃO OFICIAL (Bruno, 28/11/2026, "CORREÇÃO DEFINITIVA")
+| Canal | Número | Função | Onde aparece |
+|---|---|---|---|
+| **WhatsApp oficial Zion Collection (humano)** | **+55 48 98872-9883** | atendimento comercial humano | botões finais dos formulários do Meta (ex.: 1341552788042214, já correto), anúncios de captação, integração do canal humano no ClickMax |
+| **WhatsApp da Bela (automatizado)** | **+55 48 6137-1061** (canal ClickMax `96346b98-f801-4d5c-a1a1-ff97aa9ba348`) | Bela: apresentação da plataforma, acompanhamento, recuperação e fechamento | jornada `b1961186`, modelos Gupshup, recuperação |
+Regras permanentes:
+- Nunca trocar o 9883 pelo 1061 nos formulários do Meta. Não criar outro formulário para isso.
+- Todo lead do Meta entra no CRM, clique ou não no WhatsApp (integração nativa + rotina horária de segurança).
+- No CRM, os dois canais ficam identificados: conversa da Bela no canal 1061; atendimento humano sinalizado pela etiqueta `3cb67b0e…` "Em atendimento humano · 9883" (e, quando o 9883 for conectado ao ClickMax, pelo próprio canal).
+- Bela e equipe humana nunca abordam o mesmo cliente ao mesmo tempo: com a etiqueta de atendimento humano, a jornada da Bela para e a Bela não faz abordagem comercial (regra também na base de conhecimento da Bela, fonte `906f5a87…`).
+- Consentimento, regras do WhatsApp (modelo aprovado fora da janela de 24 h) e descadastro sempre respeitados.
+- Pendente (ação humana): conectar o 9883 ao ClickMax como canal de atendimento humano, se Bruno quiser o histórico das conversas humanas dentro do CRM (Configurações → Canais → WhatsApp; o 9883 hoje não é canal do ClickMax).
+
 ## 1. Oferta e narrativa oficial (Bruno, 28/11)
 - Produto: inscrição na plataforma Zion Collection, **R$ 47, pagamento único**, Pix ou cartão à vista, reembolso em 7 dias. Oferta ClickMax `668391e7-f4a8-4bd3-a212-deba406f8a7a`, gateway **Ticto dentro do ClickMax**.
 - Link oficial de inscrição: `https://www.zionhotelgroup.com/inscricao` (página `docs/p/adbc67069af26ae0/landing-zc47/pagina.html`, servida pelo Lovable) → checkout `infoprodutos-zion.clickmax.space/checkout-zion-47`.
