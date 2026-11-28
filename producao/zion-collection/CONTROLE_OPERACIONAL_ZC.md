@@ -87,6 +87,7 @@ Regras permanentes:
 | Sync hora a hora formulários → ClickMax | `trig_01Uydzp4XuTKYuk8TPvxTWFM` | Funil Zion | incluir 1341552788042214 (pedido) |
 | Leads diários + relatório (10h) | `trig_01EUCnkX416hJbSX8boida1T` | Funil Zion | bloco 3c de reativação ainda com R$ 97: corrigir naquela conversa |
 | Rotina 11h reuniões | `trig_01PjUxNa2kq5bZb7deVNZxfE` | Funil Zion | cita sessão paga de R$ 270 antiga |
+| **Importação temporária** formulário 1341552788042214 → CRM (hora em hora, :47) | `trig_01QfdyvocVeGkjGzgjewsVXq` | esta sessão (campeões) | autorizada por Bruno 28/11 até a integração nativa; dedupe por processados.json + leads_check_duplicates; sem mensagens |
 | Zion Investors sync v4 | `trig_011TQ1GdD6zgtTKTpM9DhY67` | Investors | separada |
 
 ## 7. Rastreamento
@@ -97,17 +98,17 @@ Antes de cada um dos 5 envios, um passo de Condição com: etiqueta de pagamento
 
 
 ## 10. Recuperação dos campeões na campanha original (28/11, noite, "EXECUÇÃO AUTORIZADA")
-Campanha `120250521777310016` (pausada), públicos históricos preservados (Brasil 25-65, interesse investimentos imobiliários + Empresário + viajantes frequentes + iPhone 14, Advantage+ off).
+Campanha `120250521777310016` (**ativada em 28/11 ~23h55 UTC**, "Aprovado ativar sem integração nativa, temporariamente"), públicos históricos preservados (Brasil 25-65, interesse investimentos imobiliários + Empresário + viajantes frequentes + iPhone 14, Advantage+ off).
 | Anúncio | ID (mantido) | Criativo | Formulário | Conjunto / orçamento | Status |
 |---|---|---|---|---|---|
-| Vídeo 02 Dono de Terreno | `120250521991370016` | vídeo `1105173169013482`, título "Inscreva o seu terreno na Zion Collection.", copy nova | 1341552788042214 | `120250521780340016` R$ 15 | pausado, pronto |
-| Vídeo 01 Terreno Capital | `120250521979600016` | mesmo vídeo, título "Seu terreno pode ser o próximo destino da Zion.", copy nova | 1341552788042214 | `120250521780340016` (mesmo) | pausado, pronto |
-| Carrossel C campeão | `120250522199990016` | 7 cards originais; só o card 7 trocado (R$ 270 → R$ 47, `carrossel-c-card-7-r47.png`) | 1341552788042214 | `120250522198120016` R$ 25 | pausado, pronto |
+| Vídeo 02 Dono de Terreno | `120250521991370016` | vídeo `1105173169013482`, título "Inscreva o seu terreno na Zion Collection.", copy nova | 1341552788042214 | `120250521780340016` R$ 15 | **ativo** |
+| Vídeo 01 Terreno Capital | `120250521979600016` | mesmo vídeo, título "Seu terreno pode ser o próximo destino da Zion.", copy nova | 1341552788042214 | `120250521780340016` (mesmo) | **ativo** |
+| Carrossel C campeão | `120250522199990016` | 7 cards originais; só o card 7 trocado (R$ 270 → R$ 47, `carrossel-c-card-7-r47.png`) | 1341552788042214 | `120250522198120016` R$ 25 | **ativo** |
 | V12b Camila (campanha nova, LAL 1%) | `120250619235230016` | copy nova | 1341552788042214 | `120250619221780016` R$ 20 | **ativo** |
-Bloqueios para ativar (condição de Bruno): integração do formulário com o ClickMax não ativa (nativa desligada; rotina horária ainda sem o 1341552788042214); tela final do formulário abre o WhatsApp humano 9883, não o 1061 da Bela.
+Pausados em 28/11: vídeo campeão novo `120250620556550016`, Carrossel 8 cards `120250620570510016`, V15 `120250619234630016` e o conjunto 01 `120250619220460016` (R$ 40); conjuntos paralelos `120250574622880016` e `120250521996720016` também pausados. Total Zion Collection ativo: R$ 15 + R$ 25 + R$ 20 = **R$ 60/dia**. Zion Investors intocada. Formulário 1341552788042214 → WhatsApp humano 9883. Integração nativa ainda pendente (Bruno, UI); enquanto isso, importação temporária `trig_01QfdyvocVeGkjGzgjewsVXq`.
 
 ## 9. Status geral
-- Campanha no ar; **leads da campanha nova ainda não entram no CRM** (integração pendente).
+- Campeões no ar (R$ 60/dia); leads do formulário 1341552788042214 entram no CRM pela importação temporária de hora em hora até a integração nativa ser ligada.
 - Bela atualizada; jornada, recuperação e modelos novos **desligados** até teste de ponta a ponta e "aprovado".
 - Meu Projeto Hoteleiro demonstrativo: em geração a partir da plataforma real (`docs/p/adbc67069af26ae0/meu-projeto-hoteleiro/`).
 - Detalhes: `club-97/zc47-frio/leads-inscricao/` (RECUPERACAO_CAMPEOES.md, BELA_MAQUINA_VENDAS_47.md).
