@@ -115,3 +115,11 @@ O "ZC47 Dono de terreno, CPL R$ 3,15" do seu levantamento não bate com nenhuma 
 5. Decidir pausar Land Bank Diagnóstico e o destino do ZC47 3 e do ZC2 B (sobreposição com o LAL).
 6. Notificação com ficha completa no 9883: solução técnica a aprovar.
 7. Inscrições pagas: conferir no ClickMax (oferta `668391e7…`) quando autorizado.
+
+## 8. Executado em 28/11 (tarde), tudo PAUSADO, sem gasto
+Campanha `120250619219380016`, conjunto 01 Público histórico campeão `120250619220460016`, formulário **1341552788042214**:
+- **Vídeo campeão** · anúncio `120250620556550016` · vídeo `1105173169013482` (voz, gancho e edição originais) · capa `ads/inscricao-270/thumb-video-01.jpg` · título "Inscreva o seu terreno na Zion Collection." · botão Saiba mais · copy aprovada com o gancho "Você tem um terreno e não sabe por onde começar?".
+- **Carrossel C (8 cards)** · anúncio `120250620570510016` · cards 1 a 6 originais + `carrossel-c-card-8-recebe-v2.png` ("O que você recebe?") + `carrossel-c-card-9-final.png` (card final R$ 47) · botão Cadastre-se · copy aprovada com o gancho original.
+- Narração do vídeo conferida pela transcrição registrada: não cita R$ 270; diz "Agende aqui a tua sessão de consultoria" (próximo da sessão estratégica da oferta nova). Voz mantida, conforme decisão de Bruno.
+- **V06 (teste no conjunto 02): NÃO criado** (Bruno negou a criação nesta etapa). Auditoria: narração compatível (plataforma, anexar o projeto, vídeos, dossiê, reunião estratégica após os requisitos; parceria como "possível"); o conjunto antigo do V06 usa públicos personalizados chamados "Público similar" e "Look a like formulário" e EXCLUI o Lookalike 1% real `120250593921040016` — atenção à regra permanente.
+- Não alterado: orçamentos (01 e 02 seguem R$ 30), status da campanha, campanhas antigas, Zion Investors, Bela.
