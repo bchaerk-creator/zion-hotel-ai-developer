@@ -123,3 +123,11 @@ Campanha `120250619219380016`, conjunto 01 Público histórico campeão `1202506
 - Narração do vídeo conferida pela transcrição registrada: não cita R$ 270; diz "Agende aqui a tua sessão de consultoria" (próximo da sessão estratégica da oferta nova). Voz mantida, conforme decisão de Bruno.
 - **V06 (teste no conjunto 02): NÃO criado** (Bruno negou a criação nesta etapa). Auditoria: narração compatível (plataforma, anexar o projeto, vídeos, dossiê, reunião estratégica após os requisitos; parceria como "possível"); o conjunto antigo do V06 usa públicos personalizados chamados "Público similar" e "Look a like formulário" e EXCLUI o Lookalike 1% real `120250593921040016` — atenção à regra permanente.
 - Não alterado: orçamentos (01 e 02 seguem R$ 30), status da campanha, campanhas antigas, Zion Investors, Bela.
+
+## 9. ATIVAÇÃO (28/11, noite) · com "já pode ativar" de Bruno
+- Copy trocada para a narrativa de parceria e investimento (a plataforma é o caminho para a Zion analisar a área; "parceria e investimento dependem da análise de cada caso e não são garantidos") nos 4 anúncios que rodam: vídeo campeão `120250620556550016`, Carrossel C `120250620570510016`, V15 LAL `120250619234630016`, V12B LAL `120250619235230016`.
+- **Pausadas:** Land Bank Diagnóstico `120250113109820016`, ZC47 3 Terreno `120250606268260016`, ZC2 B V06 `120250606931740016`.
+- **Orçamentos:** conjunto 01 `120250619220460016` R$ 40/dia; conjunto 02 `120250619221780016` R$ 20/dia. Total R$ 60/dia.
+- **Ligados:** campanha `120250619219380016`, conjuntos 01 e 02, anúncios acima (2 no 01, 2 no 02).
+- **Pausados na campanha nova:** V15 01 `120250619229810016`, V12B 01 `120250619230000016`, carrossel antigo 01 `120250619230960016`, carrossel LAL `120250619235470016`.
+- Zion Investors e Bela: não alterados. Lead de teste NÃO feito: conferir a entrada no ClickMax com o primeiro lead real (os leads ficam no Meta e podem ser puxados pelo Windsor `facebook_leads`).
