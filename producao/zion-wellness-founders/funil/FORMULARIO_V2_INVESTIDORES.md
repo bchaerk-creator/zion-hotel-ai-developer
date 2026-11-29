@@ -1,0 +1,37 @@
+# Formulário v2 · Wellness Founders · filtro de investidor × curioso (PROPOSTA, nada criado no Meta)
+O v1 `1687046443148836` não pode ser editado (Meta): o v2 seria um formulário novo e o v1 seria arquivado (nunca foi ligado a anúncio).
+
+## Princípios do filtro
+1. **Fricção certa:** "Alta intenção" (tela de revisão antes de enviar) ligada. Cartão de abertura diz para quem é: conversa de apresentação reservada a quem pretende participar com aporte.
+2. **Perguntar o que separa quem pode de quem só olha:** faixa, disponibilidade do valor, poder de decisão, prazo, experiência e aceite de reunião. Não pedir CPF, comprovante, extrato nem renda.
+3. **Nada de promessa:** sem rentabilidade, retorno, payback, prazo de retorno ou garantia.
+4. **Faixas em vez de "cotas":** chamar de "cota" numa peça pública sugere oferta de valores mobiliários (CVM 86/88/160). Usar "faixa de aporte que você consideraria" até o parecer jurídico dizer outra coisa.
+
+## Perguntas (11 + contato)
+Contato: nome, telefone (WhatsApp), e-mail, cidade, estado.
+| # | Pergunta | Opções | Para quê |
+|---|---|---|---|
+| 1 | Qual é o seu perfil? | Empresário · Investidor · Profissional de saúde (médico, dentista…) · Executivo/sócio de empresa · Outro | segmento |
+| 2 | Qual é a sua experiência com investimentos? | Ainda não invisto · Invisto em renda fixa ou bolsa · Já investi em imóveis ou negócios · Sou sócio de empresa(s) | experiência |
+| 3 | Qual faixa de aporte você consideraria neste projeto? | Menos de R$ 50 mil · R$ 50 a 100 mil · R$ 100 a 200 mil · Acima de R$ 200 mil · Prefiro conversar primeiro | **faixa** |
+| 4 | Esse valor está disponível hoje? | Sim, disponível · Em parte · Precisaria levantar | **liquidez** |
+| 5 | Quem decide sobre esse investimento? | Eu decido sozinho(a) · Decido com sócio ou família · Estou pesquisando para outra pessoa | **decisor** |
+| 6 | Em quanto tempo você pretende decidir? | Até 30 dias · 1 a 3 meses · 3 a 6 meses · Só estou conhecendo | **prazo** |
+| 7 | O que mais te interessa? | Wellness Retreat em Florianópolis · Expansão da Zion em outros destinos · Os dois | interesse |
+| 8 | Você já conhece a Zion? | Já me hospedei · Conheço pelas redes · Conheci agora | aquecimento |
+| 9 | Aceita uma apresentação de 30 minutos com a nossa equipe? | Sim · Prefiro receber o material antes | **aceite de reunião** |
+| 10 | Posso falar com você pelo WhatsApp? | Sim · Não | consentimento |
+Cartão de abertura (um parágrafo; limite da API): "Conversa de apresentação para quem pretende participar do Zion Wellness Retreat, em Florianópolis. Projeto em desenvolvimento, sem garantia de resultado." Botão final → WhatsApp 98872-9883.
+
+## Classificação (preliminar, sujeita a aprovação comercial e jurídica; resposta declarada não comprova capacidade)
+| Classe | Regra | Ação |
+|---|---|---|
+| **A+** | faixa ≥ R$ 100 mil **e** disponível **e** decide sozinho **e** prazo ≤ 3 meses **e** aceita reunião | contato humano prioritário |
+| **A** | faixa ≥ R$ 50 mil **e** (disponível ou em parte) **e** decide (sozinho ou com sócio) **e** aceita reunião | contato humano |
+| **B** | faixa ≥ R$ 50 mil mas prazo > 3 meses, ou "prefiro conversar", ou só pesquisando | qualificar por WhatsApp |
+| **C** | faixa < R$ 50 mil | nutrir; sem atendimento prioritário |
+| **Curioso** | "só conhecendo" + não aceita reunião + sem experiência, ou "pesquisando para outra pessoa" | nutrir; sem contato humano |
+Mapeamento no ClickMax: campos `ZW …` (faixa, perfil, interesse, prazo, autoriza WhatsApp) + novos a criar (experiência, liquidez, decisor, aceite de reunião, classe) e tags de classe (`ZW_A_PLUS`, `ZW_A`, `ZW_B`, `ZW_C`, `ZW_CURIOSO`) e de faixa (100 mil, 200 mil). A classe é calculada por fluxo (rascunho) a partir das respostas.
+
+## Pendências
+Parecer jurídico sobre faixas e a palavra "cota"; limite de perguntas e lógica condicional do formulário do Meta (conferir no Gerenciador); verificação de telefone; confirmar se o formulário deve mostrar as faixas (R$ 50/100/200 mil) ao público: expõe o valor mínimo.
