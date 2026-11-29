@@ -78,3 +78,9 @@ Total com as extras: 15 perguntas + contato. **Conferir o limite do formulário 
 - **Atenção:** "Glamping" como opção de investimento envolve as operações existentes/glamping (escopo ampliado em 30/11): **depende do parecer jurídico**. Se o parecer restringir, voltar a só Wellness.
 - **ClickMax (a ajustar quando o formulário for aprovado):** opções do campo "ZW Interesse" (`fa7087ec…`) hoje: "Wellness Retreat em Florianópolis / Expansão da Zion em outros destinos / Os dois"; trocar para Glamping / Wellness / Nos dois. Nenhum lead usa o campo.
 - **Hospedagem da landing:** dentro da área Investidores. A rota `/oportunidades` (Lovable) carrega `docs/investidores/index.html`; uma subpágina (ex.: `docs/investidores/wellness/`) exige link ou rota própria e **merge na `main` = publicado**. Nada feito; só com "aprovado" e parecer jurídico.
+
+## 30/11 · FORMULÁRIO V2 CRIADO NO META (aprovado por Bruno; sem anúncio, sem leads)
+- **Criado:** `1716503039808024` "ZION WELLNESS FOUNDERS | v2 investidores (30/11)", página `576944608845537`, conta `1271873041294684`. "Alta intenção" ligada, idioma PT_BR, política `zionhotelgroup.com/privacidade`, botão final → WhatsApp `+55 48 98872-9883`.
+- **Conteúdo:** contato (nome, telefone, e-mail, cidade, estado) + 12 perguntas: perfil, experiência, patrimônio, objetivo, faixa de aporte (7 faixas, de "menos de R$ 10 mil" a "acima de R$ 200 mil"), valor disponível, decisor, prazo, horizonte, interesse (Glamping/Wellness/Nos dois), aceite de reunião de 30 min, WhatsApp. Sem rentabilidade e sem a palavra "cota".
+- **Arquivado:** v1 `1687046443148836` (nunca ligado a anúncio; reversível com `set_lead_form_status` active).
+- **Pendente:** campos/tags no ClickMax para as novas respostas, opções do "ZW Interesse" (Glamping/Wellness/Nos dois), integração nativa (liga na UI) e teste com lead fictício; nenhum anúncio criado (teto R$ 0).
