@@ -26,7 +26,7 @@ const cards=[
 // 01 convite · bolha inteira + WELLNESS gigante
 `<div class="b" style="inset:0;background:${M}"></div>
 <div class="b" id="big" style="left:0;top:0;width:1080px;height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="ey" style="font-size:14px;margin-bottom:6px;color:${C};letter-spacing:.26em">Zion Wellness Retreat · Founders · Florianópolis | Santa Catarina</div>
+<div class="ey" style="font-size:14px;margin-bottom:6px;color:${C};letter-spacing:.26em">Zion Wellness Retreat · Apresentação reservada a investidores</div>
 <div class="h" style="font-size:112px;line-height:1.02;color:${C};text-align:center;margin-top:8px;font-weight:800;letter-spacing:-.015em">Seja um <span style="color:${GD};font-style:italic">sócio</span><br>investidor</div>
 <div class="i" style="font-size:36px;line-height:1.15;color:${GD};text-align:center;margin-top:18px">no próximo empreendimento em Florianópolis.</div></div>
 <img src="${U(FN)}/aerea-bolhas-piscina.jpg" class="b" style="left:400px;top:430px;width:680px;height:920px;object-fit:contain;background:#0c120a">
@@ -34,7 +34,7 @@ const cards=[
 // 02 sócio fundador · foto à direita, borda diagonal
 `<div class="b" style="inset:0;background:${M}"></div>
 ${ph(N('floripa-banheira'),520,0,560,1350,'50% 50%','84px 0,100% 0,100% 100%,0 100%')}
-${pn(64,64,440,1222,`${logo(250)}<div style="margin-top:44px">${brand(GD,C)}</div><div style="flex:1"></div><div class="ey" style="color:${GD};font-size:16px;line-height:1.7">Oportunidade de investimento</div>
+${pn(64,64,440,1222,`${logo(250)}<div style="margin-top:44px">${brand(GD,C)}</div><div style="flex:1"></div><div class="ey" style="color:${GD};font-size:16px;line-height:1.7">Reservado a investidores</div>
 <div class="h" style="font-size:54px;color:${C};margin-top:22px">Seja um sócio fundador do Zion Wellness Retreat.</div>
 <div class="rule" style="margin:30px 0"></div>
 <div class="i" style="font-size:33px;line-height:1.25;color:${GD}">Invista no futuro do bem-estar e da longevidade.</div>
@@ -51,7 +51,7 @@ ${pn(610,0,410,1350,`<div style="margin-top:84px">${brand(T,M)}</div><div style=
 `<div class="b" style="inset:0;background:${S}"></div>
 ${ph(N('yoga-floresta'),520,0,560,650,'50% 60%')}${ph(N('imersao-fria'),520,662,560,688,'50% 35%')}
 ${pn(60,0,420,1350,`<div style="margin-top:84px">${brand(T,M)}</div><div style="flex:1"></div><div class="ey" style="color:${T}">Mercado em expansão</div>
-<div class="h" style="font-size:54px;color:${M};margin-top:20px">Invista em um mercado em expansão.</div>
+<div class="h" style="font-size:44px;color:${M};margin-top:20px">Invista no mercado de experiências, longevidade e bem&#8209;estar.</div>
 <div class="rule" style="margin:30px 0;background:${T}"></div>
 <div style="font-size:29px;line-height:1.36;color:#2a3324">Empreendimentos conectados à saúde, ao wellness, à natureza e à longevidade ganham cada vez mais espaço no Brasil e no mundo.</div>
 <div class="i" style="font-size:34px;line-height:1.26;color:${M};font-weight:700;margin-top:34px;padding-left:20px;border-left:4px solid ${T}">E você tem a oportunidade de fazer parte desse movimento.</div>
@@ -113,7 +113,7 @@ ${pn(64,0,420,1350,`<div style="margin-top:84px">${brand(GD,C)}</div><div style=
 ${ph(N('piscina-circular-floresta'),0,0,520,1350,'50% 50%','0 0,100% 0,86% 100%,0 100%')}
 ${pn(590,60,440,1230,`${logo(210)}<div style="margin-top:36px">${brand(GD,C)}</div><div style="flex:1"></div>
 <div class="h" style="font-size:41px;color:${C};margin-top:18px">Seja um sócio fundador do Zion Wellness Retreat em Florianópolis.</div>
-<div style="font-size:26px;line-height:1.33;color:#e6e0cf;margin:24px 0 34px">Conheça o projeto, o modelo de negócio e a possibilidade de participação societária.</div>
+<div style="font-size:26px;line-height:1.33;color:#e6e0cf;margin:24px 0 34px">Conheça o projeto, o modelo de negócio e a possibilidade de participação societária. Apresentação reservada a investidores.</div>
 <div style="height:150px;border-radius:44px;background:${YL};color:#0b0b0b;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:32px;line-height:1.12;text-transform:uppercase;padding:0 26px;letter-spacing:.01em">Inscreva-se como investidor</div>
 <div style="margin-top:40px">${sig(C)}</div>
 <div class="ey" style="font-size:12px;color:${GD};letter-spacing:.14em;margin-top:24px;line-height:1.6">Florianópolis | Santa Catarina | Brasil</div>
