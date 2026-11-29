@@ -35,3 +35,18 @@ Mapeamento no ClickMax: campos `ZW …` (faixa, perfil, interesse, prazo, autori
 
 ## Pendências
 Parecer jurídico sobre faixas e a palavra "cota"; limite de perguntas e lógica condicional do formulário do Meta (conferir no Gerenciador); verificação de telefone; confirmar se o formulário deve mostrar as faixas (R$ 50/100/200 mil) ao público: expõe o valor mínimo.
+
+## Atualização 29/11 (noite) · rentabilidade no formulário
+Pedido de Bruno: perguntar "qual nível de rentabilidade te atrai (14, 16, 18…)" e falar das operações com números sólidos. **Não recomendado no formulário/anúncio público:**
+- Oferecer 14/16/18 % como opções **ancora e sugere** que a Zion entrega esses níveis: é promessa implícita de retorno (CVM 86/88/160, regras de publicidade do Meta para serviços financeiros, e regra do `CLAUDE.md`: sem promessa de renda/valorização).
+- Já existe precedente de risco na conta: um formulário antigo de venda de operação citava "rentabilidade entre 30% e 35% ao ano" (campo `esta_é_a_aquisição_de_uma_operação_hoteleira…` no Windsor). Não repetir.
+- Números das operações (faturamento, ocupação, diária) só se **documentados**, com data e fonte, como fato histórico, e com aval jurídico; nunca como projeção. Hoje o repositório só documenta: +23 destinos, +20 anos, desde 2020, +260 mil seguidores.
+
+**Substituir por perguntas que dão o mesmo filtro sem citar taxa:**
+| Pergunta | Opções | Para quê |
+|---|---|---|
+| Onde está a maior parte do seu patrimônio investido hoje? | Renda fixa/Tesouro · Bolsa e fundos · Imóveis · Meu próprio negócio · Outro | sofisticação e referência de comparação |
+| O que você busca com este investimento? | Renda recorrente · Valorização do patrimônio · Participar de um negócio e de uma marca · Diversificar o patrimônio · Só quero conhecer | objetivo (não é promessa) |
+| Por quanto tempo pretende manter o aporte? | Até 2 anos · 2 a 5 anos · Mais de 5 anos · Não sei | horizonte |
+A expectativa de retorno **em número** fica para a conversa humana, depois da qualificação, como pergunta aberta e com material aprovado pelo jurídico. Trocam-se no desenho: sai "Você já conhece a Zion?" e entram estas três (total 12 perguntas + contato; conferir o limite no Meta).
+Escopo: só o carrossel V02 e o formulário v2. V01 descartado do trabalho.
