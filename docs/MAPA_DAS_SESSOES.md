@@ -137,3 +137,4 @@ Fora do escopo Zion e não mapeadas: rescisão trabalhista, contrato de zeladori
 1. Toda sessão começa lendo `CLAUDE.md`, este mapa e a "fonte da verdade" do tema.
 2. Ao terminar, acrescenta ou atualiza a sua linha e registra decisões no documento do tema (ex.: `docs/zaios/DECISOES.md`).
 3. Mensagens entre sessões servem para avisar; o que vale está no repositório.
+| **Zion Wellness Retreat Founders V01** (29/11: carrossel de 8 cards 1080×1350 para captar sócios fundadores, a partir do Carrossel C campeão; só produção criativa, nada publicado; faltam as imagens conceituais/wellness, o dado GWI e a validação jurídica) | `producao/zion-wellness-founders/v01/` (`RELATORIO.md`, `COPY.md`) | Zion Wellness Founders carousel |
