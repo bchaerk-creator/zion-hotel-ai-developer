@@ -71,3 +71,21 @@ No português o Meta **não tem** "Médico", "Doutor" ou "Clínica" como cargo g
 **Evitar:** Resident Physician `403013926540061` (82–97 mil, residentes: pouco capital), Medico Interno, Veterinário, "Drama médico", "Doctorado" (é doutorado acadêmico). Não achei "Clínica" ou setor de saúde utilizável.
 **Quadro final por tipo de critério:** interesse (investimentos imobiliários, fundo privado, private equity, venture capital, investidor-anjo, bem-estar); cargo (Empresário, autônomo/empresário, cirurgiões, dentista, médicos); comportamento (pequenos empresários, administradores de páginas de negócios; viajantes internacionais opcional); formação (medicina, odontologia).
 **Conjunto adicional proposto (E):** "Saúde": grupo OR com os cargos acima (sem residentes) + formação medicina/odontologia, Brasil, 25–65 (ou 30–65). Hipótese a testar; mais nichado = menos volume. Alternativa: cruzar (E) com os interesses de investidor.
+
+## Nicho do negócio: spa, wellness, glamping, sauna, hotelaria (busca no Meta, 29/11; só leitura)
+Tamanhos globais (exceto onde indicado). **Não existe critério de "longevidade" nem de "biohacking"** no Meta (a busca devolveu só resultados genéricos).
+| Critério | Tipo | ID | Tamanho |
+|---|---|---|---|
+| Glamping | interesse | `643051709165754` | 45–53 mi |
+| Wellness SPA | interesse | `6003152657675` | 7,6–8,9 mil (minúsculo) |
+| Wellness Coach | interesse / cargo | `6003421670257` / `1786111008281146` | 97–114 mil / 27–32 mil |
+| Wellness Director / Consultant / Coordinator | cargo | `1049302148418690` / `118166288233032` / `1402947903346705` | 2,4–6 mil cada |
+| Sauna / Baño turco | interesse | `6003125839188` / `6003089481792` | 92–108 mi / 17–20 mi |
+| Spas (cuidado personal) / Centro de spa | interesse | `6003254590688` / `6003227641778` | 580–682 mi / 153–179 mi (muito amplos) |
+| Bienestar (cuidado personal) | interesse | `6840321905207` | 105–124 mi |
+| Lodging (hospedagem) | interesse | `6003285299359` | 166–195 mi |
+| Hotelaria / Turismo e hotelaria | formação | `110489572358982` / `125023107533282` | 7,7–9 mil / 3,8–4,5 mil |
+| Administradores de páginas de viagens e turismo | comportamento | `6020530139383` | 36–43 mi |
+| Prefere bens de valor médio e alto **no Brasil** (A+B+C) | comportamento | `6110813675983` | 46–54 mi (Brasil) |
+**Leitura:** são públicos de **consumo** (quem gosta de spa e sauna), não de investidor. Sozinhos trazem lead barato e pouco qualificado. Uso recomendado: **como estreitamento** (grupo E do Meta) cruzado com investidor/empresário, ou como conjunto de teste separado. Cargos "Wellness Coach/Director" atraem **operadores e profissionais**, que querem trabalhar ou vender serviço, não investir.
+**Conjunto F proposto ("nicho do negócio"):** grupo 1 = Glamping OU Wellness SPA OU Sauna OU Administradores de páginas de viagens e turismo OU Hotelaria (formação); **E** grupo 2 = interesses de investidor OU Empresário/pequeños empresarios. Brasil, 25–65. Esperar público pequeno; testar.
