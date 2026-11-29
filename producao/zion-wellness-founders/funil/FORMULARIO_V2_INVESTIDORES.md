@@ -63,3 +63,12 @@ Pedido de Bruno: abrir a faixa por baixo (10 a 30 mil, 30 a 50 mil). **Pergunta 
 | Curioso | faixa menor que R$ 10 mil, ou só conhecendo + sem reunião, ou pesquisando para outra pessoa |
 **Efeito:** faixas baixas mostram ao público que há espaço para aportes menores e podem atrair mais curiosos; em troca, dão leitura do tamanho do interesse. A pergunta 6 (valor disponível) e a 11 (aceita reunião) seguram o filtro.
 **Ajustes no ClickMax se o mínimo mudar:** nome da etapa 2 do pipeline ("a partir de R$ 50 mil"), tag `ZW_TICKET_50K_MAIS`, opções do campo "ZW Faixa de investimento". Nada alterado ainda.
+
+## Atualização 29/11 (noite, 3) · perguntas extras (opcionais, máx. 3)
+Mais perguntas = mais filtro, menos leads. Candidatas que ajudam a separar investidor de curioso sem citar rentabilidade:
+| Pergunta | Opções | Para quê |
+|---|---|---|
+| Você investiria como pessoa física ou por empresa? | Pessoa física · Por empresa (CNPJ) · Ainda não sei | estrutura do aporte |
+| Já investiu em hotelaria, turismo ou negócios de experiência? | Sim, hoje invisto · Já investi · Nunca investi | experiência no setor |
+| Qual o melhor horário para falarmos com você? | Manhã · Tarde · Noite | taxa de contato |
+Total com as extras: 15 perguntas + contato. **Conferir o limite do formulário no Meta** (fontes secundárias citam 15 perguntas; o v3 anterior foi aceito com 12 + contato). Se o limite apertar, tirar "Qual o melhor horário" e "Qual a sua experiência com investimentos" (a de patrimônio cobre).

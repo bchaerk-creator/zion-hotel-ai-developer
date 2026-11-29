@@ -20,6 +20,8 @@ const logo=w=>`<img src="${U(DOCS)}/brand/zion-logo-claro.png" style="width:${w}
 const sig=c=>`<div style="font-family:A;font-weight:800;text-transform:uppercase;color:${c};letter-spacing:.26em;font-size:20px;line-height:1.6">Zion Wellness Retreat<br><span style="letter-spacing:.5em;font-size:26px;color:${GD}">Founders</span></div>`;
 const li=a=>a.map(t=>`<div style="margin-bottom:10px"><span class="dot"></span>${t}</div>`).join('');
 
+const brand=(a,b)=>`<div><div class="ey" style="color:${a};font-size:18px">Zion Wellness Retreat</div><div class="h i" style="font-size:34px;color:${b};font-weight:600;margin-top:6px">Seja um investidor</div></div>`;
+const band=`<div class="b" style="left:0;top:0;width:1080px;height:110px;background:${M};display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="ey" style="font-size:18px">Zion Wellness Retreat</div><div class="h i" style="font-size:34px;color:${C};font-weight:600;margin-top:4px">Seja um investidor</div></div>`;
 const cards=[
 // 01 convite · bolha inteira + WELLNESS gigante
 `<div class="b" style="inset:0;background:${M}"></div>
@@ -32,7 +34,7 @@ const cards=[
 // 02 sócio fundador · foto à direita, borda diagonal
 `<div class="b" style="inset:0;background:${M}"></div>
 ${ph(N('floripa-banheira'),520,0,560,1350,'50% 50%','84px 0,100% 0,100% 100%,0 100%')}
-${pn(64,64,440,1222,`${logo(250)}<div style="flex:1"></div><div class="ey" style="color:${GD};font-size:16px;line-height:1.7">Oportunidade de investimento</div>
+${pn(64,64,440,1222,`${logo(250)}<div style="margin-top:44px">${brand(GD,C)}</div><div style="flex:1"></div><div class="ey" style="color:${GD};font-size:16px;line-height:1.7">Oportunidade de investimento</div>
 <div class="h" style="font-size:54px;color:${C};margin-top:22px">Seja um sócio fundador do Zion Wellness Retreat.</div>
 <div class="rule" style="margin:30px 0"></div>
 <div class="i" style="font-size:33px;line-height:1.25;color:${GD}">Invista no futuro do bem-estar e da longevidade.</div>
@@ -40,7 +42,7 @@ ${pn(64,64,440,1222,`${logo(250)}<div style="flex:1"></div><div class="ey" style
 // 02 novo luxo · foto à esquerda, diagonal
 `<div class="b" style="inset:0;background:${C}"></div>
 ${ph(FL+'/IMG_1914.jpg',0,0,580,1350,'50% 50%','0 0,100% 0,88% 100%,0 100%')}
-${pn(610,0,410,1350,`<div style="flex:1"></div><div class="ey" style="color:${T}">Zion Wellness Retreat</div>
+${pn(610,0,410,1350,`<div style="margin-top:84px">${brand(T,M)}</div><div style="flex:1"></div>
 <div class="h" style="font-size:58px;color:${M};margin-top:22px">O novo luxo está na natureza.</div>
 <div class="rule" style="margin:32px 0;background:${T}"></div>
 <div style="font-size:28px;line-height:1.38;color:#2a3324">O mundo está redescobrindo o valor da saúde, do bem-estar, da longevidade e da qualidade de vida.</div>
@@ -48,16 +50,16 @@ ${pn(610,0,410,1350,`<div style="flex:1"></div><div class="ey" style="color:${T}
 // 03 mercado · texto à esquerda, duas fotos empilhadas à direita
 `<div class="b" style="inset:0;background:${S}"></div>
 ${ph(N('yoga-floresta'),520,0,560,650,'50% 60%')}${ph(N('imersao-fria'),520,662,560,688,'50% 35%')}
-${pn(60,0,420,1350,`<div style="flex:1"></div><div class="ey" style="color:${T}">Mercado em expansão</div>
+${pn(60,0,420,1350,`<div style="margin-top:84px">${brand(T,M)}</div><div style="flex:1"></div><div class="ey" style="color:${T}">Mercado em expansão</div>
 <div class="h" style="font-size:54px;color:${M};margin-top:20px">Invista em um mercado em expansão.</div>
 <div class="rule" style="margin:30px 0;background:${T}"></div>
 <div style="font-size:29px;line-height:1.36;color:#2a3324">Empreendimentos conectados à saúde, ao wellness, à natureza e à longevidade ganham cada vez mais espaço no Brasil e no mundo.</div>
 <div class="i" style="font-size:34px;line-height:1.26;color:${M};font-weight:700;margin-top:34px;padding-left:20px;border-left:4px solid ${T}">E você tem a oportunidade de fazer parte desse movimento.</div>
 <div style="flex:1"></div><div class="fn" style="color:#5b5640">Imagens ilustrativas.</div><div style="height:50px"></div>`)}`,
 // 04 modelo · duas fotos em diagonal + painel
-`<div class="b" style="inset:0;background:${M}"></div><div class="b" style="left:0;top:0;width:1080px;height:640px;background:${GD}"></div>
-${ph(N('floripa-arco-cama'),0,0,680,640,'50% 55%','0 0,650px 0,430px 100%,0 100%')}
-${ph(N('sauna'),400,0,680,640,'78% 52%','262px 0,100% 0,100% 100%,42px 100%')}
+`<div class="b" style="inset:0;background:${M}"></div><div class="b" style="left:0;top:110px;width:1080px;height:530px;background:${GD}"></div>${band}
+${ph(N('floripa-arco-cama'),0,110,680,530,'50% 55%','0 0,650px 0,430px 100%,0 100%')}
+${ph(N('sauna'),400,110,680,530,'78% 52%','262px 0,100% 0,100% 100%,42px 100%')}
 ${pn(70,672,940,660,`<div style="flex:1"></div><div class="ey" style="font-size:16px;line-height:1.7">Glamping em operação &nbsp;+&nbsp; Wellness Retreat em projeto</div>
 <div class="h" style="font-size:54px;color:${C};margin:18px 0 30px">Dois conceitos. Uma oportunidade de investimento.</div>
 <div style="display:flex;gap:30px;font-size:30px;line-height:1.2;color:${C}"><div style="flex:1.1">${li(['Hospedagem de experiência','Day Spa','Circuitos de bem-estar'])}</div><div style="flex:1">${li(['Massagens','Retiros e imersões','Experiências privativas'])}</div></div>
@@ -66,16 +68,16 @@ ${pn(70,672,940,660,`<div style="flex:1"></div><div class="ey" style="font-size:
 `<div class="b" style="inset:0;background:${C}"></div>
 ${ph(FL+'/IMG_1907.jpg',0,0,520,1350,'45% 50%','0 0,100% 0,88% 100%,0 100%')}
 ${ph(FL+'/IMG_1916.jpg',560,980,520,370,'50% 55%')}
-${pn(580,60,440,890,`<div class="ey" style="color:${T}">Zion Florianópolis</div>
-<div class="h" style="font-size:50px;color:${M};margin-top:18px">Não estamos começando do zero. Estamos expandindo.</div>
+${pn(580,50,440,920,`${brand(T,M)}<div class="ey" style="color:${T};margin-top:34px">Zion Florianópolis</div>
+<div class="h" style="font-size:46px;color:${M};margin-top:16px">Não estamos começando do zero. Estamos expandindo.</div>
 <div class="rule" style="margin:26px 0;background:${T}"></div>
 <div style="font-size:28px;line-height:1.32;color:#2a3324">A Zion já opera em Florianópolis com seu conceito de hospedagem imersiva na natureza.<br><br>Agora, estamos preparando a expansão da nossa unidade, integrando o glamping a um novo espaço dedicado ao wellness.</div>
 <div class="i h" style="font-size:33px;color:${T};margin-top:28px;font-weight:600">Uma operação existente. Uma nova oportunidade de negócio.</div>`)}`,
 // 06 futuro · três tiras em diagonal + painel
 `<div class="b" style="inset:0;background:${M}"></div>
-${ph(N('sauna'),0,0,350,600,'70% 40%','0 0,350px 0,300px 600px,0 600px')}
-${ph(N('ofuro'),316,0,400,600,'30% 50%','50px 0,400px 0,350px 600px,0 600px')}
-${ph(N('massagem-spa'),682,0,398,600,'60% 50%','50px 0,398px 0,398px 600px,0 600px')}
+${band}${ph(N('sauna'),0,110,350,490,'70% 40%','0 0,350px 0,300px 490px,0 490px')}
+${ph(N('ofuro'),316,110,400,490,'30% 50%','50px 0,400px 0,350px 490px,0 490px')}
+${ph(N('massagem-spa'),682,110,398,490,'60% 50%','50px 0,398px 0,398px 490px,0 490px')}
 ${pn(70,634,940,700,`<div style="flex:1"></div><div class="h" style="font-size:50px;color:${C}">Um destino para todas<br>as estações do ano.</div>
 <div class="i" style="font-size:32px;color:${GD};margin:14px 0 24px">Conheça o que estamos planejando construir:</div>
 <div style="display:flex;gap:24px;font-size:29px;line-height:1.2;color:${C}"><div style="flex:1.15">${li(['Piscina aquecida parcialmente coberta','Saunas seca e úmida','Circuito de imersão fria','Ofurôs'])}</div><div style="flex:.85">${li(['Espaço de massagens','Yoga e meditação','Wellness Bar &amp; Lounge'])}</div></div>
@@ -84,7 +86,7 @@ ${pn(70,634,940,700,`<div style="flex:1"></div><div class="h" style="font-size:5
 // 07 pertencimento · foto à direita
 `<div class="b" style="inset:0;background:${M}"></div>
 ${ph(DOCS+'/assets/store/noturna.webp',500,0,580,1350,'64% 50%','90px 0,100% 0,100% 100%,0 100%')}
-${pn(64,0,420,1350,`<div style="flex:1"></div><div class="ey">Próximo capítulo</div>
+${pn(64,0,420,1350,`<div style="margin-top:84px">${brand(GD,C)}</div><div style="flex:1"></div><div class="ey">Próximo capítulo</div>
 <div class="h" style="font-size:41px;color:${C};margin-top:20px">Imagine ser sócio de um lugar onde você também gostaria de estar.</div>
 <div class="rule" style="margin:28px 0"></div>
 <div style="font-size:27px;line-height:1.34;color:#e6e0cf">Estamos selecionando empresários e potenciais investidores que desejam participar do próximo capítulo da Zion.<br><br>Uma oportunidade de conectar negócios, natureza, propósito e qualidade de vida.</div>
@@ -92,7 +94,7 @@ ${pn(64,0,420,1350,`<div style="flex:1"></div><div class="ey">Próximo capítulo
 // 08 CTA · foto à esquerda, botão amarelo
 `<div class="b" style="inset:0;background:${M}"></div>
 ${ph(N('piscina-circular-floresta'),0,0,520,1350,'50% 50%','0 0,100% 0,86% 100%,0 100%')}
-${pn(590,60,440,1230,`${logo(210)}<div style="flex:1"></div><div class="ey" style="font-size:16px">Zion Wellness Retreat</div>
+${pn(590,60,440,1230,`${logo(210)}<div style="margin-top:36px">${brand(GD,C)}</div><div style="flex:1"></div>
 <div class="h" style="font-size:41px;color:${C};margin-top:18px">Seja um sócio fundador do Zion Wellness Retreat em Florianópolis.</div>
 <div style="font-size:26px;line-height:1.33;color:#e6e0cf;margin:24px 0 34px">Conheça o projeto, o modelo de negócio e a possibilidade de participação societária.</div>
 <div style="height:150px;border-radius:44px;background:${YL};color:#0b0b0b;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:32px;line-height:1.12;text-transform:uppercase;padding:0 26px;letter-spacing:.01em">Inscreva-se como investidor</div>
