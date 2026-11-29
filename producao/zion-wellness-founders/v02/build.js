@@ -64,6 +64,23 @@ ${pn(70,672,940,660,`<div style="flex:1"></div><div class="ey" style="font-size:
 <div class="h" style="font-size:54px;color:${C};margin:18px 0 30px">Dois conceitos. Uma oportunidade de investimento.</div>
 <div style="display:flex;gap:30px;font-size:30px;line-height:1.2;color:${C}"><div style="flex:1.1">${li(['Hospedagem de experiência','Day Spa','Circuitos de bem-estar'])}</div><div style="flex:1">${li(['Massagens','Retiros e imersões','Experiências privativas'])}</div></div>
 <div class="i" style="font-size:36px;line-height:1.25;color:${GD};margin-top:22px">Diferentes fontes potenciais de receita em um único empreendimento.</div><div style="flex:1"></div>`)}`,
+// G1 glamping · foto aérea larga em cima + painel
+`<div class="b" style="inset:0;background:${M}"></div>${band}
+${ph(N('glamping-aerea-floresta'),0,110,1080,650,'55% 52%')}
+${pn(70,790,940,540,`<div class="ey">Glamping</div>
+<div class="h" style="font-size:60px;color:${C};margin-top:16px">Seja um investidor de glamping e wellness.</div>
+<div class="rule" style="margin:26px 0"></div>
+<div style="font-size:31px;line-height:1.3;color:#e6e0cf">Hospedagem de experiência na natureza, com conforto, privacidade e bem-estar.</div>
+<div class="i h" style="font-size:36px;color:${GD};margin-top:26px;font-weight:600">A Zion já opera glamping desde 2020.</div>`)}`,
+// G2 glamping · foto vertical à esquerda + painel
+`<div class="b" style="inset:0;background:${M}"></div>
+${ph(N('glamping-bolha-ofuro'),0,0,520,1350,'50% 55%','0 0,100% 0,86% 100%,0 100%')}
+${pn(590,60,440,1230,`${brand(GD,C)}<div style="flex:1"></div><div class="ey">O conceito</div>
+<div class="h" style="font-size:48px;color:${C};margin-top:16px">Glamping: natureza com conforto e bem-estar.</div>
+<div class="rule" style="margin:28px 0"></div>
+<div style="font-size:29px;line-height:1.33;color:#e6e0cf">Bubble transparente, deck privativo e ofurô, no meio da natureza.</div>
+<div class="i h" style="font-size:36px;color:${GD};margin-top:28px;font-weight:600">Hospedagem de experiência.</div>
+<div style="flex:1"></div><div class="fn" style="color:#b8c0ae">Foto real da operação Zion.</div>`)}`,
 // 05 credibilidade · foto vertical esquerda + foto menor + texto
 `<div class="b" style="inset:0;background:${C}"></div>
 ${ph(FL+'/IMG_1907.jpg',0,0,520,1350,'45% 50%','0 0,100% 0,88% 100%,0 100%')}

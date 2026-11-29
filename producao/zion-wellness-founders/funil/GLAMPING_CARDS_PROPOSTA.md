@@ -24,3 +24,6 @@ Em 28/11 Bruno decidiu que **operações existentes de Urubici e Florianópolis 
 
 ## 5. Pendências
 Confirmar os números nas fontes; decidir se o card usa GWI, Sebrae ou ambos; confirmar escopo (expansão × operações); parecer jurídico; escolher as fotos de glamping (sem pessoas: op04, op05, op07 a op12 e `docs/assets/store/`).
+
+## Atualização 29/11 (noite, 4) · cards de glamping produzidos (V02 passa a 11 cards)
+Por pedido de Bruno, com as fotos que ele enviou (aérea na floresta e bubble com ofurô; arquivos `Bubbles_Urubici12/3`). Cards **6** ("Seja um investidor de glamping e wellness.") e **7** ("Glamping: natureza com conforto e bem-estar."), logo depois de "Dois conceitos". Sem citar Urubici, sem "expansão em Florianópolis", sem número de mercado (nenhum confirmado) e sem oferta de participação nas operações existentes. Texto factual: "A Zion já opera glamping desde 2020." e "Foto real da operação Zion." Pendente: confirmar se o nome Urubici pode entrar; número de mercado com fonte; parecer jurídico.
