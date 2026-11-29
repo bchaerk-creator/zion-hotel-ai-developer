@@ -53,7 +53,7 @@ ${ph(N('yoga-floresta'),520,0,560,650,'50% 60%')}${ph(N('imersao-fria'),520,662,
 ${pn(60,0,420,1350,`<div style="margin-top:84px">${brand(T,M)}</div><div style="flex:1"></div><div class="ey" style="color:${T}">Mercado em expansão</div>
 <div class="h" style="font-size:44px;color:${M};margin-top:20px">Invista no mercado de experiências, longevidade e bem&#8209;estar.</div>
 <div class="rule" style="margin:30px 0;background:${T}"></div>
-<div style="font-size:29px;line-height:1.36;color:#2a3324">Empreendimentos conectados à saúde, ao wellness, à natureza e à longevidade ganham cada vez mais espaço no Brasil e no mundo.</div>
+<div style="font-size:29px;line-height:1.36;color:#2a3324">Empreendimentos conectados à saúde, ao wellness, à natureza e à longevidade ganham cada vez mais espaço no Brasil e no mundo. Spa, relax, longevidade e recovery, na natureza.</div>
 <div class="i" style="font-size:34px;line-height:1.26;color:${M};font-weight:700;margin-top:34px;padding-left:20px;border-left:4px solid ${T}">E você tem a oportunidade de fazer parte desse movimento.</div>
 <div style="flex:1"></div><div class="fn" style="color:#5b5640">Imagens ilustrativas.</div><div style="height:50px"></div>`)}`,
 // 04 modelo · duas fotos em diagonal + painel
@@ -98,7 +98,7 @@ ${ph(N('massagem-spa'),682,110,398,490,'60% 50%','50px 0,398px 0,398px 490px,0 4
 ${pn(70,634,940,700,`<div style="flex:1"></div><div class="h" style="font-size:50px;color:${C}">Um destino para todas<br>as estações do ano.</div>
 <div class="i" style="font-size:32px;color:${GD};margin:14px 0 24px">Conheça o que estamos planejando construir:</div>
 <div style="display:flex;gap:24px;font-size:29px;line-height:1.2;color:${C}"><div style="flex:1.15">${li(['Piscina aquecida parcialmente coberta','Saunas seca e úmida','Circuito de imersão fria','Ofurôs'])}</div><div style="flex:.85">${li(['Espaço de massagens','Yoga e meditação','Wellness Bar &amp; Lounge'])}</div></div>
-<div class="h" style="font-size:34px;line-height:1.2;color:${GD};margin-top:14px;font-weight:600">Natureza, saúde, longevidade e relaxamento em um único destino.</div>
+<div class="h" style="font-size:34px;line-height:1.2;color:${GD};margin-top:14px;font-weight:600">Áreas de spa, relax, longevidade e recovery (recuperação), em meio à natureza.</div>
 <div class="fn" style="color:#b8c0ae;margin-top:20px">Imagens conceituais. Projeto em desenvolvimento.<br>Os equipamentos apresentados estão sujeitos à validação final do projeto e do orçamento.</div><div style="flex:1"></div>`)}`,
 // 07 pertencimento · foto à direita
 `<div class="b" style="inset:0;background:${M}"></div>
