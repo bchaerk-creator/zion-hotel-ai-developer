@@ -6,9 +6,10 @@
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const D=__dirname, R=path.resolve(D,'../../..'), DOCS=R+'/docs', FN=D+'/fotos-novas', FL=R+'/producao/venda-operacao-floripa/fotos';
 const U=p=>'file://'+p;
+const N=n=>FN+'/'+n+'.jpg';
 const ex=f=>fs.existsSync(f)?f:null;
 // fotos reais (Florianópolis = pasta venda-operacao-floripa/fotos; palmeiras + piscina)
-const F={aerea:FL+'/AEREA.jpg',arco:FL+'/IMG_1907.jpg',cama:FL+'/IMG_1908.jpg',palmeiras:FL+'/IMG_1914.jpg',piscina:FL+'/IMG_1916.jpg',
+const F={aerea:ex(N('aerea-bolhas-piscina'))||FL+'/AEREA.jpg',arco:FL+'/IMG_1907.jpg',cama:FL+'/IMG_1908.jpg',palmeiras:FL+'/IMG_1914.jpg',piscina:FL+'/IMG_1916.jpg',
   cesta:FL+'/IMG_8101.jpg',yoga:DOCS+'/assets/operacoes/op13.webp',poente:DOCS+'/assets/store/noturna.webp'};
 // imagens novas (a fornecer por Bruno)
 const CONCEITO={aerea:ex(FN+'/conceito-aerea.jpg')||ex(FN+'/conceito-aerea.png'),
@@ -56,9 +57,9 @@ ${moon(440,1180,190,150)}`,
 <div class="b w" style="left:34px;width:446px;top:96px;font-size:44px;color:#fff;line-height:1.08">Invista em um mercado em expansão.</div>
 <div class="b s" style="left:36px;width:442px;top:400px;font-size:34px;color:#fff;line-height:1.22">Empreendimentos conectados à saúde, ao wellness, à natureza e à longevidade ganham cada vez mais espaço no Brasil e no mundo.</div>
 <div class="b btn s" style="left:44px;width:426px;top:900px;height:290px;border-radius:44px;background:#000;color:#fff;font-size:40px;line-height:1.18;padding:0 30px">E você tem a oportunidade de fazer parte desse movimento.</div>
-${img(F.yoga,514,0,566,700,'50% 25%')}
-${CONCEITO.card3?img(CONCEITO.card3,514,700,566,650):img(F.cesta,514,700,566,650,'50% 50%')}
-<div class="chip" style="left:544px;top:630px">Yoga</div><div class="chip" style="left:544px;top:1262px">Bem-estar</div>
+${img(N('yoga-floresta'),514,0,566,650,'50% 60%')}
+${img(N('imersao-fria'),514,650,566,700,'50% 40%')}
+<div class="chip" style="left:544px;top:580px">Yoga</div><div class="chip" style="left:544px;top:1200px">Imersão fria</div><div class="b" style="left:544px;top:1300px;color:#fff;font-family:A;font-weight:600;font-size:15px;text-shadow:0 1px 4px #000">Imagens ilustrativas</div>
 ${moon(470,60,110,200)}`,
 // 04 · MODELO DE NEGÓCIO
 `<div class="b" style="left:0;top:0;width:1080px;height:300px;background:${G}"></div>
@@ -84,7 +85,7 @@ ${moon(470,560,140,90)}`,
 // 06 · O FUTURO EMPREENDIMENTO
 `<div class="b" style="left:0;top:0;width:1080px;height:1350px;background:${G}"></div>
 <div class="b w" style="left:70px;right:70px;top:46px;font-size:38px;color:#fff;line-height:1.08">Um destino para todas<br>as estações do ano.</div>
-${CONCEITO.aerea?img(CONCEITO.aerea,0,170,1080,520,'50% 50%'):slot(40,170,1000,520,'Imagem conceitual do empreendimento<br>(vista aérea · piscina parcialmente coberta)<br><span style="font-size:20px;letter-spacing:.08em">aguardando o arquivo em fotos-novas/conceito-aerea.jpg</span>')}
+${CONCEITO.aerea?img(CONCEITO.aerea,0,170,1080,520,'50% 50%'):`${img(N('sauna'),0,170,540,520,'50% 45%')}${img(N('ofuro'),540,170,540,260,'40% 50%')}${img(N('massagem-spa'),540,430,540,260,'50% 35%')}<div class="chip" style="left:22px;top:560px;font-size:20px;padding:6px 16px">Saunas</div><div class="chip" style="left:562px;top:360px;font-size:20px;padding:6px 16px">Ofurôs</div><div class="chip" style="left:562px;top:620px;font-size:20px;padding:6px 16px">Massagens</div>`}
 <div class="b" style="left:22px;top:640px;background:rgba(0,0,0,.6);color:#fff;font-family:A;font-weight:600;font-size:17px;padding:6px 14px;border-radius:6px">Imagem conceitual. Projeto em desenvolvimento.</div>
 <div class="b s" style="left:60px;width:960px;top:722px;font-size:32px;color:${GD};font-style:italic">Conheça o que estamos planejando construir:</div>
 <div class="b s" style="left:60px;width:500px;top:790px;font-size:30px;color:#fff;line-height:1.55">${['Piscina aquecida parcialmente coberta','Saunas seca e úmida','Circuito de imersão fria','Ofurôs'].map(t=>`<div><span class="dot"></span>${t}</div>`).join('')}</div>
@@ -101,7 +102,7 @@ ${CONCEITO.aerea?img(CONCEITO.aerea,0,170,1080,520,'50% 50%'):slot(40,170,1000,5
 ${moon(-30,300,380,0)}`,
 // 08 · CONVERSÃO
 `<div class="b" style="left:0;top:0;width:572px;height:1030px;background:${Y}"></div>
-${CONCEITO.cta?img(CONCEITO.cta,572,0,508,1350,'50% 50%'):img(F.piscina,572,0,508,1350,'62% 50%')}
+${CONCEITO.cta?img(CONCEITO.cta,572,0,508,1350,'50% 50%'):img(N('piscina-circular-floresta'),572,0,508,1350,'50% 50%')+'<div class="b" style="left:592px;top:1300px;color:#fff;font-family:A;font-weight:600;font-size:15px;text-shadow:0 1px 4px #000">Imagem ilustrativa</div>'}
 <div class="b" style="left:0;top:1030px;width:572px;height:320px;background:${G}"></div>
 <div class="b tag" style="left:36px;width:500px;top:56px;font-size:20px;color:#0b0b0b">Zion Wellness Retreat</div>
 <div class="b s sc" style="left:36px;width:500px;top:104px;font-size:41px;font-weight:900;color:#0b0b0b;text-transform:uppercase;line-height:1.08">Seja um sócio fundador do Zion Wellness Retreat em Florianópolis.</div>

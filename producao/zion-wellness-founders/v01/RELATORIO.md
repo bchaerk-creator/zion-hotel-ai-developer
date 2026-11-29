@@ -13,19 +13,19 @@ Carrossel C campeão (anúncio `120250620570510016`), lido pelos cards versionad
 ## Fotos
 | Card | Foto | Origem |
 |---|---|---|
-| 1 | vista aérea | `venda-operacao-floripa/fotos/AEREA.jpg` (730 px: baixa resolução, ampliada ~1,4×) |
+| 1 | vista aérea das bolhas com piscina (foto enviada; mesmos 730 px do arquivo antigo, ampliada ~1,4×) | `aerea-bolhas-piscina` |
 | 2 | bubble com palmeiras e piscina | IMG_1914 |
-| 3 | yoga + cesta na piscina | op13 (**tem pessoa**) + IMG_8101 |
+| 3 | yoga na floresta + imersão fria (fotos novas, ilustrativas) | `yoga-floresta`, `imersao-fria` |
 | 4 | cabana com cama | IMG_1908 |
 | 5 | arco e piscina | IMG_1907 + IMG_1916 (Florianópolis, sem pessoas) |
-| 6 | **encaixe vazio** | aguarda imagem conceitual |
+| 6 | sauna, ofurô, massagem (fotos novas, rotuladas "Imagem conceitual"); **a vista aérea com piscina parcialmente coberta não veio** | `sauna`, `ofuro`, `massagem-spa` |
 | 7 | pôr do sol no bubble | `store/noturna.webp` (**tem pessoa**) |
-| 8 | piscina (provisória) | IMG_1916 |
+| 8 | piscina circular na floresta (foto nova, "Imagem ilustrativa") | `piscina-circular-floresta` |
 
 ## Pendências
-1. **As imagens novas não chegaram** (yoga, saunas, imersão fria, massagens, vista aérea conceitual). Sem elas: card 6 mostra encaixe tracejado, card 8 usa foto real provisória, card 3 usa cesta na piscina no lugar de imersão fria. Para trocar, salve em `fotos-novas/`: `conceito-aerea.jpg` (card 6), `conceito-cta.jpg` (card 8, vertical), `wellness-imersao-fria.jpg` (card 3) e rode `node build.js`.
-2. **Dado do Global Wellness Institute (card 3):** não incluído, pois não foi verificado na fonte oficial. Se Bruno quiser, verifico antes de inserir.
-3. **Pessoas nas fotos (cards 3 e 7):** são fotos de divulgação da Zion, mas não apresentamos como clientes ou equipe. Bruno confirma o uso.
-4. **Validação jurídica** da oferta de participação societária antes de qualquer publicação (exigência do comando).
-5. A foto de Florianópolis versus Urubici foi inferida pela pasta e pelo cenário (palmeiras e piscina). Bruno confirma o card 5.
+1. **Falta a imagem conceitual aérea** (piscina parcialmente coberta). Quando vier, salve em `fotos-novas/conceito-aerea.jpg` e rode `node build.js`: ela substitui o mosaico do card 6. Para o card 8, `conceito-cta.jpg` (vertical).
+2. **Origem e licença das fotos de wellness.** Pela aparência, `sauna`, `ofuro` e `massagem-spa` são geradas por IA; `imersao-fria`, `yoga-floresta`, `massagem-floresta` e `piscina-circular-floresta` parecem de banco de imagem ou terceiros. Estão rotuladas "ilustrativa/conceitual" nos cards, mas Bruno precisa confirmar que pode usá-las em anúncio. O `CLAUDE.md` diz que imagens de terceiros ou de IA não entram no repositório: por isso `fotos-novas/` fica fora do git (`.gitignore`). Os PNGs dos cards contêm essas imagens, então **não fiz push desta rodada**.
+3. **Dado do Global Wellness Institute (card 3):** não incluído (não verificado na fonte oficial).
+4. **Pessoas nas fotos** (cards 3, 6, 7 e 8): confirmar o uso. Não são apresentadas como clientes ou equipe.
+5. **Validação jurídica** antes de publicar.
 6. Aprovar a V01 antes de qualquer variação.
