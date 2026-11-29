@@ -13,7 +13,7 @@ Contato: nome, telefone (WhatsApp), e-mail, cidade, estado.
 |---|---|---|---|
 | 1 | Qual é o seu perfil? | Empresário · Investidor · Profissional de saúde (médico, dentista…) · Executivo/sócio de empresa · Outro | segmento |
 | 2 | Qual é a sua experiência com investimentos? | Ainda não invisto · Invisto em renda fixa ou bolsa · Já investi em imóveis ou negócios · Sou sócio de empresa(s) | experiência |
-| 3 | Qual faixa de aporte você consideraria neste projeto? | Menos de R$ 50 mil · R$ 50 a 100 mil · R$ 100 a 200 mil · Acima de R$ 200 mil · Prefiro conversar primeiro | **faixa** |
+| 3 | Qual faixa de aporte você consideraria neste projeto? | Menos de R$ 10 mil · R$ 10 a 30 mil · R$ 30 a 50 mil · R$ 50 a 100 mil · R$ 100 a 200 mil · Acima de R$ 200 mil · Prefiro conversar primeiro | **faixa** |
 | 4 | Esse valor está disponível hoje? | Sim, disponível · Em parte · Precisaria levantar | **liquidez** |
 | 5 | Quem decide sobre esse investimento? | Eu decido sozinho(a) · Decido com sócio ou família · Estou pesquisando para outra pessoa | **decisor** |
 | 6 | Em quanto tempo você pretende decidir? | Até 30 dias · 1 a 3 meses · 3 a 6 meses · Só estou conhecendo | **prazo** |
@@ -50,3 +50,16 @@ Pedido de Bruno: perguntar "qual nível de rentabilidade te atrai (14, 16, 18…
 | Por quanto tempo pretende manter o aporte? | Até 2 anos · 2 a 5 anos · Mais de 5 anos · Não sei | horizonte |
 A expectativa de retorno **em número** fica para a conversa humana, depois da qualificação, como pergunta aberta e com material aprovado pelo jurídico. Trocam-se no desenho: sai "Você já conhece a Zion?" e entram estas três (total 12 perguntas + contato; conferir o limite no Meta).
 Escopo: só o carrossel V02 e o formulário v2. V01 descartado do trabalho.
+
+## Atualização 29/11 (noite, 2) · faixas a partir de R$ 10 mil
+Pedido de Bruno: abrir a faixa por baixo (10 a 30 mil, 30 a 50 mil). **Pergunta 5 (faixa de aporte):** Menos de R$ 10 mil · R$ 10 a 30 mil · R$ 30 a 50 mil · R$ 50 a 100 mil · R$ 100 a 200 mil · Acima de R$ 200 mil · Prefiro conversar primeiro (7 opções).
+**Decisão comercial pendente: qual é o mínimo real de entrada?** (R$ 30 mil ou R$ 50 mil). A classificação passa a usar um parâmetro `MINIMO_COMERCIAL`:
+| Classe | Regra com o parâmetro |
+|---|---|
+| A+ | faixa ≥ R$ 100 mil + disponível + decide sozinho + prazo ≤ 3 meses + aceita reunião |
+| A | faixa ≥ `MINIMO_COMERCIAL` + (disponível ou em parte) + decide + aceita reunião |
+| B | faixa ≥ `MINIMO_COMERCIAL` mas prazo longo, "prefiro conversar" ou só pesquisando |
+| C | faixa abaixo do mínimo, de R$ 10 mil até o mínimo: nutrir; mínimo ainda a definir |
+| Curioso | faixa menor que R$ 10 mil, ou só conhecendo + sem reunião, ou pesquisando para outra pessoa |
+**Efeito:** faixas baixas mostram ao público que há espaço para aportes menores e podem atrair mais curiosos; em troca, dão leitura do tamanho do interesse. A pergunta 6 (valor disponível) e a 11 (aceita reunião) seguram o filtro.
+**Ajustes no ClickMax se o mínimo mudar:** nome da etapa 2 do pipeline ("a partir de R$ 50 mil"), tag `ZW_TICKET_50K_MAIS`, opções do campo "ZW Faixa de investimento". Nada alterado ainda.
