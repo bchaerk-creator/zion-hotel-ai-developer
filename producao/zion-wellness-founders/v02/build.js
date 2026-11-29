@@ -88,7 +88,7 @@ ${ph(FL+'/IMG_1916.jpg',560,980,520,370,'50% 55%')}
 ${pn(580,50,440,920,`${brand(T,M)}<div class="ey" style="color:${T};margin-top:34px">Zion Florianópolis</div>
 <div class="h" style="font-size:46px;color:${M};margin-top:16px">Não estamos começando do zero. Estamos expandindo.</div>
 <div class="rule" style="margin:26px 0;background:${T}"></div>
-<div style="font-size:28px;line-height:1.32;color:#2a3324">A Zion já opera em Florianópolis com seu conceito de hospedagem imersiva na natureza.<br><br>Agora, estamos preparando a expansão da nossa unidade, integrando o glamping a um novo espaço dedicado ao wellness.</div>
+<div style="font-size:28px;line-height:1.32;color:#2a3324">A Zion já opera em Florianópolis com seu conceito de hospedagem imersiva na natureza.<br><br>A Zion está em expansão. A primeira etapa é o Zion Wellness Retreat, em Florianópolis, integrando o glamping a um novo espaço dedicado ao wellness.</div>
 <div class="i h" style="font-size:33px;color:${T};margin-top:28px;font-weight:600">Uma operação existente. Uma nova oportunidade de negócio.</div>`)}`,
 // 06 futuro · três tiras em diagonal + painel
 `<div class="b" style="inset:0;background:${M}"></div>
