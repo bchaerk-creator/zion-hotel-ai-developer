@@ -46,3 +46,28 @@ Tamanhos são do público **global** no Meta (no Brasil são menores). Nomes apa
 Não existe "iPhone 17"; o mais recente é "iPhone 14 detectado recentemente" `6320095650783`.
 
 **Proposta de teste (mesmo criativo, orçamento igual, nada criado):** A = campeão como está (base provada); B = só interesses de investidor (grupo único: Fondo de inversión privada, Capital inversión inmobiliario, capital privado, capital de riesgo, investidor-anjo, investimentos imobiliários); C = B cruzado (E) com Empresário ou Pequeños empresarios (mais nichado, público menor); D = Lookalike 1% Top Collection campeão. Idade 25–65 (a que já funcionou) ou 30–65 como hipótese. Decidir pelo **lead qualificado** (resposta "sim" a R$ 50 mil e reunião), não pelo custo por lead.
+
+## Saúde: médicos, dentistas, cirurgiões e clínicas (busca no Meta, 29/11; só leitura)
+No português o Meta **não tem** "Médico", "Doutor" ou "Clínica" como cargo genérico. Os cargos existem fragmentados e quase todos em inglês. Tamanhos globais (no Brasil, bem menores).
+| Critério | Tipo | ID | Tamanho global |
+|---|---|---|---|
+| Orthopedic Surgeon | cargo | `724868487631614` | 219–257 mil (o maior) |
+| Dentist | cargo | `108768179146852` | 195–229 mil |
+| Plastic Surgeon | cargo | `778362175593036` | 11,6–13,6 mil |
+| Attending physician | cargo | `106165199414900` | 3,1–3,7 mil |
+| OB/GYN Physician | cargo | `623062701170717` | 3,1–3,6 mil |
+| Hospitalist Physician | cargo | `155296591159104` | 3,0–3,5 mil |
+| Consultant Surgeon | cargo | `138207729553350` | 2,8–3,3 mil |
+| Vascular Surgeon | cargo | `654375791354758` | 2,8–3,3 mil |
+| Cardiothoracic Surgeon | cargo | `719146468202044` | 3,3–3,9 mil |
+| Brain Surgeon | cargo | `948873295137530` | 3,3–3,9 mil |
+| Médica Dermatologista | cargo | `147706085288451` | 1,9–2,2 mil |
+| Cirurgião Dentista Implantodontista | cargo | `168991743113816` | 2,3–2,7 mil |
+| medico-cirujano / Medico Cirujano y Partero | formação | `221571424570315` / `222586794541099` | 8,4–10,4 mil |
+| Dentistry (formação) | formação | `108158462546495` | 513–604 mil |
+| Escuela de medicina / Medical education | interesse | `6003472520687` / `6003113030700` | 152–191 mi (muito amplo: inclui estudantes) |
+| Escuela de odontología | interesse | `6003382042002` | 90–106 mi (idem) |
+| Bienestar (cuidado personal) | interesse | `6840321905207` | 105–124 mi (wellness) |
+**Evitar:** Resident Physician `403013926540061` (82–97 mil, residentes: pouco capital), Medico Interno, Veterinário, "Drama médico", "Doctorado" (é doutorado acadêmico). Não achei "Clínica" ou setor de saúde utilizável.
+**Quadro final por tipo de critério:** interesse (investimentos imobiliários, fundo privado, private equity, venture capital, investidor-anjo, bem-estar); cargo (Empresário, autônomo/empresário, cirurgiões, dentista, médicos); comportamento (pequenos empresários, administradores de páginas de negócios; viajantes internacionais opcional); formação (medicina, odontologia).
+**Conjunto adicional proposto (E):** "Saúde": grupo OR com os cargos acima (sem residentes) + formação medicina/odontologia, Brasil, 25–65 (ou 30–65). Hipótese a testar; mais nichado = menos volume. Alternativa: cruzar (E) com os interesses de investidor.
