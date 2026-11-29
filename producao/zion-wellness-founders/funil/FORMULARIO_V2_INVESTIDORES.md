@@ -17,7 +17,7 @@ Contato: nome, telefone (WhatsApp), e-mail, cidade, estado.
 | 4 | Esse valor está disponível hoje? | Sim, disponível · Em parte · Precisaria levantar | **liquidez** |
 | 5 | Quem decide sobre esse investimento? | Eu decido sozinho(a) · Decido com sócio ou família · Estou pesquisando para outra pessoa | **decisor** |
 | 6 | Em quanto tempo você pretende decidir? | Até 30 dias · 1 a 3 meses · 3 a 6 meses · Só estou conhecendo | **prazo** |
-| 7 | O que mais te interessa? | Wellness Retreat em Florianópolis · Expansão da Zion em outros destinos · Os dois | interesse |
+| 7 | Em que você tem interesse em investir? | Glamping · Wellness · Nos dois: glamping e wellness | interesse (atualizado 30/11) |
 | 8 | Você já conhece a Zion? | Já me hospedei · Conheço pelas redes · Conheci agora | aquecimento |
 | 9 | Aceita uma apresentação de 30 minutos com a nossa equipe? | Sim · Prefiro receber o material antes | **aceite de reunião** |
 | 10 | Posso falar com você pelo WhatsApp? | Sim · Não | consentimento |
@@ -72,3 +72,9 @@ Mais perguntas = mais filtro, menos leads. Candidatas que ajudam a separar inves
 | Já investiu em hotelaria, turismo ou negócios de experiência? | Sim, hoje invisto · Já investi · Nunca investi | experiência no setor |
 | Qual o melhor horário para falarmos com você? | Manhã · Tarde · Noite | taxa de contato |
 Total com as extras: 15 perguntas + contato. **Conferir o limite do formulário no Meta** (fontes secundárias citam 15 perguntas; o v3 anterior foi aceito com 12 + contato). Se o limite apertar, tirar "Qual o melhor horário" e "Qual a sua experiência com investimentos" (a de patrimônio cobre).
+
+## Atualização 30/11 · interesse em glamping, wellness ou os dois; landing dentro de Investidores
+- **Pergunta 7 reescrita:** "Em que você tem interesse em investir?" com **Glamping · Wellness · Nos dois**. O lead escolhe; "nos dois" cobre quem quer entrar em ambos (interpretação de "ele pode entrar nas duas"). Serve também para segmentar no ClickMax. Aparece também na landing (rascunho).
+- **Atenção:** "Glamping" como opção de investimento envolve as operações existentes/glamping (escopo ampliado em 30/11): **depende do parecer jurídico**. Se o parecer restringir, voltar a só Wellness.
+- **ClickMax (a ajustar quando o formulário for aprovado):** opções do campo "ZW Interesse" (`fa7087ec…`) hoje: "Wellness Retreat em Florianópolis / Expansão da Zion em outros destinos / Os dois"; trocar para Glamping / Wellness / Nos dois. Nenhum lead usa o campo.
+- **Hospedagem da landing:** dentro da área Investidores. A rota `/oportunidades` (Lovable) carrega `docs/investidores/index.html`; uma subpágina (ex.: `docs/investidores/wellness/`) exige link ou rota própria e **merge na `main` = publicado**. Nada feito; só com "aprovado" e parecer jurídico.
