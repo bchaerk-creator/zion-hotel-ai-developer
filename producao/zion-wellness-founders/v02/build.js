@@ -24,11 +24,11 @@ const cards=[
 // 01 convite · bolha inteira + WELLNESS gigante
 `<div class="b" style="inset:0;background:${M}"></div>
 <div class="b" id="big" style="left:0;top:0;width:1080px;height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="ey" style="font-size:16px;margin-bottom:6px">Oportunidade de investimento</div>
+<div class="ey" style="font-size:14px;margin-bottom:6px;color:${C};letter-spacing:.26em">Zion Wellness Retreat · Founders · Florianópolis | Santa Catarina</div>
 <div id="w" style="font-weight:800;font-size:196px;line-height:1;letter-spacing:-.02em;color:${GD};text-transform:uppercase;white-space:nowrap">Wellness</div>
-<div class="h" style="font-size:41px;line-height:1.14;color:${C};text-align:center;margin-top:10px;padding:0 70px;font-weight:600">Seja um investidor do próximo empreendimento em Florianópolis.</div></div>
+<div class="h" style="font-size:41px;line-height:1.14;color:${C};text-align:center;margin-top:10px;padding:0 70px;font-weight:600">No próximo empreendimento<br>em Florianópolis.</div></div>
 <img src="${U(FN)}/aerea-bolhas-piscina.jpg" class="b" style="left:400px;top:430px;width:680px;height:920px;object-fit:contain;background:#0c120a">
-${pn(64,470,300,840,`<div class="rule"></div><div class="ey" style="color:${C};font-size:15px;line-height:1.9;margin-top:22px">Florianópolis<br>Santa Catarina</div><div class="i" style="font-size:27px;line-height:1.28;color:${GD};margin-top:30px">Invista no futuro do bem-estar e da longevidade.</div><div style="flex:1"></div>${sig(C)}`)}`,
+<div class="b" id="side" style="left:36px;top:450px;width:350px;height:880px;display:flex;align-items:center;justify-content:center"><div style="writing-mode:vertical-rl;transform:rotate(180deg);font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:-.01em;font-size:118px;white-space:nowrap;text-align:center;height:870px;display:flex;flex-direction:column;justify-content:center"><span style="display:block;color:${GD};font-style:italic;font-weight:600">Seja um</span><span style="display:block;color:${C}">Sócio</span><span style="display:block;color:${GD}">Investidor</span></div></div>`,
 // 02 sócio fundador · foto à direita, borda diagonal
 `<div class="b" style="inset:0;background:${M}"></div>
 ${ph(N('floripa-banheira'),520,0,560,1350,'50% 50%','84px 0,100% 0,100% 100%,0 100%')}
