@@ -84,3 +84,10 @@ Total com as extras: 15 perguntas + contato. **Conferir o limite do formulário 
 - **Conteúdo:** contato (nome, telefone, e-mail, cidade, estado) + 12 perguntas: perfil, experiência, patrimônio, objetivo, faixa de aporte (7 faixas, de "menos de R$ 10 mil" a "acima de R$ 200 mil"), valor disponível, decisor, prazo, horizonte, interesse (Glamping/Wellness/Nos dois), aceite de reunião de 30 min, WhatsApp. Sem rentabilidade e sem a palavra "cota".
 - **Arquivado:** v1 `1687046443148836` (nunca ligado a anúncio; reversível com `set_lead_form_status` active).
 - **Pendente:** campos/tags no ClickMax para as novas respostas, opções do "ZW Interesse" (Glamping/Wellness/Nos dois), integração nativa (liga na UI) e teste com lead fictício; nenhum anúncio criado (teto R$ 0).
+
+## 30/11 · ClickMax preparado para o formulário v2 (nada ativado)
+Workspace `e87e8ba9…`, grupo de campos "Wellness Founders" (leads).
+- **Campos atualizados (sem uso por nenhum lead):** ZW Interesse `fa7087ec…` (Glamping / Wellness / Nos dois), ZW Faixa de investimento `d4afa4a2…` (7 faixas), ZW Perfil `0d439dd1…` (5 opções), ZW Prazo `4f37f34a…` (renomeado "ZW Prazo para decidir", 4 opções).
+- **Campos criados:** zw_experiencia `de68e7fa…`, zw_patrimonio `fad88bf6…`, zw_objetivo `8f27b2ad…`, zw_disponivel `30f443c3…`, zw_decisor `b62462d1…`, zw_horizonte `19157cd0…`, zw_aceita_reuniao `b78d6c44…`, zw_classe `5b87755e…` (A+/A/B/C/Curioso, calculada).
+- **Tags criadas:** ZW_CLASSE_A_PLUS `382fadc8…`, ZW_CLASSE_A `84f7df5f…`, ZW_CLASSE_B `471b5973…`, ZW_CLASSE_C `0e725e21…`, ZW_CLASSE_CURIOSO `c50ce61d…`.
+- **Pendente:** integração nativa "Formulários de anúncio" (Bruno liga na UI) mapeando as perguntas do form `1716503039808024` aos campos; fluxo (rascunho) que calcula a classe e aplica a tag; renomear/ajustar etapa 2 e a tag `ZW_TICKET_50K_MAIS` quando o mínimo comercial for definido; teste com lead fictício.
