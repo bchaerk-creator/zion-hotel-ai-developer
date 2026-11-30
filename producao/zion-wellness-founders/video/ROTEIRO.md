@@ -1,4 +1,4 @@
-# Vídeo do carrossel · Zion Wellness Club (30/11/2026)
+# Vídeo do carrossel · Zion Wellness Club (30/11/2026) · V2
 1080×1350 (4:5), 1m33, MP4 H.264 + AAC. Cenas = os 10 cards do carrossel, na ordem; fechamento com a marca (logo empilhada). Narração: voz Fernanda (ClickMax, `clickmax/voice`), 12% mais rápida. Legendas em `zion-wellness-club-carrossel.srt` (para subir no Meta; não queimadas na imagem, porque o texto não vai sobre os cards).
 Sem promessa de retorno; dado de mercado só qualitativo (sem número do GWI, ainda não conferido na fonte). Projeto em desenvolvimento.
 
@@ -12,5 +12,8 @@ Sem promessa de retorno; dado de mercado só qualitativo (sem número do GWI, ai
 7. [052.9s] Não estamos começando do zero. A Zion já opera glamping desde 2020, e agora está em expansão.
 8. [059.6s] Um destino para todas as estações do ano. Saunas, ofurôs, imersão fria, massagens, yoga e meditação.
 9. [068.8s] Estamos selecionando empresários e investidores que queiram conhecer a possibilidade de participar do próximo capítulo da Zion. Mais do que investir: fazer parte.
-10. [078.8s] Preencha o formulário e conheça o projeto. Zion Wellness Club. Natural Retreat. Projeto em desenvolvimento, sem garantia de resultado.
+10. [078.8s] Preencha o formulário e conheça o projeto. Zion Wellness Club. Natural Retreat. Projeto em desenvolvimento.
 11. [088.8s] Fechamento: logo, "Preencha o formulário e conheça o projeto", endereço da landing e aviso (Projeto em desenvolvimento, sem garantia de resultado).
+
+## V2
+Sem a frase "garantia de resultado" na fala, na tela e na legenda. Letras interativas: legenda que acende palavra a palavra com a locução (karaokê), em faixa sólida abaixo do card, nunca sobre a foto. Trilha original (acordes suaves e sinos, gerada por código, sem direito autoral) em `zion-wellness-club-trilha-original.mp3`; abaixa sozinha quando a voz fala.
