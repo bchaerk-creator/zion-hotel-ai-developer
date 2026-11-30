@@ -55,6 +55,15 @@ footer{padding:36px 20px;text-align:center;border-top:1px solid #2b3425;backgrou
 </head>
 <body>
 <header class="top"><img src="https://bchaerk-creator.github.io/zion-hotel-ai-developer/wellness-founders/brand/zwc-horizontal-verde.png" alt="Zion Wellness Club · Natural Retreat" style="width:min(340px,78vw);height:auto;object-fit:contain;margin:0 auto"><div class="it" style="font-size:18px;color:var(--c);font-weight:600;margin-top:6px">Seja um investidor</div></header>
+<!-- Aviso para quem acabou de enviar o formulário do Meta (?cadastro=ok): leva ao WhatsApp final -->
+<div id="okcad" hidden style="background:#F8F5EE;color:#262B27;padding:22px 20px;text-align:center;border-bottom:3px solid #B79A70">
+ <div style="max-width:720px;margin:0 auto">
+  <div style="font-size:26px;font-weight:700;line-height:1.2">Recebemos o seu cadastro.</div>
+  <p style="margin-top:8px;font-size:19px">Nossa equipe vai falar com você. Se preferir, fale agora pelo WhatsApp.</p>
+  <p style="margin-top:14px"><a id="okwa" class="btn" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+ </div>
+</div>
+
 
 <!-- 1 · Apresentação da oportunidade -->
 <section>
@@ -236,7 +245,7 @@ f.addEventListener("submit",function(e){
  if(!document.getElementById("lgpd").checked){err.textContent="Para continuar, autorize o contato.";return}
  var body={origem:"web",pagina:"/wellness-founders",consentimento_whatsapp:true,consentimento_em:new Date().toISOString(),nome:v("nome"),whatsapp:t,email:v("email")||null,interesse:v("interesse"),perfil:v("perfil"),faixa_aporte:v("faixa"),prazo:v("prazo"),utm:utm()};
  var msg="Olá! Me cadastrei como investidor no Zion Wellness Club. Meu interesse: "+body.interesse+". Gostaria de receber a apresentação.";
- var link="https://wa.me/"+CFG.WA+"?text="+encodeURIComponent(msg);
+ var link="https://wa.me/5548988729883?text="+encodeURIComponent(msg);
  function pronto(){f.innerHTML='<h3 style="margin:0 0 8px">Obrigado, '+body.nome.split(/\s+/)[0].replace(/[<>&"]/g,"")+'.</h3><p class="note" style="opacity:1">Recebemos seu cadastro. Fale agora com a equipe pelo WhatsApp para agendar a apresentação.</p><a class="btn" id="wa" href="'+link+'" target="_blank" rel="noopener">Falar no WhatsApp</a>'}
  if(v("site")){return pronto()}
  window.__ultimoEnvio=body;
@@ -244,6 +253,8 @@ f.addEventListener("submit",function(e){
  fetch(CFG.ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),keepalive:true}).then(function(r){if(r.ok)pronto();else err.textContent="Não foi possível enviar agora. Tente de novo."}).catch(function(){err.textContent="Não foi possível enviar agora. Tente de novo."});
 });
 })();
+
+(function(){try{if(/[?&]cadastro=ok(&|$)/.test(location.search)){var b=document.getElementById("okcad"),a=document.getElementById("okwa");a.href="https://wa.me/5548988729883?text="+encodeURIComponent("Olá! Acabei de enviar o formulário do Zion Wellness Club e gostaria de conversar com a equipe.");b.hidden=false}}catch(e){}})();
 </script>
 </body>
 </html>
