@@ -13,7 +13,7 @@ Sem promessa de retorno; dado de mercado só qualitativo (sem número do GWI, ai
 8. [059.6s] Um destino para todas as estações do ano. Saunas, ofurôs, imersão fria, massagens, yoga e meditação.
 9. [068.8s] Estamos selecionando empresários e investidores que queiram conhecer a possibilidade de participar do próximo capítulo da Zion. Mais do que investir: fazer parte.
 10. [078.8s] Preencha o formulário e conheça o projeto. Zion Wellness Club. Natural Retreat. Projeto em desenvolvimento.
-11. [088.8s] Fechamento: logo, "Preencha o formulário e conheça o projeto", endereço da landing e aviso (Projeto em desenvolvimento, sem garantia de resultado).
+11. [088.8s] Fechamento: logo, "Preencha o formulário e conheça o projeto", endereço da landing e aviso (Projeto em desenvolvimento).
 
 ## V2
 Sem a frase "garantia de resultado" na fala, na tela e na legenda. Letras interativas: legenda que acende palavra a palavra com a locução (karaokê), em faixa sólida abaixo do card, nunca sobre a foto. Trilha original (acordes suaves e sinos, gerada por código, sem direito autoral) em `zion-wellness-club-trilha-original.mp3`; abaixa sozinha quando a voz fala.
