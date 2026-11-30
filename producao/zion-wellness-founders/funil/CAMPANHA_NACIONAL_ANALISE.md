@@ -98,3 +98,11 @@ Conta Zion Collection 2 `1271873041294684`, página `576944608845537`.
 - **Anúncios (10, imagem única, pausados, botão "Saiba mais"):** cards 01–10 do V02, ids `120250632926060016`, `…926360016`, `…926900016`, `…927380016`, `…927660016`, `…928120016`, `…929130016`, `…929630016`, `…929760016`, `…930040016`. Card 11 (CTA) não subido. Texto principal: "Seja um investidor no Zion Wellness Retreat, em Florianópolis… spa, relax, longevidade e recovery… Projeto em desenvolvimento, sem garantia de resultado."
 - **Carrossel:** o Meta recusou o formato carrossel com formulário (erro de tipo de CTA), por isso cada card virou um anúncio (como pede o CLAUDE.md §6).
 - **Pendente:** UTMs nos anúncios (a integração nativa grava campanha/anúncio por nome); revisão do Meta pode exigir categoria especial; ativar só com "aprovado".
+
+## 30/11 (noite) · RENOMEADO PARA "ZION WELLNESS CLUB" (decisão de Bruno; tudo continua PAUSADO)
+- **Cards e landing:** "Zion Wellness Retreat" → "Zion Wellness Club" nos 11 cards e na landing (`docs/wellness-founders/`). Aviso na landing: "projeto para investidores, não uma associação nem um clube de benefícios" (para não confundir com o Zion Glamping Club e o Clube de membros; sujeito ao parecer jurídico).
+- **Meta, formulário novo:** v3 `2236502263939294` "ZION WELLNESS CLUB | v3 investidores (30/11)" (mesmas 12 perguntas; cartão de abertura com o aviso). v2 `1716503039808024` arquivado (reversível); v1 já estava arquivado.
+- **Meta, anúncios novos (11, pausados, "Saiba mais", formulário v3):** cards 01–11, ids `120250632988160016`, `…990010016`, `…990560016`, `…990710016`, `…990950016`, `…991420016`, `…993450016`, `…993520016`, `…993640016`, `…994040016`, `…994310016`. Os 10 anúncios antigos (nome "Retreat") foram **arquivados**.
+- **Campanha** `120250632882120016` renomeada "ZWC | WELLNESS CLUB | NACIONAL | V02 (30/11)"; conjunto `120250632884180016` (R$ 30/dia, pausado) mantido.
+- **ClickMax:** o mapeamento das perguntas continua valendo (as chaves do formulário v3 são as mesmas); integração nativa deve apontar para o v3.
+- **Rota:** `/wellness-founders` (mantida; pasta `docs/wellness-founders/`).
