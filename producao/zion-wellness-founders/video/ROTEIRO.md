@@ -1,4 +1,4 @@
-# Vídeo do carrossel · Zion Wellness Club (30/11/2026) · V2
+# Vídeo do carrossel · Zion Wellness Club (30/11/2026) · V3
 1080×1350 (4:5), 1m33, MP4 H.264 + AAC. Cenas = os 10 cards do carrossel, na ordem; fechamento com a marca (logo empilhada). Narração: voz Fernanda (ClickMax, `clickmax/voice`), 12% mais rápida. Legendas em `zion-wellness-club-carrossel.srt` (para subir no Meta; não queimadas na imagem, porque o texto não vai sobre os cards).
 Sem promessa de retorno; dado de mercado só qualitativo (sem número do GWI, ainda não conferido na fonte). Projeto em desenvolvimento.
 
@@ -17,3 +17,6 @@ Sem promessa de retorno; dado de mercado só qualitativo (sem número do GWI, ai
 
 ## V2
 Sem a frase "garantia de resultado" na fala, na tela e na legenda. Letras interativas: legenda que acende palavra a palavra com a locução (karaokê), em faixa sólida abaixo do card, nunca sobre a foto. Trilha original (acordes suaves e sinos, gerada por código, sem direito autoral) em `zion-wellness-club-trilha-original.mp3`; abaixa sozinha quando a voz fala.
+
+## V3
+Trilha trocada por uma paisagem sonora de natureza: pássaros (sabiá, trinados, assobios), água corrente, vento suave e um pad calmo por baixo (`zion-wellness-club-trilha-natureza.mp3`). Sons sintetizados por código (sem gravações de terceiros, sem direito autoral); abaixa sozinha quando a voz fala.
