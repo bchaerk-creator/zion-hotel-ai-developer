@@ -91,3 +91,11 @@ Workspace `e87e8ba9…`, grupo de campos "Wellness Founders" (leads).
 - **Campos criados:** zw_experiencia `de68e7fa…`, zw_patrimonio `fad88bf6…`, zw_objetivo `8f27b2ad…`, zw_disponivel `30f443c3…`, zw_decisor `b62462d1…`, zw_horizonte `19157cd0…`, zw_aceita_reuniao `b78d6c44…`, zw_classe `5b87755e…` (A+/A/B/C/Curioso, calculada).
 - **Tags criadas:** ZW_CLASSE_A_PLUS `382fadc8…`, ZW_CLASSE_A `84f7df5f…`, ZW_CLASSE_B `471b5973…`, ZW_CLASSE_C `0e725e21…`, ZW_CLASSE_CURIOSO `c50ce61d…`.
 - **Pendente:** integração nativa "Formulários de anúncio" (Bruno liga na UI) mapeando as perguntas do form `1716503039808024` aos campos; fluxo (rascunho) que calcula a classe e aplica a tag; renomear/ajustar etapa 2 e a tag `ZW_TICKET_50K_MAIS` quando o mínimo comercial for definido; teste com lead fictício.
+
+## 30/11 · Decisões de Bruno (perguntas de escolha)
+- **Mínimo comercial = R$ 30 mil** (`MINIMO_COMERCIAL` = 30.000): faixa ≥ R$ 30 mil entra em A/B; abaixo vira C. A+ continua ≥ R$ 100 mil.
+- **Fluxo de classificação:** tag + preenchimento de "ZW Classe" + tarefa de contato humano para A+ e A; **nenhuma mensagem automática** ao lead. Rascunho, desligado.
+- **Campanha:** só público campeão, pausada, teto R$ 0 (a montar).
+- **Publicação da landing:** resposta recebida foi "Glamping/wellness founders" (a confirmar: nome da rota? ou pergunta sobre o parecer?). Nada publicado.
+- **Feito no ClickMax:** tag `ZW_TICKET_50K_MAIS` → `ZW_TICKET_30K_MAIS`; `ZW_TICKET_ABAIXO_50K` → `ZW_TICKET_ABAIXO_30K`; etapa 2 → "Qualificado · a partir de R$ 30 mil"; etapa 7 → "Abaixo de R$ 30 mil · nutrir".
+- **Fluxo ainda NÃO criado:** a condição por campo personalizado (leadFilter) exige o nome exato do campo no motor; só dá para confirmar com um lead real de teste. Gatilho previsto: "Tag aplicada" `ZW_NOVO_LEAD` (`crm.tag.lead.apply.v1`).
