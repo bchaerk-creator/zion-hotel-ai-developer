@@ -1,0 +1,35 @@
+:root{
+  /* Zion Wellness Club · design tokens V1 */
+  --zwc-forest: #243D32;
+  --zwc-moss: #68775B;
+  --zwc-sand: #E7DDCB;
+  --zwc-wood: #B79A70;
+  --zwc-offwhite: #F8F5EE;
+  --zwc-charcoal: #262B27;
+  --zwc-forest-deep: #17271F;
+  --zwc-moss-light: #9AA68E;
+  --zwc-sand-light: #F1EBDD;
+  --zwc-wood-deep: #8E744F;
+  --zwc-stone: #8A8D86;
+  --zwc-glacier: #A9BFC0;
+  /* Cores oficiais Zion (referência de endosso) */
+  --zion-tan: #9A805B;
+  --zion-creme_novo: #FCF7F1;
+  --zion-preto: #040605;
+  --zion-musgo: #1B2117;
+  --zion-creme: #FEF5F0;
+  --zion-areia: #DED6BF;
+  --zion-terra: #8B714E;
+  --zion-champanhe: #C9B37E;
+  --zwc-bg: var(--zwc-offwhite);
+  --zwc-fg: var(--zwc-charcoal);
+  --zwc-brand: var(--zwc-forest);
+  --zwc-accent: var(--zwc-wood);
+  --zwc-font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --zwc-font-text: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --zwc-font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --zwc-radius-arch: 999px 999px 0 0;
+  --zwc-space-1: 4px; --zwc-space-2: 8px; --zwc-space-3: 16px; --zwc-space-4: 24px; --zwc-space-5: 40px; --zwc-space-6: 64px; --zwc-space-7: 104px;
+  --zwc-line: 1px solid rgba(36,61,50,.18);
+}
+@media (prefers-color-scheme: dark){:root{--zwc-bg: var(--zwc-forest);--zwc-fg: var(--zwc-offwhite);--zwc-brand: var(--zwc-sand);}}
