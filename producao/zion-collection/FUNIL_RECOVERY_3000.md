@@ -61,7 +61,7 @@ Lido pelos nomes e pastas do repositório. **Não abri os vídeos nem os PDFs**;
 4. **Dossiê de exemplo com identidade oficial** (o D1 usa fontes e cores fora da paleta; sem logo, sem foto) [E, auditoria 28/11].
 5. **Três modelos de WhatsApp novos**, aprovados pelo Meta: reativação (`zc47_reativacao_lead`, em rascunho), "qual é a sua maior dificuldade" (pergunta com botões), "mostrar um exemplo" (envio do material). Os aprovados hoje (`zc47_retomar_24h`, `zc47_pix_pendente` etc.) servem à recuperação, não à reativação fria.
 6. **Convite ao webinário:** ligar o módulo ou usar aula ao vivo por link; data, tema e gravação definidos por Bruno.
-7. **Regra oficial da sessão estratégica** (decisão 1 de `BELA_MAQUINA_VENDAS_47.md`): sem ela, o passo 6 não pode ser enviado.
+7. ~~Regra oficial da sessão estratégica~~ **Já definida:** Bruno aprovou a regra em 28/11 e ela está na Bela ativa (quem concluir integralmente a estruturação pode agendar sessão estratégica, mediante agendamento e disponibilidade; não é mentoria; investimento e parceria não são garantidos). Eu a tratei como pendente por ter lido `BELA_MAQUINA_VENDAS_47.md`, que é anterior. Correção feita em 30/11.
 
 ## 7. Jornada (versão do fluxo rascunho)
 Passo 0: elegibilidade → sorteio A/B/C → 1 reativação → (24 h) 2 identificar a dificuldade → (24 h) 3 demonstração → (24 h) 4 dossiê de exemplo → (24 h) 5 benefícios profissionais → (24 h) 6 avaliação pela Zion (só grupo C, após regra definida) → (24 h) 7 conversão R$ 47 → 8 recuperação de checkout → 9 convite ao webinário (só interessado que não comprou).
@@ -70,8 +70,8 @@ Passo 0: elegibilidade → sorteio A/B/C → 1 reativação → (24 h) 2 identif
 
 **Recuperação de checkout (passo 8)** é um fluxo **separado**, por evento de carrinho abandonado e Pix expirado da oferta `668391e7`, com os modelos já aprovados; hoje o fluxo `477b7177…` só aplica etiqueta. O passo 8 do rascunho é apenas um lembrete do desenho.
 
-## 8. Instruções complementares para a Bela (proposta; **não** gravadas no agente)
-Acrescentar ao agente oficial `a8a076d4…`, só com "aprovado":
+## 8. Instruções complementares para a Bela · **GRAVADAS em 30/11 (aprovado por Bruno)**
+Seção `DEMONSTRAÇÃO DE VALOR` acrescentada à persona da Bela oficial `a8a076d4…` (o resto do texto e as regras de passagem para a equipe ficaram idênticos; efeito imediato nas conversas). Conteúdo:
 1. Não venda só o acesso. Venda o conhecimento, o direcionamento e a capacidade de organizar profissionalmente um projeto hoteleiro.
 2. Demonstre antes de ofertar: sempre mostre um material que responda à dúvida atual antes de falar de preço.
 3. Se o cliente não vê valor, pergunte e identifique qual benefício ainda não percebeu (entregável, direcionamento, organização profissional) e mostre só esse.
@@ -79,7 +79,7 @@ Acrescentar ao agente oficial `a8a076d4…`, só com "aprovado":
 5. Antes das condições: confirme preço (R$ 47), periodicidade (pagamento único), formas (Pix ou cartão à vista), reembolso de 7 dias e o entregável (Meu Projeto Hoteleiro).
 6. Exemplo de dossiê é sempre "exemplo fictício".
 7. Pare ao primeiro "não quero receber" e passe para a equipe quando o lead pedir atendimento humano.
-8. Mantidos os ajustes pendentes de `BELA_MAQUINA_VENDAS_47.md` (link oficial, nome do entregável, regra da sessão).
+8. O link oficial, o nome "Meu Projeto Hoteleiro" e a regra da sessão já estavam na Bela desde 28/11.
 
 ## 9. Teste comercial A/B/C
 | Grupo | Narrativa | Material |
@@ -102,8 +102,7 @@ Acrescentar ao agente oficial `a8a076d4…`, só com "aprovado":
 ## 11. Precisa de "aprovado" de Bruno (nada disso foi feito)
 1. O desenho em geral e a ordem dos passos.
 2. Os textos dos três grupos e dos três modelos novos; enviar os modelos ao Meta.
-3. A regra da sessão estratégica.
-4. Atualizar as instruções da Bela (seção 8).
+3. ~~Regra da sessão~~ e ~~instruções da Bela~~: **feitas** (seção 8).
 5. Montar no editor as condições e o Randomizer; ligar os envios; escolher a primeira fatia (sugestão: 200 contatos elegíveis, 1/3 por grupo) e o horário.
 6. Data e formato do webinário.
 7. Qualquer disparo real, e qualquer ativação do fluxo.
