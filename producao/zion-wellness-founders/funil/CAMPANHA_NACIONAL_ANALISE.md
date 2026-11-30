@@ -89,3 +89,12 @@ Tamanhos globais (exceto onde indicado). **Não existe critério de "longevidade
 | Prefere bens de valor médio e alto **no Brasil** (A+B+C) | comportamento | `6110813675983` | 46–54 mi (Brasil) |
 **Leitura:** são públicos de **consumo** (quem gosta de spa e sauna), não de investidor. Sozinhos trazem lead barato e pouco qualificado. Uso recomendado: **como estreitamento** (grupo E do Meta) cruzado com investidor/empresário, ou como conjunto de teste separado. Cargos "Wellness Coach/Director" atraem **operadores e profissionais**, que querem trabalhar ou vender serviço, não investir.
 **Conjunto F proposto ("nicho do negócio"):** grupo 1 = Glamping OU Wellness SPA OU Sauna OU Administradores de páginas de viagens e turismo OU Hotelaria (formação); **E** grupo 2 = interesses de investidor OU Empresário/pequeños empresarios. Brasil, 25–65. Esperar público pequeno; testar.
+
+## 30/11 · CAMPANHA CRIADA NO META (tudo PAUSADO; Bruno autorizou R$ 30; ativar só com "aprovado")
+Conta Zion Collection 2 `1271873041294684`, página `576944608845537`.
+- **Campanha:** `120250632882120016` "ZWR | FOUNDERS | NACIONAL | V02 (30/11)", objetivo Leads, pausada.
+- **Conjunto:** `120250632884180016` "ZWR | Público campeão · Brasil 25-65", pausado, **R$ 30/dia** (3000 centavos; "R$ 30" lido como diária), destino "no anúncio" (formulário), otimização LEAD_GENERATION, Advantage+ desligado. Público: Brasil (mora ou esteve há pouco), 25–65, um grupo: interesse Investimentos imobiliários, cargo Empresário, comportamentos Viajantes internacionais frequentes e iPhone 14 recente. Sem exclusões de listas (a definir). Sem categoria especial declarada (a confirmar com o jurídico/Meta).
+- **Formulário:** v2 `1716503039808024`.
+- **Anúncios (10, imagem única, pausados, botão "Saiba mais"):** cards 01–10 do V02, ids `120250632926060016`, `…926360016`, `…926900016`, `…927380016`, `…927660016`, `…928120016`, `…929130016`, `…929630016`, `…929760016`, `…930040016`. Card 11 (CTA) não subido. Texto principal: "Seja um investidor no Zion Wellness Retreat, em Florianópolis… spa, relax, longevidade e recovery… Projeto em desenvolvimento, sem garantia de resultado."
+- **Carrossel:** o Meta recusou o formato carrossel com formulário (erro de tipo de CTA), por isso cada card virou um anúncio (como pede o CLAUDE.md §6).
+- **Pendente:** UTMs nos anúncios (a integração nativa grava campanha/anúncio por nome); revisão do Meta pode exigir categoria especial; ativar só com "aprovado".
