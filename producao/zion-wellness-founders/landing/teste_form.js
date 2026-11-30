@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');const path=require('path');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:844}});
+const reqs=[];p.on('request',r=>{if(!r.url().startsWith('file:'))reqs.push(r.url())});
+await p.goto('file://'+path.join(__dirname,'index.html?utm_source=meta&utm_campaign=teste'));
+const out={};
+await p.click('#env');out.vazio=await p.textContent('#err');
+await p.fill('#nome','Maria Teste (dados fictícios)');await p.fill('#fone','(48) 98872-9883');
+await p.selectOption('#interesse','Wellness');await p.selectOption('#perfil','Empresário');await p.selectOption('#faixa','R$ 50 a 100 mil');await p.selectOption('#prazo','1 a 3 meses');
+await p.click('#env');out.semLgpd=await p.textContent('#err');
+await p.check('#lgpd');await p.fill('#fone','123');await p.click('#env');out.foneRuim=await p.textContent('#err');
+await p.fill('#fone','(48) 98872-9883');await p.click('#env');
+out.wa=await p.getAttribute('#wa','href');out.body=await p.evaluate(()=>window.__ultimoEnvio);out.reqs=reqs;
+await p.screenshot({path:path.join(__dirname,'preview-form-ok.png')});
+console.log(JSON.stringify(out,null,1));await b.close()})();
