@@ -48,6 +48,7 @@ Regras que não mudam: não duplicar agentes, fluxos, integrações ou campanhas
 | Bela · Investidores | `ac23f31d…` | ativa, sem posto | operação Investors |
 | Jornada 24h Bela | `b1961186-86a0-4081-90e6-476c0a4340e0` | **rascunho** | D0 WA → +30m e-mail → +2h WA → +8h e-mail → +23h WA; gatilho = 3 etiquetas de formulário; falta montar interrupções antes de cada envio |
 | Bela 2h (reserva) | `86f796b7…` | rascunho | **não ativar junto** |
+| ZION RECOVERY 3000 \| DO TERRENO AO PROJETO | `662a8649-32ca-4de7-9e6c-1ec32a032f7e` | **rascunho** (30/11, sessão Funil Zion), entrada manual, sem envios | etiquetas `RECOVERY3000 \| GRUPO A/B/C` (`07279579…`, `f44d73fe…`, `414299e5…`); detalhes em `FUNIL_RECOVERY_3000.md`; condições e Randomizer a montar no editor; **não ativar sem "aprovado"** |
 | Pagamento confirmado R$ 47 | `8314da1c…` | ativo | etiqueta `98a59958…` + alerta + tarefa |
 | Não concluiu (carrinho/Pix) | `477b7177…` | ativo | só etiqueta |
 | Funil Zion / etapa Leads de hoje | `40529cf1…` / `50d19a87…` | — | destino dos leads |
