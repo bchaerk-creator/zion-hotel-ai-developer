@@ -112,3 +112,6 @@ Pausados em 28/11: vídeo campeão novo `120250620556550016`, Carrossel 8 cards 
 - Bela atualizada; jornada, recuperação e modelos novos **desligados** até teste de ponta a ponta e "aprovado".
 - Meu Projeto Hoteleiro demonstrativo: em geração a partir da plataforma real (`docs/p/adbc67069af26ae0/meu-projeto-hoteleiro/`).
 - Detalhes: `club-97/zc47-frio/leads-inscricao/` (RECUPERACAO_CAMPEOES.md, BELA_MAQUINA_VENDAS_47.md).
+
+## Vídeos Zion Investors (30/11, rascunho)
+Três anúncios de captação de sócios (V01 autoridade, V02 dois mercados, V03 capital + experiência) produzidos em `producao/zion-collection/ZION_COLLECTION_INVESTORS_CAMPANHA/` (ver `RELATORIO_QA.md`). Nenhuma campanha, anúncio ou formulário foi alterado. Publicação só após "aprovado" de Bruno e validação jurídica.

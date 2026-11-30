@@ -170,7 +170,7 @@ def plan(key, spans, total, ctx):
         photo(S[1] - 0.2, S[2] - 0.2, 'operacoes/op08.webp', z=(1.0, 1.12))
         photo(S[2] - 0.2, S[2] + 0.45 * (E[2] - S[2]), 'operacoes/op07.webp', z=(1.0, 1.1))
         photo(S[2] + 0.45 * (E[2] - S[2]), S[3] - 0.2, 'store/dentro.webp', z=(1.0, 1.1))
-        ov.append(Over('list', 'DESENVOLVIMENTO|POSICIONAMENTO\nDE MARCA|COMERCIALIZAÇÃO|ATENDIMENTO|GESTÃO HOTELEIRA',
+        ov.append(Over('list', 'DESENVOLVIMENTO|POSICIONAMENTO DE MARCA|COMERCIALIZAÇÃO|ATENDIMENTO|GESTÃO HOTELEIRA',
                        S[2] + 0.55 * (E[2] - S[2]), E[2] + 0.5, y=0.42, scrim=0.42))
         card(S[3] - 0.2, S[4] - 0.2, 'circuits', tag=None)
         photo(S[4] - 0.2, S[5] - 0.2, 'operacoes/op11.webp', z=(1.14, 1.0))

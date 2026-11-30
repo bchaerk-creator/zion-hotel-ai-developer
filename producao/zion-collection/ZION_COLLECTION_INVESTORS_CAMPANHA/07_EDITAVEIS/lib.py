@@ -639,7 +639,7 @@ def draw_overlay(frame, o, t, ctx):
             a = min(ease((t - ti) / 0.5), ease((o.t1 - t) / 0.5))
             if a <= 0:
                 continue
-            lay = text_layer(it, 'cormorant', 60 * rs, C['cream'], 5 * rs, W * 0.88, 600, shadow=0.8)
+            lay = text_layer(it, 'cormorant', 54 * rs, C['cream'], 4 * rs, W * 0.94, 600, shadow=0.8)
             y = H * kw.get('y', 0.40) + (i - (n - 1) / 2) * 92 * rs
             blit(frame, lay, W / 2, y + (1 - ease_out((t - ti) / 0.6)) * 14 * rs, a)
     elif o.kind == 'sub':
