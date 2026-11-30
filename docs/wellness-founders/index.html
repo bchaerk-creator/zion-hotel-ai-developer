@@ -39,6 +39,12 @@ label{font-family:A,Arial,sans-serif;font-size:14px;font-weight:600;display:grid
 input,select{font:inherit;font-size:17px;padding:14px;border-radius:4px;border:1px solid #556048;background:var(--c);color:var(--m)}
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px}
 footer{padding:36px 20px;text-align:center;border-top:1px solid #2b3425}
+.fut .stat b{color:var(--c)}.fut .stat span{color:var(--c)}.fut .stat{border-left-color:var(--g)}
+.stats{display:grid;gap:14px;margin-top:8px}
+.stat{border-left:3px solid var(--t);padding:6px 0 6px 18px}
+.stat b{display:block;font-size:clamp(34px,8vw,56px);line-height:1;color:var(--m);font-weight:800}
+.stat span{display:block;font-family:A,Arial,sans-serif;font-size:15px;line-height:1.4;margin-top:6px;color:var(--m)}
+@media(min-width:860px){.stats{grid-template-columns:1fr 1fr 1fr}}
 @media(min-width:860px){
  section{padding:96px 40px}
  .in.two{grid-template-columns:1fr 1fr;align-items:center;gap:64px}
@@ -85,7 +91,12 @@ footer{padding:36px 20px;text-align:center;border-top:1px solid #2b3425}
    <h2 style="margin-top:14px">Invista no mercado de experiências, longevidade e bem&#8209;estar.</h2><div class="rule"></div>
    <p>Empreendimentos conectados à saúde, ao wellness, à natureza e à longevidade ganham cada vez mais espaço no Brasil e no mundo. Spa, relax, longevidade e recovery (recuperação), na natureza.</p>
    <p class="it" style="margin-top:18px;font-size:26px;font-weight:700">E você tem a oportunidade de fazer parte desse movimento.</p>
-   <!-- DADO DE MERCADO COM FONTE: pendente de confirmação (GWI / Sebrae). Sem superlativo ("o que mais cresce") e sem projeção de retorno. -->
+   <div class="stats">
+    <div class="stat"><b>US$ 6,8 trilhões</b><span>Tamanho da economia global do bem-estar em 2024, com alta de 7,9% sobre 2023.</span></div>
+    <div class="stat"><b>US$ 96 bilhões</b><span>Economia do bem-estar no Brasil em 2022, a 12ª maior do mundo.</span></div>
+    <div class="stat"><b>+18,2%</b><span>Crescimento da economia do bem-estar no Brasil entre 2020 e 2022.</span></div>
+   </div>
+   <p class="note" style="margin-top:14px">Fonte: Global Wellness Institute (estimativas do próprio instituto: Global Wellness Economy Monitor 2025 e Country Rankings: Brasil, 2022). Dados de mercado não são promessa de resultado para este empreendimento.</p>
   </div>
   <div class="duo"><div class="ph tall"><img src="https://bchaerk-creator.github.io/zion-hotel-ai-developer/wellness-founders/img/mercado-yoga.jpg" alt="Yoga na floresta"></div><div class="ph tall"><img src="https://bchaerk-creator.github.io/zion-hotel-ai-developer/wellness-founders/img/mercado-imersao.jpg" alt="Imersão fria"></div></div>
  </div>
@@ -122,17 +133,21 @@ footer{padding:36px 20px;text-align:center;border-top:1px solid #2b3425}
 </section>
 
 <!-- 6 · O futuro empreendimento -->
-<section>
+<section class="fut">
  <div class="in">
   <div>
    <div class="ey">O futuro empreendimento</div>
    <h2 style="margin-top:14px">Um destino para todas as estações do ano.</h2>
-   <p class="lead it gold" style="margin-top:14px">Conheça o que estamos planejando construir:</p>
+   <p class="lead it gold" style="margin-top:14px">Estruturas planejadas para execução em breve:</p>
   </div>
   <div class="duo" style="grid-template-columns:1fr 1fr 1fr"><div class="ph tall"><img src="https://bchaerk-creator.github.io/zion-hotel-ai-developer/wellness-founders/img/futuro-sauna.jpg" alt="Sauna"></div><div class="ph tall"><img src="https://bchaerk-creator.github.io/zion-hotel-ai-developer/wellness-founders/img/futuro-ofuro.jpg" alt="Ofurô" style="object-position:30% 50%"></div><div class="ph tall"><img src="https://bchaerk-creator.github.io/zion-hotel-ai-developer/wellness-founders/img/futuro-massagem.jpg" alt="Espaço de massagens"></div></div>
-  <ul class="list"><li>Piscina aquecida parcialmente coberta</li><li>Saunas seca e úmida</li><li>Circuito de imersão fria</li><li>Ofurôs</li><li>Espaço de massagens</li><li>Yoga e meditação</li><li>Wellness Bar &amp; Lounge</li></ul>
+  <div class="stats" style="margin-top:0">
+   <div class="stat"><b style="font-size:26px">Água e calor</b><span>Piscina aquecida parcialmente coberta, saunas seca e úmida e ofurôs.</span></div>
+   <div class="stat"><b style="font-size:26px">Recuperação</b><span>Circuito de imersão fria e espaço de massagens.</span></div>
+   <div class="stat"><b style="font-size:26px">Movimento e convivência</b><span>Yoga e meditação, Wellness Bar &amp; Lounge.</span></div>
+  </div>
   <p class="lead gold" style="font-weight:600">Áreas de spa, relax, longevidade e recovery (recuperação), em meio à natureza.</p>
-  <p class="note">Imagens conceituais. Projeto em desenvolvimento. Os equipamentos apresentados estão sujeitos à validação final do projeto e do orçamento.</p>
+  <p class="note">Imagens conceituais. Projeto em desenvolvimento. Os equipamentos apresentados e o cronograma de execução estão sujeitos à validação final do projeto e do orçamento.</p>
  </div>
 </section>
 
