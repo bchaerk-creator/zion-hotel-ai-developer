@@ -233,6 +233,26 @@ def blurred_bg(im, W, H, key):
     return arr
 
 
+def blurred_bg_nc(im, W, H):
+    iw, ih = im.size
+    s = max(W / iw, H / ih)
+    cw, ch = W / s, H / s
+    box = ((iw - cw) / 2, (ih - ch) / 2, (iw + cw) / 2, (ih + ch) / 2)
+    cov = im.transform((W // 4, H // 4), Image.EXTENT, box, Image.BILINEAR).filter(ImageFilter.GaussianBlur(10))
+    return np.asarray(cov.resize((W, H), Image.BILINEAR)).astype(np.float32) * 0.62
+
+
+_ramp = {}
+
+
+def feather_nc(im):
+    if im.size not in _ramp:
+        _ramp[im.size] = feather_rgba(Image.new('RGB', im.size), 6).getchannel('A')
+    out = im.convert('RGBA')
+    out.putalpha(_ramp[im.size])
+    return out
+
+
 def render_image_frame(im, W, H, zoom, panx, pany, key, force=None):
     """Compõe imagem em canvas WxH; cover se proporção próxima, senão fit com fundo desfocado."""
     iw, ih = im.size
@@ -249,12 +269,12 @@ def render_image_frame(im, W, H, zoom, panx, pany, key, force=None):
     # fit: imagem ampliada para preencher mais a tela, com pan lateral; fundo desfocado completa
     boost = 1.6 if H >= W * 1.5 else (1.25 if H >= W * 0.9 else 1.0)
     s = min(W / iw, H / ih) * zoom * boost
-    bg = blurred_bg(im, W, H, key).copy()
+    bg = (blurred_bg_nc(im, W, H) if key is None else blurred_bg(im, W, H, key)).copy()
     cw, ch = W / s, H / s
     cx = iw / 2 + panx * max(iw - cw, 0) / 2
     cy = ih / 2 + pany * max(ih - ch, 0) / 2
     box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
-    fgsrc = _feather_cache(key, im)
+    fgsrc = feather_nc(im) if key is None else _feather_cache(key, im)
     fg = np.asarray(fgsrc.transform((W, H), Image.EXTENT, box, Image.BICUBIC)).astype(np.float32)
     a = fg[..., 3:4] / 255.0
     return bg * (1 - a) + fg[..., :3] * a
@@ -312,6 +332,55 @@ class ClipScene(Scene):
         p = ease(u / self.dur)
         z = self.z[0] + (self.z[1] - self.z[0]) * p
         return render_image_frame(im, ctx.W, ctx.H, z, 0, 0, ('clip', self.path, ctx.W, ctx.H, int(f)), None)
+
+
+class VideoScene(Scene):
+    """Trecho de vídeo real (ss = início no arquivo). Decodifica só o trecho, em resolução reduzida, e libera ao terminar."""
+
+    def __init__(self, t0, dur, path, ss=0.0, speed=1.0, z=(1.0, 1.07), pan=(-0.5, 0.5), fade=0.8):
+        super().__init__(t0, dur, fade)
+        self.path, self.ss, self.speed, self.z, self.pan = path, ss, speed, z, pan
+        self.frames = None
+        self.shape = None
+
+    def load(self, ctx):
+        if self.frames is not None:
+            return
+        pr = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                             'stream=width,height:stream_side_data=rotation', '-of', 'json', self.path],
+                            capture_output=True, text=True).stdout
+        import json as _j
+        st = _j.loads(pr)['streams'][0]
+        iw, ih = st['width'], st['height']
+        rot = abs(int((st.get('side_data_list') or [{}])[0].get('rotation', 0)))
+        if rot in (90, 270):
+            iw, ih = ih, iw
+        L = 1920 if ctx.wide else 1280
+        f = L / max(iw, ih)
+        ow, oh = int(iw * f) // 2 * 2, int(ih * f) // 2 * 2
+        need = self.dur * self.speed + 0.3
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{self.ss}', '-t', f'{need}', '-i', self.path, '-an', '-vf',
+                              f'fps={FPS},scale={ow}:{oh}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                             capture_output=True).stdout
+        n = len(raw) // (ow * oh * 3)
+        self.frames = np.frombuffer(raw, np.uint8)[:n * ow * oh * 3].reshape(n, oh, ow, 3)
+
+    def render(self, u, ctx):
+        self.load(ctx)
+        n = len(self.frames)
+        f = min(u * FPS * self.speed, n - 1)
+        i0 = int(f)
+        i1 = min(i0 + 1, n - 1)
+        a = f - i0
+        fr = (self.frames[i0].astype(np.float32) * (1 - a) + self.frames[i1].astype(np.float32) * a).astype(np.uint8)
+        im = Image.fromarray(fr)
+        p = ease(u / self.dur)
+        z = self.z[0] + (self.z[1] - self.z[0]) * p
+        px = self.pan[0] + (self.pan[1] - self.pan[0]) * p
+        out = render_image_frame(im, ctx.W, ctx.H, z, px, 0, None, None)
+        if u > self.dur + self.fade + 0.5:
+            self.frames = None
+        return out
 
 
 # ----- Fundo institucional com partículas em profundidade -----
