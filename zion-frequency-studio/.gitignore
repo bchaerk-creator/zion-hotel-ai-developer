@@ -1,0 +1,18 @@
+# mídia pesada fica fora do git (regenerável com pipeline/); o pacote ZIP completo é entregue à parte
+*.f32
+_work/
+experiences/*/*.wav
+experiences/*/*/*.wav
+!experiences/ocean_frequency/demo_60s/music_master.wav
+experiences/*/master_4k.mp4
+experiences/*/*/master_4k.mp4
+experiences/*/fulldome_experimental.mp4
+experiences/*/*/fulldome_experimental.mp4
+experiences/*/master_fullhd.mp4
+experiences/*/demo_60s/master_fullhd.mp4
+!experiences/ocean_frequency/demo_60s/master_fullhd.mp4
+dist/
+
+# 30 min: versões leves de reprodução ficam só no ZIP completo
+experiences/ocean_frequency/music_master.mp3
+experiences/ocean_frequency/music_master.m4a

@@ -1,0 +1,2605 @@
+{
+ "amazon_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": false
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 39.3,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0112,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.021,
+     "media": 0.01053,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.357,
+     "max": 0.548
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 5.1,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0115,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.019,
+     "media": 0.00779,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.241,
+     "max": 0.476
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 9.6,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0108,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0176,
+     "media": 0.00669,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.239,
+     "max": 0.478
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 10.3,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.015,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0222,
+     "media": 0.01027,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.22,
+     "max": 0.543
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "amazon_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 25,
+    "erros": []
+   },
+   {
+    "arquivo": "amazon_frequency/sensory_timeline.json",
+    "eventos": 26,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -32.42,
+    "rms_medio_dBFS": -53.59,
+    "max_degrau_1s_dB": 16.6,
+    "centroide_Hz": 1356,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.43,
+    "energia_>6kHz_%": 0.255,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -9.01,
+    "rms_medio_dBFS": -30.47,
+    "max_degrau_1s_dB": 17.59,
+    "centroide_Hz": 315,
+    "energia_<60Hz_%": 0.01,
+    "energia_60-250Hz_%": 26.88,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -7.9,
+    "rms_medio_dBFS": -29.32,
+    "max_degrau_1s_dB": 17.11,
+    "centroide_Hz": 1110,
+    "energia_<60Hz_%": 0.01,
+    "energia_60-250Hz_%": 21.69,
+    "energia_>6kHz_%": 5.009,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -16.97,
+    "rms_medio_dBFS": -37.0,
+    "max_degrau_1s_dB": 14.42,
+    "centroide_Hz": 4950,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.38,
+    "energia_>6kHz_%": 29.366,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -24.59,
+    "rms_medio_dBFS": -41.56,
+    "max_degrau_1s_dB": 86.71,
+    "centroide_Hz": 353,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 11.98,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "aurora_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 13.1,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0003,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.002,
+     "media": 0.00118,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.117,
+     "max": 0.183
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 2.7,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0005,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0036,
+     "media": 0.00145,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.11,
+     "max": 0.144
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 4.8,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0005,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0034,
+     "media": 0.00117,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.099,
+     "max": 0.144
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 4.2,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0007,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0048,
+     "media": 0.0012,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.101,
+     "max": 0.178
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "aurora_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 23,
+    "erros": []
+   },
+   {
+    "arquivo": "aurora_frequency/sensory_timeline.json",
+    "eventos": 26,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -22.0,
+    "rms_medio_dBFS": -41.98,
+    "max_degrau_1s_dB": 18.14,
+    "centroide_Hz": 1186,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.36,
+    "energia_>6kHz_%": 0.048,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -12.64,
+    "rms_medio_dBFS": -30.21,
+    "max_degrau_1s_dB": 15.37,
+    "centroide_Hz": 435,
+    "energia_<60Hz_%": 0.14,
+    "energia_60-250Hz_%": 33.01,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -10.46,
+    "rms_medio_dBFS": -27.89,
+    "max_degrau_1s_dB": 19.02,
+    "centroide_Hz": 484,
+    "energia_<60Hz_%": 4.29,
+    "energia_60-250Hz_%": 19.43,
+    "energia_>6kHz_%": 0.017,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -20.2,
+    "rms_medio_dBFS": -40.07,
+    "max_degrau_1s_dB": 16.24,
+    "centroide_Hz": 795,
+    "energia_<60Hz_%": 0.09,
+    "energia_60-250Hz_%": 12.58,
+    "energia_>6kHz_%": 0.241,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -18.59,
+    "rms_medio_dBFS": -33.64,
+    "max_degrau_1s_dB": 23.89,
+    "centroide_Hz": 477,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.0,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -17.57,
+    "max_degrau_1s_dB": 72.08,
+    "centroide_Hz": 48,
+    "energia_<60Hz_%": 89.47,
+    "energia_60-250Hz_%": 10.53,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "deep_relax": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 18.4,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0023,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0047,
+     "media": 0.00357,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.541,
+     "max": 0.626
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 3.1,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0182,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0213,
+     "media": 0.00779,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.282,
+     "max": 0.526
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 5.7,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0148,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0189,
+     "media": 0.00676,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.291,
+     "max": 0.526
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 4.8,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0234,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0218,
+     "media": 0.00402,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.294,
+     "max": 0.62
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "deep_relax/demo_60s/sensory_timeline.json",
+    "eventos": 27,
+    "erros": []
+   },
+   {
+    "arquivo": "deep_relax/sensory_timeline.json",
+    "eventos": 29,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -24.23,
+    "rms_medio_dBFS": -43.28,
+    "max_degrau_1s_dB": 18.15,
+    "centroide_Hz": 1180,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.41,
+    "energia_>6kHz_%": 0.054,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -10.45,
+    "rms_medio_dBFS": -28.94,
+    "max_degrau_1s_dB": 16.71,
+    "centroide_Hz": 485,
+    "energia_<60Hz_%": 0.13,
+    "energia_60-250Hz_%": 32.06,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -9.48,
+    "rms_medio_dBFS": -28.08,
+    "max_degrau_1s_dB": 13.42,
+    "centroide_Hz": 508,
+    "energia_<60Hz_%": 1.76,
+    "energia_60-250Hz_%": 27.32,
+    "energia_>6kHz_%": 0.003,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -29.9,
+    "rms_medio_dBFS": -49.92,
+    "max_degrau_1s_dB": 16.58,
+    "centroide_Hz": 708,
+    "energia_<60Hz_%": 0.1,
+    "energia_60-250Hz_%": 13.5,
+    "energia_>6kHz_%": 0.094,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -18.12,
+    "rms_medio_dBFS": -37.54,
+    "max_degrau_1s_dB": 23.96,
+    "centroide_Hz": 599,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.0,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -18.87,
+    "max_degrau_1s_dB": 72.98,
+    "centroide_Hz": 64,
+    "energia_<60Hz_%": 68.94,
+    "energia_60-250Hz_%": 31.06,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "forest_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 40.2,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0357,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0731,
+     "media": 0.02919,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.275,
+     "max": 0.452
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 4.6,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0095,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0335,
+     "media": 0.01447,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.206,
+     "max": 0.368
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 9.3,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0115,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0342,
+     "media": 0.0151,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.202,
+     "max": 0.368
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 11.8,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0348,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0735,
+     "media": 0.02798,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.186,
+     "max": 0.447
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "forest_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 30,
+    "erros": []
+   },
+   {
+    "arquivo": "forest_frequency/sensory_timeline.json",
+    "eventos": 33,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -31.99,
+    "rms_medio_dBFS": -51.73,
+    "max_degrau_1s_dB": 18.22,
+    "centroide_Hz": 1263,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.46,
+    "energia_>6kHz_%": 0.175,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -10.54,
+    "rms_medio_dBFS": -29.71,
+    "max_degrau_1s_dB": 16.55,
+    "centroide_Hz": 508,
+    "energia_<60Hz_%": 0.04,
+    "energia_60-250Hz_%": 17.23,
+    "energia_>6kHz_%": 0.003,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -8.79,
+    "rms_medio_dBFS": -28.74,
+    "max_degrau_1s_dB": 13.69,
+    "centroide_Hz": 870,
+    "energia_<60Hz_%": 2.21,
+    "energia_60-250Hz_%": 14.69,
+    "energia_>6kHz_%": 1.924,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -16.97,
+    "rms_medio_dBFS": -38.24,
+    "max_degrau_1s_dB": 19.5,
+    "centroide_Hz": 3765,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.65,
+    "energia_>6kHz_%": 17.09,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -22.0,
+    "rms_medio_dBFS": -41.09,
+    "max_degrau_1s_dB": 23.97,
+    "centroide_Hz": 606,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.0,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -17.96,
+    "max_degrau_1s_dB": 74.43,
+    "centroide_Hz": 61,
+    "energia_<60Hz_%": 75.98,
+    "energia_60-250Hz_%": 24.02,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "ocean_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "master_fullhd.mp4": {
+    "sessao": true,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_master.wav": {
+    "sessao": true,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": true,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": true,
+    "demo": true
+   },
+   "sound_effects.wav": {
+    "sessao": true,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": true,
+    "demo": true
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "fulldome_experimental.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 100.0,
+    "video": {
+     "codec_name": "h264",
+     "width": 4096,
+     "height": 4096,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 60
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0215,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0346,
+     "media": 0.0034,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.145,
+     "max": 0.512
+    }
+   },
+   {
+    "arquivo": "master_4k.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 106.8,
+    "video": {
+     "codec_name": "h264",
+     "width": 3840,
+     "height": 2160,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 52
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.064,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.062,
+     "media": 0.00669,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.225,
+     "max": 0.656
+    }
+   },
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 35.7,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0642,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0621,
+     "media": 0.00667,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.226,
+     "max": 0.657
+    }
+   },
+   {
+    "arquivo": "institutional.mp4",
+    "dur_s": 49.5,
+    "tamanho_MB": 6.6,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv444p",
+     "profile": "High 4:4:4 Predictive",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "49.500000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0065,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0147,
+     "media": 0.00203,
+     "quadros_pretos": 0,
+     "total_amostras": 495
+    },
+    "luminancia_media": {
+     "min": 0.128,
+     "max": 0.356
+    }
+   },
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 1800.0,
+    "tamanho_MB": 434.1,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "1800.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0047,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0094,
+     "media": 0.00274,
+     "quadros_pretos": 0,
+     "total_amostras": 18000
+    },
+    "luminancia_media": {
+     "min": 0.225,
+     "max": 0.663
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 4.0,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0061,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0119,
+     "media": 0.004,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.215,
+     "max": 0.414
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 8.5,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0116,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0183,
+     "media": 0.00458,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.217,
+     "max": 0.552
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 7.2,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0635,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0621,
+     "media": 0.00618,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.166,
+     "max": 0.653
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "ocean_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 41,
+    "erros": []
+   },
+   {
+    "arquivo": "ocean_frequency/sensory_timeline.json",
+    "eventos": 54,
+    "erros": []
+   },
+   {
+    "arquivo": "ocean_frequency/timelines/sensory_timeline_15min.json",
+    "eventos": 49,
+    "erros": []
+   },
+   {
+    "arquivo": "ocean_frequency/timelines/sensory_timeline_20min.json",
+    "eventos": 50,
+    "erros": []
+   },
+   {
+    "arquivo": "ocean_frequency/timelines/sensory_timeline_30min.json",
+    "eventos": 54,
+    "erros": []
+   },
+   {
+    "arquivo": "ocean_frequency/timelines/sensory_timeline_45min.json",
+    "eventos": 59,
+    "erros": []
+   },
+   {
+    "arquivo": "ocean_frequency/timelines/sensory_timeline_60min.json",
+    "eventos": 64,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -18.35,
+    "rms_medio_dBFS": -40.08,
+    "max_degrau_1s_dB": 16.32,
+    "centroide_Hz": 735,
+    "energia_<60Hz_%": 0.07,
+    "energia_60-250Hz_%": 15.07,
+    "energia_>6kHz_%": 0.272,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -12.95,
+    "rms_medio_dBFS": -31.72,
+    "max_degrau_1s_dB": 16.62,
+    "centroide_Hz": 467,
+    "energia_<60Hz_%": 0.14,
+    "energia_60-250Hz_%": 35.45,
+    "energia_>6kHz_%": 0.008,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -7.2,
+    "rms_medio_dBFS": -28.68,
+    "max_degrau_1s_dB": 13.81,
+    "centroide_Hz": 651,
+    "energia_<60Hz_%": 4.8,
+    "energia_60-250Hz_%": 29.84,
+    "energia_>6kHz_%": 0.948,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -15.13,
+    "rms_medio_dBFS": -38.56,
+    "max_degrau_1s_dB": 15.28,
+    "centroide_Hz": 2329,
+    "energia_<60Hz_%": 1.45,
+    "energia_60-250Hz_%": 14.88,
+    "energia_>6kHz_%": 8.889,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -8.47,
+    "rms_medio_dBFS": -34.34,
+    "max_degrau_1s_dB": 50.66,
+    "centroide_Hz": 455,
+    "energia_<60Hz_%": 0.01,
+    "energia_60-250Hz_%": 31.57,
+    "energia_>6kHz_%": 0.06,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -17.08,
+    "max_degrau_1s_dB": 77.73,
+    "centroide_Hz": 60,
+    "energia_<60Hz_%": 78.53,
+    "energia_60-250Hz_%": 21.47,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 1800.0,
+    "pico_dBFS": -15.02,
+    "rms_medio_dBFS": -38.27,
+    "max_degrau_1s_dB": 16.47,
+    "centroide_Hz": 723,
+    "energia_<60Hz_%": 0.07,
+    "energia_60-250Hz_%": 15.1,
+    "energia_>6kHz_%": 0.241,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 1800.0,
+    "pico_dBFS": -10.96,
+    "rms_medio_dBFS": -30.63,
+    "max_degrau_1s_dB": 16.73,
+    "centroide_Hz": 391,
+    "energia_<60Hz_%": 0.17,
+    "energia_60-250Hz_%": 41.31,
+    "energia_>6kHz_%": 0.001,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 1800.0,
+    "pico_dBFS": -3.72,
+    "rms_medio_dBFS": -28.44,
+    "max_degrau_1s_dB": 16.69,
+    "centroide_Hz": 690,
+    "energia_<60Hz_%": 7.25,
+    "energia_60-250Hz_%": 33.02,
+    "energia_>6kHz_%": 1.373,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 1800.0,
+    "pico_dBFS": -13.52,
+    "rms_medio_dBFS": -36.54,
+    "max_degrau_1s_dB": 16.54,
+    "centroide_Hz": 2290,
+    "energia_<60Hz_%": 1.24,
+    "energia_60-250Hz_%": 14.92,
+    "energia_>6kHz_%": 8.714,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 1800.0,
+    "pico_dBFS": -4.96,
+    "rms_medio_dBFS": -41.04,
+    "max_degrau_1s_dB": 84.99,
+    "centroide_Hz": 380,
+    "energia_<60Hz_%": 0.01,
+    "energia_60-250Hz_%": 49.43,
+    "energia_>6kHz_%": 0.013,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 1800.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -16.86,
+    "max_degrau_1s_dB": 20.6,
+    "centroide_Hz": 52,
+    "energia_<60Hz_%": 83.32,
+    "energia_60-250Hz_%": 16.68,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "pure_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": false
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 19.1,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0013,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0135,
+     "media": 0.00991,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.088,
+     "max": 0.301
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 3.4,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0031,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.014,
+     "media": 0.00959,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.163,
+     "max": 0.285
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 6.5,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0042,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0133,
+     "media": 0.0102,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.164,
+     "max": 0.318
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 5.7,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0015,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0137,
+     "media": 0.00936,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.091,
+     "max": 0.297
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "pure_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 20,
+    "erros": []
+   },
+   {
+    "arquivo": "pure_frequency/sensory_timeline.json",
+    "eventos": 40,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -25.89,
+    "rms_medio_dBFS": -45.45,
+    "max_degrau_1s_dB": 18.09,
+    "centroide_Hz": 1184,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.1,
+    "energia_>6kHz_%": 0.139,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -9.89,
+    "rms_medio_dBFS": -29.05,
+    "max_degrau_1s_dB": 22.71,
+    "centroide_Hz": 699,
+    "energia_<60Hz_%": 0.03,
+    "energia_60-250Hz_%": 15.85,
+    "energia_>6kHz_%": 0.085,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -10.04,
+    "rms_medio_dBFS": -28.71,
+    "max_degrau_1s_dB": 17.32,
+    "centroide_Hz": 690,
+    "energia_<60Hz_%": 2.33,
+    "energia_60-250Hz_%": 14.41,
+    "energia_>6kHz_%": 0.081,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -23.26,
+    "rms_medio_dBFS": -42.42,
+    "max_degrau_1s_dB": 16.04,
+    "centroide_Hz": 629,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.0,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -18.12,
+    "max_degrau_1s_dB": 74.37,
+    "centroide_Hz": 58,
+    "energia_<60Hz_%": 85.28,
+    "energia_60-250Hz_%": 14.72,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "universe_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": false
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 9.9,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0006,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0039,
+     "media": 0.00077,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.061,
+     "max": 0.229
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 1.9,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0007,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0043,
+     "media": 0.00102,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.107,
+     "max": 0.151
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 3.4,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0006,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0047,
+     "media": 0.00072,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.084,
+     "max": 0.158
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 3.6,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0006,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0037,
+     "media": 0.00079,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.055,
+     "max": 0.225
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "universe_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 28,
+    "erros": []
+   },
+   {
+    "arquivo": "universe_frequency/sensory_timeline.json",
+    "eventos": 31,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -24.75,
+    "rms_medio_dBFS": -44.06,
+    "max_degrau_1s_dB": 14.7,
+    "centroide_Hz": 1104,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.96,
+    "energia_>6kHz_%": 0.031,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -10.34,
+    "rms_medio_dBFS": -29.32,
+    "max_degrau_1s_dB": 15.38,
+    "centroide_Hz": 354,
+    "energia_<60Hz_%": 0.05,
+    "energia_60-250Hz_%": 26.25,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -9.83,
+    "rms_medio_dBFS": -28.62,
+    "max_degrau_1s_dB": 15.9,
+    "centroide_Hz": 380,
+    "energia_<60Hz_%": 2.38,
+    "energia_60-250Hz_%": 22.28,
+    "energia_>6kHz_%": 0.001,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -21.18,
+    "rms_medio_dBFS": -38.94,
+    "max_degrau_1s_dB": 27.92,
+    "centroide_Hz": 481,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.0,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "vibroacoustic_optional.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -6.0,
+    "rms_medio_dBFS": -18.3,
+    "max_degrau_1s_dB": 72.06,
+    "centroide_Hz": 48,
+    "energia_<60Hz_%": 88.38,
+    "energia_60-250Hz_%": 11.62,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ },
+ "zen_frequency": {
+  "entregaveis": {
+   "master_4k.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "master_fullhd.mp4": {
+    "sessao": false,
+    "demo": true
+   },
+   "fulldome_experimental.mp4": {
+    "sessao": false,
+    "demo": false
+   },
+   "music_master.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "music_instrumental.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "nature_sounds.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "sound_effects.wav": {
+    "sessao": false,
+    "demo": true
+   },
+   "vibroacoustic_optional.wav": {
+    "sessao": false,
+    "demo": false
+   },
+   "sensory_timeline.json": {
+    "sessao": true,
+    "demo": true
+   },
+   "cover.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "thumbnail.jpg": {
+    "sessao": true,
+    "demo": false
+   },
+   "teaser_60s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_15s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "reel_30s.mp4": {
+    "sessao": true,
+    "demo": false
+   },
+   "storyboard.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "generation_prompts.md": {
+    "sessao": true,
+    "demo": false
+   },
+   "commercial_licenses.md": {
+    "sessao": true,
+    "demo": false
+   }
+  },
+  "midia": [
+   {
+    "arquivo": "master_fullhd.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 39.3,
+    "video": {
+     "codec_name": "h264",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.018,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0291,
+     "media": 0.0151,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.36,
+     "max": 0.657
+    }
+   },
+   {
+    "arquivo": "reel_15s.mp4",
+    "dur_s": 15.0,
+    "tamanho_MB": 3.6,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "15.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0259,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0275,
+     "media": 0.00875,
+     "quadros_pretos": 0,
+     "total_amostras": 150
+    },
+    "luminancia_media": {
+     "min": 0.313,
+     "max": 0.597
+    }
+   },
+   {
+    "arquivo": "reel_30s.mp4",
+    "dur_s": 30.0,
+    "tamanho_MB": 7.2,
+    "video": {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 40
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "30.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0215,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0286,
+     "media": 0.00773,
+     "quadros_pretos": 0,
+     "total_amostras": 300
+    },
+    "luminancia_media": {
+     "min": 0.31,
+     "max": 0.603
+    }
+   },
+   {
+    "arquivo": "teaser_60s.mp4",
+    "dur_s": 60.0,
+    "tamanho_MB": 10.1,
+    "video": {
+     "codec_name": "h264",
+     "width": 1280,
+     "height": 720,
+     "r_frame_rate": "30/1",
+     "pix_fmt": "yuv420p",
+     "profile": "High",
+     "level": 31
+    },
+    "audio": {
+     "codec_name": "aac",
+     "sample_rate": "48000",
+     "channels": 2,
+     "duration": "60.000000"
+    },
+    "flash": {
+     "max_var_lum_0.1s": 0.0217,
+     "eventos_>10%": 0
+    },
+    "continuidade": {
+     "max_dif_media_quadro_0.1s": 0.0291,
+     "media": 0.01482,
+     "quadros_pretos": 0,
+     "total_amostras": 600
+    },
+    "luminancia_media": {
+     "min": 0.221,
+     "max": 0.653
+    }
+   }
+  ],
+  "timelines": [
+   {
+    "arquivo": "zen_frequency/demo_60s/sensory_timeline.json",
+    "eventos": 23,
+    "erros": []
+   },
+   {
+    "arquivo": "zen_frequency/sensory_timeline.json",
+    "eventos": 25,
+    "erros": []
+   }
+  ],
+  "audio": [
+   {
+    "arquivo": "music_atmosphere.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -29.46,
+    "rms_medio_dBFS": -49.87,
+    "max_degrau_1s_dB": 15.99,
+    "centroide_Hz": 1227,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.69,
+    "energia_>6kHz_%": 0.062,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_instrumental.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -9.11,
+    "rms_medio_dBFS": -29.43,
+    "max_degrau_1s_dB": 15.41,
+    "centroide_Hz": 404,
+    "energia_<60Hz_%": 0.1,
+    "energia_60-250Hz_%": 23.01,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "music_master.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -9.09,
+    "rms_medio_dBFS": -28.69,
+    "max_degrau_1s_dB": 13.52,
+    "centroide_Hz": 541,
+    "energia_<60Hz_%": 0.08,
+    "energia_60-250Hz_%": 19.57,
+    "energia_>6kHz_%": 0.285,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "nature_sounds.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -21.28,
+    "rms_medio_dBFS": -41.08,
+    "max_degrau_1s_dB": 13.63,
+    "centroide_Hz": 2343,
+    "energia_<60Hz_%": 0.01,
+    "energia_60-250Hz_%": 2.07,
+    "energia_>6kHz_%": 4.922,
+    "amostras_clipadas": 0,
+    "nan": false
+   },
+   {
+    "arquivo": "sound_effects.wav",
+    "dur_s": 60.0,
+    "pico_dBFS": -19.77,
+    "rms_medio_dBFS": -39.33,
+    "max_degrau_1s_dB": 16.17,
+    "centroide_Hz": 611,
+    "energia_<60Hz_%": 0.0,
+    "energia_60-250Hz_%": 0.0,
+    "energia_>6kHz_%": 0.0,
+    "amostras_clipadas": 0,
+    "nan": false
+   }
+  ]
+ }
+}

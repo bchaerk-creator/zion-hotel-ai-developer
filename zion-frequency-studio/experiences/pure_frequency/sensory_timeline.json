@@ -1,0 +1,889 @@
+{
+ "schema_version": "1.0",
+ "experience": "PURE_FREQUENCY",
+ "slug": "pure_frequency",
+ "duration_s": 1800.0,
+ "mode": "SIMULATION",
+ "generated_by": "zion-frequency-studio/pipeline/timeline_gen.py",
+ "acts": [
+  {
+   "name": "ACOLHIMENTO",
+   "start_s": 0.0,
+   "end_s": 180.0,
+   "start": "00:00",
+   "end": "03:00"
+  },
+  {
+   "name": "IMERSÃO",
+   "start_s": 180.0,
+   "end_s": 600.0,
+   "start": "03:00",
+   "end": "10:00"
+  },
+  {
+   "name": "CONTEMPLAÇÃO",
+   "start_s": 600.0,
+   "end_s": 1200.0,
+   "start": "10:00",
+   "end": "20:00"
+  },
+  {
+   "name": "RECONEXÃO",
+   "start_s": 1200.0,
+   "end_s": 1620.0,
+   "start": "20:00",
+   "end": "27:00"
+  },
+  {
+   "name": "RETORNO",
+   "start_s": 1620.0,
+   "end_s": 1800.0,
+   "start": "27:00",
+   "end": "30:00"
+  }
+ ],
+ "channels": [
+  "VIDEO",
+  "MUSIC",
+  "SOUND_EFFECTS",
+  "LIGHT_RGBW",
+  "WIND",
+  "SCENT",
+  "VIBRATION"
+ ],
+ "devices": {
+  "VIDEO": "dome_projector_main",
+  "MUSIC": "audio_matrix_stereo",
+  "SOUND_EFFECTS": "audio_matrix_sfx",
+  "LIGHT_RGBW": "light_ring_rgbw_ambient",
+  "WIND": "aux_breeze_fan_low_power",
+  "SCENT": "scent_diffuser_optional",
+  "VIBRATION": "bass_transducer_optional"
+ },
+ "safety": {
+  "essential_bubble_air_supply": "FORA DO ESCOPO: esta timeline nunca contém comandos de insuflação/ventilação essencial da Bubble.",
+  "simulation_only": "Todos os eventos têm simulate=true até validação dos equipamentos físicos.",
+  "intensity_caps_until_validated": {
+   "WIND": 0.5,
+   "VIBRATION": 0.6,
+   "SCENT": 0.5,
+   "LIGHT_RGBW": 0.8
+  },
+  "scent_and_vibration": "opcionais; parâmetros físicos sujeitos à validação técnica; nenhuma promessa de benefício médico.",
+  "pause_interrupt": "on_pause/on_interrupt definem o comportamento seguro de cada canal; luz ambiente sempre retorna.",
+  "no_strobe": "luz com transições ≥ 4 s; sem flashes."
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "timecode": "00:00",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "PLAY",
+   "intensity": 1.0,
+   "duration_s": 1800.0,
+   "transition_s": 3.0,
+   "params": {
+    "file": "master_fullhd.mp4",
+    "fulldome_file": null
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0000"
+  },
+  {
+   "t": 0.0,
+   "timecode": "00:00",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "SCENE_MARKER",
+   "intensity": null,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {
+    "scene": "ondas_luminosas"
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0001"
+  },
+  {
+   "t": 0.0,
+   "timecode": "00:00",
+   "channel": "MUSIC",
+   "device": "audio_matrix_stereo",
+   "action": "PLAY",
+   "intensity": 1.0,
+   "duration_s": 1800.0,
+   "transition_s": 30.0,
+   "params": {
+    "file": "music_master.wav",
+    "stems": [
+     "music_instrumental.wav",
+     "music_atmosphere.wav",
+     "sound_effects.wav",
+     "vibroacoustic_optional.wav"
+    ]
+   },
+   "condition": "always",
+   "on_pause": "PAUSE_FADE_1S",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0002"
+  },
+  {
+   "t": 0.0,
+   "timecode": "00:00",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.12,
+   "duration_s": 70.4,
+   "transition_s": 70.4,
+   "params": {
+    "r": 89,
+    "g": 205,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0003"
+  },
+  {
+   "t": 70.4,
+   "timecode": "01:10",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 77.6,
+   "transition_s": 77.6,
+   "params": {
+    "r": 112,
+    "g": 89,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0004"
+  },
+  {
+   "t": 148.0,
+   "timecode": "02:28",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 83.73,
+   "transition_s": 83.73,
+   "params": {
+    "r": 251,
+    "g": 89,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0005"
+  },
+  {
+   "t": 231.73,
+   "timecode": "03:52",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 80.41,
+   "transition_s": 80.41,
+   "params": {
+    "r": 255,
+    "g": 89,
+    "b": 119,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0006"
+  },
+  {
+   "t": 270.0,
+   "timecode": "04:30",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "SCENE_MARKER",
+   "intensity": null,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {
+    "scene": "geometrias_organicas"
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0007"
+  },
+  {
+   "t": 312.14,
+   "timecode": "05:12",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 69.11,
+   "transition_s": 69.11,
+   "params": {
+    "r": 255,
+    "g": 198,
+    "b": 89,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0008"
+  },
+  {
+   "t": 360.0,
+   "timecode": "06:00",
+   "channel": "MUSIC",
+   "device": "audio_matrix_stereo",
+   "action": "ENABLE_LAYER",
+   "intensity": 0.6,
+   "duration_s": 0.0,
+   "transition_s": 22.0,
+   "params": {
+    "layer": "vibroacoustic_optional",
+    "route": "VIBRATION"
+   },
+   "condition": "always",
+   "on_pause": "PAUSE_FADE_1S",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "note": "camada vibroacústica só roteada se VIBRATION estiver habilitado",
+   "id": "E0009"
+  },
+  {
+   "t": 360.0,
+   "timecode": "06:00",
+   "channel": "VIBRATION",
+   "device": "bass_transducer_optional",
+   "action": "RAMP_TO",
+   "intensity": 0.25,
+   "duration_s": 270.0,
+   "transition_s": 54.0,
+   "params": {
+    "waveform": "sine_follow_stem",
+    "band_hz": [
+     30,
+     80
+    ]
+   },
+   "condition": "vibration_opt_in==true && transducer_validated==true",
+   "on_pause": "RAMP_DOWN_TO_ZERO_2S",
+   "on_interrupt": "RAMP_DOWN_TO_ZERO_2S",
+   "simulate": true,
+   "id": "E0010"
+  },
+  {
+   "t": 381.25,
+   "timecode": "06:21",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 64.95,
+   "transition_s": 64.95,
+   "params": {
+    "r": 172,
+    "g": 255,
+    "b": 89,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0011"
+  },
+  {
+   "t": 446.2,
+   "timecode": "07:26",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 77.48,
+   "transition_s": 77.48,
+   "params": {
+    "r": 89,
+    "g": 255,
+    "b": 145,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0012"
+  },
+  {
+   "t": 523.68,
+   "timecode": "08:44",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 69.04,
+   "transition_s": 69.04,
+   "params": {
+    "r": 89,
+    "g": 225,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0013"
+  },
+  {
+   "t": 592.72,
+   "timecode": "09:53",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 79.3,
+   "transition_s": 79.3,
+   "params": {
+    "r": 92,
+    "g": 89,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0014"
+  },
+  {
+   "t": 630.0,
+   "timecode": "10:30",
+   "channel": "VIBRATION",
+   "device": "bass_transducer_optional",
+   "action": "RAMP_TO",
+   "intensity": 0.4,
+   "duration_s": 540.0,
+   "transition_s": 90.0,
+   "params": {
+    "waveform": "sine_follow_stem",
+    "band_hz": [
+     30,
+     80
+    ]
+   },
+   "condition": "vibration_opt_in==true && transducer_validated==true",
+   "on_pause": "RAMP_DOWN_TO_ZERO_2S",
+   "on_interrupt": "RAMP_DOWN_TO_ZERO_2S",
+   "simulate": true,
+   "id": "E0015"
+  },
+  {
+   "t": 672.02,
+   "timecode": "11:12",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 64.77,
+   "transition_s": 64.77,
+   "params": {
+    "r": 231,
+    "g": 89,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0016"
+  },
+  {
+   "t": 720.0,
+   "timecode": "12:00",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "SCENE_MARKER",
+   "intensity": null,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {
+    "scene": "fractais_lentos"
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0017"
+  },
+  {
+   "t": 736.79,
+   "timecode": "12:17",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 84.96,
+   "transition_s": 84.96,
+   "params": {
+    "r": 255,
+    "g": 89,
+    "b": 138,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0018"
+  },
+  {
+   "t": 821.75,
+   "timecode": "13:42",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 73.64,
+   "transition_s": 73.64,
+   "params": {
+    "r": 255,
+    "g": 178,
+    "b": 89,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0019"
+  },
+  {
+   "t": 895.39,
+   "timecode": "14:55",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 71.99,
+   "transition_s": 71.99,
+   "params": {
+    "r": 192,
+    "g": 255,
+    "b": 89,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0020"
+  },
+  {
+   "t": 967.38,
+   "timecode": "16:07",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 81.13,
+   "transition_s": 81.13,
+   "params": {
+    "r": 89,
+    "g": 255,
+    "b": 125,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0021"
+  },
+  {
+   "t": 1048.51,
+   "timecode": "17:29",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 87.65,
+   "transition_s": 87.65,
+   "params": {
+    "r": 89,
+    "g": 245,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0022"
+  },
+  {
+   "t": 1136.16,
+   "timecode": "18:56",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 69.25,
+   "transition_s": 69.25,
+   "params": {
+    "r": 89,
+    "g": 105,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0023"
+  },
+  {
+   "t": 1170.0,
+   "timecode": "19:30",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "SCENE_MARKER",
+   "intensity": null,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {
+    "scene": "formas_fluidas"
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0024"
+  },
+  {
+   "t": 1170.0,
+   "timecode": "19:30",
+   "channel": "VIBRATION",
+   "device": "bass_transducer_optional",
+   "action": "RAMP_TO",
+   "intensity": 0.2,
+   "duration_s": 360.0,
+   "transition_s": 72.0,
+   "params": {
+    "waveform": "sine_follow_stem",
+    "band_hz": [
+     30,
+     80
+    ]
+   },
+   "condition": "vibration_opt_in==true && transducer_validated==true",
+   "on_pause": "RAMP_DOWN_TO_ZERO_2S",
+   "on_interrupt": "RAMP_DOWN_TO_ZERO_2S",
+   "simulate": true,
+   "id": "E0025"
+  },
+  {
+   "t": 1205.41,
+   "timecode": "20:05",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 78.05,
+   "transition_s": 78.05,
+   "params": {
+    "r": 211,
+    "g": 89,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0026"
+  },
+  {
+   "t": 1283.46,
+   "timecode": "21:23",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 88.01,
+   "transition_s": 88.01,
+   "params": {
+    "r": 255,
+    "g": 89,
+    "b": 158,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0027"
+  },
+  {
+   "t": 1371.47,
+   "timecode": "22:51",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 71.09,
+   "transition_s": 71.09,
+   "params": {
+    "r": 255,
+    "g": 158,
+    "b": 89,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0028"
+  },
+  {
+   "t": 1442.57,
+   "timecode": "24:03",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 67.94,
+   "transition_s": 67.94,
+   "params": {
+    "r": 211,
+    "g": 255,
+    "b": 89,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0029"
+  },
+  {
+   "t": 1510.51,
+   "timecode": "25:11",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 72.74,
+   "transition_s": 72.74,
+   "params": {
+    "r": 89,
+    "g": 255,
+    "b": 105,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0030"
+  },
+  {
+   "t": 1530.0,
+   "timecode": "25:30",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "SCENE_MARKER",
+   "intensity": null,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {
+    "scene": "particulas_flutuantes"
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0031"
+  },
+  {
+   "t": 1583.25,
+   "timecode": "26:23",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 69.07,
+   "transition_s": 69.07,
+   "params": {
+    "r": 89,
+    "g": 255,
+    "b": 245,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0032"
+  },
+  {
+   "t": 1620.0,
+   "timecode": "27:00",
+   "channel": "VIBRATION",
+   "device": "bass_transducer_optional",
+   "action": "STOP",
+   "intensity": 0.0,
+   "duration_s": 0.0,
+   "transition_s": 20.0,
+   "params": {},
+   "condition": "vibration_opt_in==true && transducer_validated==true",
+   "on_pause": "RAMP_DOWN_TO_ZERO_2S",
+   "on_interrupt": "RAMP_DOWN_TO_ZERO_2S",
+   "simulate": true,
+   "note": "encerramento dos estímulos corporais",
+   "id": "E0033"
+  },
+  {
+   "t": 1652.31,
+   "timecode": "27:32",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 81.8,
+   "transition_s": 81.8,
+   "params": {
+    "r": 89,
+    "g": 125,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0034"
+  },
+  {
+   "t": 1734.11,
+   "timecode": "28:54",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.34,
+   "duration_s": 38.89,
+   "transition_s": 38.89,
+   "params": {
+    "r": 192,
+    "g": 89,
+    "b": 255,
+    "w": 6
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0035"
+  },
+  {
+   "t": 1740.0,
+   "timecode": "29:00",
+   "channel": "MUSIC",
+   "device": "audio_matrix_stereo",
+   "action": "FADE_OUT",
+   "intensity": 0.0,
+   "duration_s": 60.0,
+   "transition_s": 60.0,
+   "params": {},
+   "condition": "always",
+   "on_pause": "PAUSE_FADE_1S",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0036"
+  },
+  {
+   "t": 1773.0,
+   "timecode": "29:33",
+   "channel": "LIGHT_RGBW",
+   "device": "light_ring_rgbw_ambient",
+   "action": "FADE_TO",
+   "intensity": 0.3,
+   "duration_s": 27.0,
+   "transition_s": 27.0,
+   "params": {
+    "r": 255,
+    "g": 205,
+    "b": 150,
+    "w": 110
+   },
+   "condition": "always",
+   "on_pause": "HOLD_CURRENT",
+   "on_interrupt": "FADE_TO_AMBIENT_10S",
+   "simulate": true,
+   "id": "E0037"
+  },
+  {
+   "t": 1800.0,
+   "timecode": "30:00",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "SCENE_MARKER",
+   "intensity": null,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {
+    "scene": "fim"
+   },
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0038"
+  },
+  {
+   "t": 1800.0,
+   "timecode": "30:00",
+   "channel": "VIDEO",
+   "device": "dome_projector_main",
+   "action": "END",
+   "intensity": 0.0,
+   "duration_s": 0.0,
+   "transition_s": 0.0,
+   "params": {},
+   "condition": "always",
+   "on_pause": "HOLD_FRAME",
+   "on_interrupt": "FADE_OUT_5S",
+   "simulate": true,
+   "id": "E0039"
+  }
+ ]
+}
