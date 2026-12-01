@@ -50,6 +50,22 @@ SCRIPTS = {
                    ('v3_06', 'Nossa proposta une capital e experiência operacional em uma estrutura de sociedade, cujas condições serão apresentadas aos interessados.', 1.0),
                    ('v3_07', 'Se você procura uma oportunidade no setor de hospitalidade, preencha o formulário e conheça nossos projetos de expansão.', 0.0),
                ]),
+    'V4': dict(name='V04_toda_grande_historia_comeca_com_uma_visao', voice='fernanda', root=55, mode='lydian', seed=44, mood=1.1,
+               segs=[
+                   ('v4_01', 'Toda grande história começa com uma visão.', 1.5),
+                   ('v4_02', 'Há mais de seis anos, a Zion Bubble Glamping iniciou sua trajetória no Brasil, transformando a maneira de viver a natureza através da hospitalidade.', 0.8),
+                   ('v4_03', 'Criamos experiências. Construímos uma marca.', 1.4),
+                   ('v4_04', 'E agora, chegou o momento de escrever um novo capítulo.', 1.4),
+                   ('v4_05', 'Através da Zion Collection, estamos expandindo nossas operações de glamping e lançando um novo conceito de negócio.', 0.7),
+                   ('v4_06', 'A Zion Wellness Club.', 1.5),
+                   ('v4_07', 'Um universo dedicado ao bem-estar, à exclusividade e à reconexão com a natureza.', 0.9),
+                   ('v4_08', 'Dois segmentos de negócio. Uma mesma visão de futuro.', 1.5),
+                   ('v4_09', 'Estamos selecionando sócios investidores que desejam crescer conosco, unindo capital à nossa experiência em desenvolvimento e gestão hoteleira.', 0.8),
+                   ('v4_10', 'Não estamos vendendo hospedagens ou estruturas.', 1.0),
+                   ('v4_11', 'Estamos convidando você a fazer parte da nossa expansão.', 1.1),
+                   ('v4_12', 'Zion Collection.', 1.2),
+                   ('v4_14', 'Inscreva-se e conheça nossa proposta de sociedade.', 0.0),
+               ]),
 }
 
 FORMATS = {'V': (1080, 1920, 0.72, 0.78, '01_VERTICAIS'),
@@ -61,7 +77,10 @@ def audio_stage():
     os.makedirs(OUT + '/04_NARRACOES', exist_ok=True)
     os.makedirs(HERE + '/audio', exist_ok=True)
     info = {}
+    only = sys.argv[2:] if len(sys.argv) > 2 else list(SCRIPTS)
     for k, sc in SCRIPTS.items():
+        if k not in only:
+            continue
         paths = [SEG + s[0] + '.mp3' for s in sc['segs']]
         pauses = [s[2] for s in sc['segs']]
         v, spans, total, tempo = A.build_voice(paths, pauses)
@@ -74,7 +93,9 @@ def audio_stage():
         words = sum(len(s[1].split()) for s in sc['segs'])
         info[k] = dict(spans=spans, total=total, tempo=tempo, words=words, mix=mix)
         print(k, 'tempo', tempo, 'total %.2f' % total, 'palavras', words, 'wpm(incl. pausas) %.0f' % (words / total * 60))
-    json.dump(info, open(HERE + '/spans.json', 'w'), indent=1)
+    old = json.load(open(HERE + '/spans.json')) if os.path.exists(HERE + '/spans.json') else {}
+    old.update(info)
+    json.dump(old, open(HERE + '/spans.json', 'w'), indent=1)
 
 
 def chunk_text(text, maxw=6):
@@ -172,6 +193,23 @@ def plan(key, spans, total, ctx):
              a_title='HOSPEDAGEM', a_sub='Zion Bubble Glamping', b_title='EXPERIÊNCIAS\nWELLNESS', b_sub='Zion Wellness Club', tag=None)
         vid(S[6] - 0.2, S[6] + 5.0, 'reel_pilula1.m4v', ss=56.0, speed=0.8)
         photo(S[6] + 5.0, end0, 'operacoes/op12.webp', z=(1.0, 1.1))
+    elif key == 'V4':
+        photo(0, S[1] - 0.2, 'operacoes/op06.webp', z=(1.12, 1.0), fade=0.01)
+        ov.append(Over('big', 'TODA GRANDE HISTÓRIA\nCOMEÇA COM UMA VISÃO.', 0.5, 5.0, y=0.42, scrim=0.4, size=76))
+        photo(S[1] - 0.2, S[1] + 5.4, 'operacoes/op08.webp', z=(1.0, 1.14))
+        ov.append(Over('big', '+6 ANOS\nNO BRASIL', S[1] + 0.8, S[1] + 4.6, y=0.42, scrim=0.35, size=92))
+        vid(S[1] + 5.4, S[2] - 0.2, 'C7045.MP4', ss=1.0, speed=0.8)
+        vid(S[2] - 0.2, S[2] + 3.4, 'C7040.MP4', ss=0.0, speed=0.85)
+        photo(S[2] + 3.4, S[3] - 0.2, 'operacoes/op05.webp', z=(1.0, 1.1))
+        photo(S[3] - 0.2, S[4] - 0.2, 'store/noturna.webp', z=(1.14, 1.0))
+        photo(S[4] - 0.2, S[5] - 0.2, 'store/deck.webp', z=(1.12, 1.0))
+        card(S[5] - 0.2, S[7] - 0.2, 'circuits', tag=None)
+        card(S[7] - 0.2, S[8] + 0.6, 'dual', headline='DOIS SEGMENTOS.\nUMA MESMA VISÃO', tag=None)
+        card(S[8] + 0.6, S[9] - 0.2, 'capex', tag='CONCEITO GRÁFICO')
+        vid(S[9] - 0.2, S[10] - 0.2, 'reel_pilula1.m4v', ss=56.0, speed=0.85)
+        vid(S[10] - 0.2, S[11] - 0.2, 'C7046.MP4', ss=0.0, speed=0.8)
+        photo(S[11] - 0.2, end0, 'store/noite.webp', z=(1.0, 1.1))
+        ov.append(Over('logo', '', S[11] - 0.1, end0 + 0.2, y=0.5, scrim=0.4))
     else:  # V3
         photo(0, S[1] - 0.2, 'operacoes/op09.webp', z=(1.14, 1.0), fade=0.01)
         ov.append(Over('big', 'TEM CAPITAL\nPARA INVESTIR?\nNÃO COMECE\nDO ZERO.', 0.4, 5.8, y=0.42, scrim=0.4, size=78))

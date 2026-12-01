@@ -21,6 +21,11 @@ AJ = {
         'Removida a frase "Nossa visão é desenvolver operações complementares, aproveitando o conhecimento e a experiência que já construímos" e a frase "Agora, queremos avançar ainda mais" (redundantes).',
         '"Venha conhecer a Zion Collection." substituída pelo encerramento visual comum; a CTA falada é "preencha o formulário e conheça nossos projetos de expansão".'],
 }
+AJ['V4'] = ['Texto original com 149 palavras estourava os 90 s com pausas contemplativas e voz sem aceleração; reduzido para 130 palavras.',
+ '"Criamos experiências. Construímos uma marca. Desenvolvemos nosso conhecimento operacional." → removido "Desenvolvemos nosso conhecimento operacional" (a ideia segue em "experiência em desenvolvimento e gestão hoteleira").',
+ '"Para essa nova etapa, estamos selecionando sócios investidores…" → "Estamos selecionando sócios investidores…".',
+ 'Removida a frase "O próximo capítulo da nossa história pode ser construído com você." (o encerramento visual comum e a CTA falada "Inscreva-se e conheça nossa proposta de sociedade" foram mantidos).',
+ 'As demais frases estão idênticas ao texto enviado.']
 for k, sc in build.SCRIPTS.items():
     d = info[k]
     L = [f'# {sc["name"]} — roteiro final de narração\n',
