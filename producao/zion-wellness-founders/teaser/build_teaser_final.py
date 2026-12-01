@@ -5,6 +5,7 @@ src = (here/"build_teaser.py").read_text(encoding="utf-8").split("P = []")[0]
 ns = {"__file__": str(here/"build_teaser.py")}; exec(src, ns)
 CSS, IMG, BR = ns["CSS"], ns["IMG"], ns["BR"]
 V02 = (here.parent/"v02"/"fotos").as_uri()
+FOT = (here/"fotos").as_uri()
 STORE = (here.parents[2]/"docs"/"assets"/"store").as_uri()
 EXTRA = """
 .ft{display:none}
@@ -36,14 +37,23 @@ P.append(photo_page("light", "bubbles-urubici-41.jpg", 780, "center 45%", "Bubbl
   "Zion Glamping", "O novo luxo está na natureza.",
   "O mundo está redescobrindo o valor da saúde, do bem-estar, da longevidade e da qualidade de vida. O verdadeiro luxo é viver melhor.", base=V02))
 # 3 dois conceitos
-P.append(photo_page("", "glamping-bolha.jpg", 780, "center 35%", "Bubble transparente com deck e ofurô, em meio à natureza.", REAL,
+P.append(photo_page("", "bubble-banheira-piscina.jpg", 780, "center 55%", "Banheira e piscina vistas de dentro da bubble.", REAL,
   "Glamping + Wellness", "Dois conceitos. Uma oportunidade de investimento.",
   "Diferentes fontes potenciais de receita em um único empreendimento.",
-  tags=["Hospedagem de experiência","Day Spa","Circuitos de bem-estar","Massagens","Retiros e imersões","Experiências privativas"], tsize=54))
+  tags=["Hospedagem de experiência","Day Spa","Circuitos de bem-estar","Massagens","Retiros e imersões","Experiências privativas"], tsize=54, base=FOT))
 # 4 não estamos do zero
-P.append(photo_page("light", "operacao-interior-bubble.jpg", 780, "center 45%", "Por dentro da bubble Zion: cama, mobiliário e vista para a natureza.", REAL,
+P.append(photo_page("light", "bubble-cama-piscina.jpg", 780, "center 62%", "Cama com dossel e piscina ao fundo, dentro da bubble.", REAL,
   "Zion Florianópolis", "Não estamos começando do zero. Estamos expandindo.",
-  "A Zion já opera em Florianópolis com seu conceito de hospedagem imersiva na natureza. A primeira etapa é o Zion Wellness Club, integrando o glamping a um novo espaço dedicado ao wellness. Uma operação existente. Uma nova oportunidade de negócio.", tsize=52))
+  "A Zion já opera em Florianópolis com seu conceito de hospedagem imersiva na natureza. A primeira etapa é o Zion Wellness Club, integrando o glamping a um novo espaço dedicado ao wellness. Uma operação existente. Uma nova oportunidade de negócio.", tsize=52, base=FOT))
+# galeria da operação
+def g(l,t,f,cap,pos="center"): return (f'<div class="ph" style="left:{l}px;top:{t}px;width:476px;height:440px;background-image:url({FOT}/{f});background-position:{pos}"></div>'
+  f'<div class="c2" style="left:{l}px;top:{t+440}px;width:476px;height:60px">{cap}</div>')
+P.append('<section class="pg light"><div class="box" style="top:64px"><div class="ey">A operação em fotos</div><h2 style="margin:14px 0 0;font-size:56px">Bubbles, piscina e natureza.</h2></div>'
+ + g(64,250,"bubble-arco-interior.jpg","Por dentro da bubble: arco, deck e palmeiras ao redor.","center 40%")
+ + g(540,250,"urubici-aerea-floresta.jpg","Bubble com deck e ofurô no meio das araucárias, em Urubici.")
+ + g(64,780,"urubici-banheira-araucarias.jpg","Banheira com vista para as araucárias, em Urubici.","center 55%")
+ + g(540,780,"cesta-flutuante-piscina.jpg","Cesta flutuante na piscina.","center 45%")
+ + '<div class="lbl" style="position:absolute;right:64px;bottom:34px;font-family:A,Arial,sans-serif;font-size:15px;opacity:.65;text-transform:uppercase;letter-spacing:.12em;color:#2a3324">Fotos reais da operação Zion</div></section>')
 # 5 mercado
 P.append(f'<section class="pg sand"><div class="ph" style="left:0;top:0;width:540px;height:620px;background-image:url({IMG}/mercado-yoga.jpg);background-position:center 50%"></div>'
  f'<div class="ph" style="left:540px;top:0;width:540px;height:620px;background-image:url({IMG}/mercado-imersao.jpg);background-position:center 40%"></div>'
@@ -93,9 +103,9 @@ P.append(photo_page("light", "conceito-passarela-noite.jpg", 860, "center 60%", 
   "Um lugar para encontrar, conversar e prolongar a experiência, à noite também. O bem-estar passa por convivência.",
   tags=["Wellness Bar &amp; Lounge","Noite na natureza"], tsize=58))
 # 14 imagine ser sócio
-P.append(photo_page("", "deck.webp", 780, "center 50%", "Bubbles e piscina vistos de cima, em meio ao verde.", REAL,
+P.append(photo_page("", "urubici-interior-amplo.jpg", 780, "center 55%", "Interior amplo da bubble, com banheira, cama e vista para as araucárias.", REAL,
   "Reservado a investidores", "Imagine ser sócio de um lugar onde você também gostaria de estar.",
-  "Estamos selecionando empresários e potenciais investidores que desejam participar do próximo capítulo da Zion. Mais do que investir. Fazer parte.", tsize=52, logo=True, base=STORE))
+  "Estamos selecionando empresários e potenciais investidores que desejam participar do próximo capítulo da Zion. Mais do que investir. Fazer parte.", tsize=52, logo=True, base=FOT))
 # 15 como participar
 P.append('<section class="pg"><img class="lg" src="'+BR+'/zwc-horizontal-creme.png"><div class="box" style="top:150px"><div class="ey">Como participar</div><h2 style="margin:18px 0 44px">Passo a passo, sem compromisso.</h2>'
  + "".join(f'<div class="step"><div class="num">•</div><div><h3>{a}</h3><p>{b}</p></div></div>' for a,b in [
