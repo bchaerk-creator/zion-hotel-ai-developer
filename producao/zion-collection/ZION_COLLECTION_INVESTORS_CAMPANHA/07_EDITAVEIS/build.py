@@ -51,16 +51,17 @@ SCRIPTS = {
                    ('v3_07', 'Se você procura uma oportunidade no setor de hospitalidade, preencha o formulário e conheça nossos projetos de expansão.', 0.0),
                ]),
     'V4': dict(name='V04_toda_grande_historia_comeca_com_uma_visao', voice='fernanda', root=55, mode='lydian', seed=44, mood=1.1,
+               tempos=(1.0,),
                segs=[
                    ('v4_01', 'Toda grande história começa com uma visão.', 1.5),
-                   ('v4_02', 'Há mais de seis anos, a Zion Bubble Glamping iniciou sua trajetória no Brasil, transformando a maneira de viver a natureza através da hospitalidade.', 0.8),
-                   ('v4_03', 'Criamos experiências. Construímos uma marca.', 1.4),
-                   ('v4_04', 'E agora, chegou o momento de escrever um novo capítulo.', 1.4),
+                   ('v4_02', 'Há mais de seis anos, a Zion Bubble Glamping iniciou sua trajetória no Brasil, transformando a maneira de viver a natureza através da hospitalidade.', 0.7),
+                   ('v4_03_orig', 'Criamos experiências. Construímos uma marca. Desenvolvemos nosso conhecimento operacional.', 1.3),
+                   ('v4_04', 'E agora, chegou o momento de escrever um novo capítulo.', 1.3),
                    ('v4_05', 'Através da Zion Collection, estamos expandindo nossas operações de glamping e lançando um novo conceito de negócio.', 0.7),
                    ('v4_06', 'A Zion Wellness Club.', 1.5),
-                   ('v4_07', 'Um universo dedicado ao bem-estar, à exclusividade e à reconexão com a natureza.', 0.9),
+                   ('v4_07', 'Um universo dedicado ao bem-estar, à exclusividade e à reconexão com a natureza.', 0.8),
                    ('v4_08', 'Dois segmentos de negócio. Uma mesma visão de futuro.', 1.5),
-                   ('v4_09', 'Estamos selecionando sócios investidores que desejam crescer conosco, unindo capital à nossa experiência em desenvolvimento e gestão hoteleira.', 0.8),
+                   ('v4_09_orig', 'Para essa nova etapa, estamos selecionando sócios investidores que desejam crescer conosco, unindo capital à nossa experiência em desenvolvimento e gestão hoteleira.', 0.8),
                    ('v4_10', 'Não estamos vendendo hospedagens ou estruturas.', 1.0),
                    ('v4_11', 'Estamos convidando você a fazer parte da nossa expansão.', 1.1),
                    ('v4_12', 'Zion Collection.', 1.2),
@@ -83,7 +84,7 @@ def audio_stage():
             continue
         paths = [SEG + s[0] + '.mp3' for s in sc['segs']]
         pauses = [s[2] for s in sc['segs']]
-        v, spans, total, tempo = A.build_voice(paths, pauses)
+        v, spans, total, tempo = A.build_voice(paths, pauses, start=0.8, tail=1.0, tempos=sc.get('tempos', (0.86, 0.88, 0.90, 0.93, 0.96, 1.0)))
         mix = HERE + f'/audio/{sc["name"]}_mix.wav'
         voice_wav = HERE + f'/audio/{sc["name"]}_voz.wav'
         A.make_mix(v, total, mix, voice_wav, sc['root'], sc['mode'], sc['seed'], sc['mood'])
