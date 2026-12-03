@@ -57,3 +57,19 @@ CFG = {
    spacing=[(130, 3.0, 9), (200, 2.0, 6), (260, 1.6, 4.5), (190, 2.4, 7), (120, 3.5, 11)],
    nature=[], chimes=[dict(u0=.08, u1=.92, div=60, lo=8, hi=24, notes=[74, 78, 81, 83, 86], g=0.07)], vibro=vib(VG_MID, ["D", "Bm", "G", "A", "Em", "Ds"])),
 }
+
+# ---- trilhas extras do ZION FREQUENCY ENGINE (12 universos)
+_b = lambda k: dict(CFG[k])
+CFG["golden_frequency"] = dict(_b("deep_relax"), seed=81, instrument="pluck", chords={k: C[k] for k in ["D", "A", "Bm", "G", "Em"]}, seq=["D", "A", "G", "Bm", "Em", "G", "D", "A"],
+    scale=[62, 66, 69, 71, 74, 78, 81], bell_notes=[62, 69, 74], shimmer_gain=0.03, chimes=[dict(u0=.06, u1=.94, div=70, lo=9, hi=26, notes=[74, 78, 81, 86], g=0.08)])
+CFG["cosmic_breath"] = dict(_b("universe_frequency"), seed=91, breath=True, instrument="bell", shimmer_gain=0.035, air_gain=0.025,
+    chimes=[dict(u0=.1, u1=.9, div=90, lo=14, hi=34, notes=[74, 77, 81], g=0.05)])
+CFG["water_flow"] = dict(_b("zen_frequency"), seed=101, instrument="pluck", chords={k: C[k] for k in ["D", "A", "Bm", "G", "Ds"]}, seq=["D", "Bm", "G", "A", "Ds", "G", "D", "A"],
+    scale=[62, 64, 66, 69, 71, 74, 76], nature=[dict(kind="water", gain=0.8, gate=[(0, .5), (.5, 1.0), (1, .5)], hi=5000), dict(kind="rain", gain=0.25, gate=[(0, 0), (.4, .3), (.7, .5), (1, 0)])],
+    droplets=[dict(u0=.03, u1=.97, gap=(2.5, 8), g=0.14)], chimes=[dict(u0=.1, u1=.9, div=80, lo=10, hi=30, notes=[74, 76, 81], g=0.07)])
+CFG["sacred_geometry"] = dict(_b("pure_frequency"), seed=111, instrument="bell", chords={k: C[k] for k in ["D", "A", "Dpent", "Apent", "Epent"]}, seq=["D", "A", "Dpent", "Apent", "Epent", "A", "D", "Dpent"],
+    scale=[62, 69, 74, 81, 86], spacing=[(140, 4, 12), (200, 3, 9), (260, 2.5, 7), (190, 3, 9), (130, 4, 13)])
+CFG["nebula"] = dict(_b("universe_frequency"), seed=121, instrument="strings", shimmer_gain=0.03, chord_max=90.0)
+CFG["zion_signature"] = dict(_b("aurora_frequency"), seed=131, instrument="piano", breath=True, chords={k: C[k] for k in ["D", "A", "Bm", "G", "Em", "Ds"]}, seq=["D", "G", "A", "Bm", "Em", "Ds", "G", "D"],
+    scale=[62, 64, 66, 69, 71, 74, 78], nature=[dict(kind="water", gain=0.3, gate=[(0, .3), (.5, .6), (1, .3)], hi=3000), dict(kind="wind", gain=0.3, gate=[(0, .4), (1, .4)])],
+    chimes=[dict(u0=.08, u1=.92, div=75, lo=10, hi=28, notes=[74, 78, 81, 86], g=0.07)], shimmer_gain=0.03)
