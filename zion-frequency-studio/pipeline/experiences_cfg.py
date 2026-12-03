@@ -17,7 +17,7 @@ CFG = {
            dict(kind="insects", gain=0.25, gate=[(0, 0), (.8, 0), (.95, .7), (1, .3)])],
    chimes=[dict(u0=.15, u1=.85, div=120, lo=14, hi=35, notes=[74, 76, 81], g=0.08)], vibro=vib(VG_MID, ["D", "G", "A", "Bm", "Em", "Dpent"])),
  "universe_frequency": dict(
-   seed=21, chords={k: C[k] for k in ["Dm", "Bb", "F", "C", "Gm"]}, seq=["Dm", "Bb", "F", "C", "Gm", "Bb", "Dm", "C"], scale=[65, 67, 69, 72, 74, 77, 79, 81], instrument="bell",
+   seed=21, breath=True, chords={k: C[k] for k in ["Dm", "Bb", "F", "C", "Gm"]}, seq=["Dm", "Bb", "F", "C", "Gm", "Bb", "Dm", "C"], scale=[65, 67, 69, 72, 74, 77, 79, 81], instrument="bell",
    intensity=INT, bright=[(0, .5), (.3, .35), (.5, .3), (.8, .4), (1, .45)], bell_notes=[62, 65, 69], shimmer_gain=0.03, shimmer_oct=24, air_band=(200, 1800), air_gain=0.02, chord_max=95.0,
    spacing=[(120, 5, 16), (200, 3.5, 11), (260, 3.0, 9), (180, 4.0, 12), (120, 6.0, 18)],
    nature=[], reverb={"instrumental": dict(rt60=8.0, predelay=0.03, damp=4500, seed=5), "atmosphere": dict(rt60=9.0, predelay=0.04, damp=4000, seed=6),

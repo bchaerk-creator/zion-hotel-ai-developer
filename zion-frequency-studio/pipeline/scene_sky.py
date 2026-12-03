@@ -70,7 +70,8 @@ def orient(cam, yaw, pitch, dome_pitch):
     if cam.kind == "persp":
         cam.right, cam.up, cam.fwd = _rot(np.radians(yaw), np.radians(pitch))
     else:
-        cam.right, cam.up, cam.fwd = _rot(np.radians(yaw * 0.6), np.radians(dome_pitch))
+        import os as _os
+        cam.right, cam.up, cam.fwd = _rot(np.radians(yaw * 0.6), np.radians(float(_os.environ.get('ZFS_DOME_PITCH', dome_pitch))))
     return cam.rays()
 
 def finish(cam, col, exposure=1.0, bl=0.4, thr=0.7, vig=0.22):

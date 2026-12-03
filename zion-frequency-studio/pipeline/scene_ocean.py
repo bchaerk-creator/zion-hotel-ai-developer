@@ -561,6 +561,15 @@ def _rot_cam(yaw, pitch):
     from visual_engine import _rot
     return _rot(np.radians(yaw), np.radians(pitch))
 
+def _dome_pitch(t, D, pitch):
+    """Inclinação do zênite da cúpula por fase: céu/horizonte no começo e no fim; olhar para baixo (recife, fauna) no mergulho.
+    ZFS_DOME_PITCH=<graus> força um valor fixo (calibração)."""
+    import os
+    if os.environ.get('ZFS_DOME_PITCH'):
+        return float(os.environ['ZFS_DOME_PITCH'])
+    u = t / D
+    return float(keyframes([(0, 38), (.15, 36), (.21, -6), (.30, -22), (.62, -22), (.75, -4), (.84, 30), (1, 38)], u)) + 0.3 * pitch
+
 DOME_PITCH = 38.0   # inclinação do zênite da cúpula em relação ao horizonte da cena (parâmetro de calibração)
 
 def render_frame(camobj, t, D, rays_cache=None, grain=True):
@@ -572,7 +581,7 @@ def render_frame(camobj, t, D, rays_cache=None, grain=True):
         camobj.right, camobj.up, camobj.fwd = _rot(np.radians(yaw), np.radians(pitch))
     else:
         from visual_engine import _rot
-        camobj.right, camobj.up, camobj.fwd = _rot(np.radians(yaw * 0.6), np.radians(DOME_PITCH + 0.3 * pitch))
+        camobj.right, camobj.up, camobj.fwd = _rot(np.radians(yaw * 0.6), np.radians(_dome_pitch(t, D, pitch)))
     rays = camobj.rays()
     dx, dy, dz = rays[..., 0], rays[..., 1], rays[..., 2]
     sdir = sun_dir(sun_e, az=8 + 6 * np.sin(t / 300.0))
