@@ -1,0 +1,66 @@
+{
+ "id": "exp_aurora_20min",
+ "nome": "Experiência · Aurora (20 min)",
+ "versao": 1,
+ "runMode": "preset",
+ "universe": "aurora",
+ "track": "trilha_03_aurora_20min",
+ "duration": 1200,
+ "controls": {
+  "intensity": 1,
+  "brightness": 1,
+  "particles": 1,
+  "speed": 0.9,
+  "sensitivity": 1,
+  "contrast": 1,
+  "hue": 0,
+  "sat": 1,
+  "bg": 0.5,
+  "lowStim": false
+ },
+ "colors": null,
+ "stimuli": {
+  "scent": true,
+  "wind": true,
+  "vibration": true,
+  "fragrance": "lavanda"
+ },
+ "timeline": [
+  {
+   "t": 0,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 20,
+    "g": 160,
+    "b": 90,
+    "w": 10,
+    "i": 0.25
+   }
+  },
+  {
+   "t": 500,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 70,
+    "g": 90,
+    "b": 200,
+    "w": 10,
+    "i": 0.35
+   }
+  },
+  {
+   "t": 800,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 150,
+    "g": 70,
+    "b": 200,
+    "w": 10,
+    "i": 0.3
+   }
+  }
+ ]
+}

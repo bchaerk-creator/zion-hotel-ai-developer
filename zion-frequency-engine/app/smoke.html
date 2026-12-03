@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><canvas id=c width=640 height=360></canvas>
+<script src="js/features.js"></script><script src="js/safety.js"></script><script src="js/projection.js"></script><script src="js/shaders.js"></script><script src="js/universes.js"></script><script src="js/engine.js"></script><script src="js/runtime.js"></script>
+<script>window.setup=(mode,w,h,count)=>{const c=document.getElementById('c');c.width=w;c.height=h;window.E=new ZEngine(c,{mode,preserve:true,maxCount:count,adaptive:false});window.R=new ZRuntime(E);return true};
+window.draw=(uni,t,feat)=>{E.setUniverse(uni);E.time=t;E.phase=t*0.5;const p=R.limiter.apply(feat,R.ctl,1/30);for(let i=0;i<30;i++)R.limiter.apply(feat,R.ctl,1/30);E.frame(R.limiter.apply(feat,R.ctl,1/30),0);return E.count()}</script>

@@ -1,0 +1,54 @@
+{
+ "id": "exp_golden_frequency_20min",
+ "nome": "Experiência · Golden Frequency (20 min)",
+ "versao": 1,
+ "runMode": "preset",
+ "universe": "golden_frequency",
+ "track": "trilha_04_golden_frequency_20min",
+ "duration": 1200,
+ "controls": {
+  "intensity": 1,
+  "brightness": 1,
+  "particles": 1,
+  "speed": 0.9,
+  "sensitivity": 1,
+  "contrast": 1,
+  "hue": 0,
+  "sat": 1,
+  "bg": 0.5,
+  "lowStim": false
+ },
+ "colors": null,
+ "stimuli": {
+  "scent": true,
+  "wind": true,
+  "vibration": true,
+  "fragrance": "amadeirado"
+ },
+ "timeline": [
+  {
+   "t": 0,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 255,
+    "g": 190,
+    "b": 110,
+    "w": 10,
+    "i": 0.2
+   }
+  },
+  {
+   "t": 600,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 255,
+    "g": 170,
+    "b": 70,
+    "w": 10,
+    "i": 0.3
+   }
+  }
+ ]
+}

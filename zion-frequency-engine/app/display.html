@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>ZION FREQUENCY · saída</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none}canvas{width:100vw;height:100vh;display:block}#hint{position:fixed;left:12px;bottom:10px;color:#555;font:12px sans-serif;opacity:.0}</style>
+<canvas id="c"></canvas><div id="hint">Clique para tela cheia (F)</div>
+<script src="js/features.js"></script><script src="js/safety.js"></script><script src="js/projection.js"></script><script src="js/shaders.js"></script><script src="js/universes.js"></script><script src="js/engine.js"></script><script src="js/runtime.js"></script>
+<script>
+/* Saída do cliente: SOMENTE a experiência (sem menus nem informações técnicas). Recebe comandos e features do painel (BroadcastChannel) ou roda offline (?offline=1) para render de vídeo. */
+const q = new URLSearchParams(location.search), cv = document.getElementById('c');
+function fit(){ const dpr = Math.min(window.devicePixelRatio || 1, +(q.get('dpr') || 1)); cv.width = q.get('w') ? +q.get('w') : Math.floor(innerWidth * dpr); cv.height = q.get('h') ? +q.get('h') : Math.floor(innerHeight * dpr); }
+fit(); addEventListener('resize', () => { if (!q.get('w')) fit(); });
+const engine = new ZEngine(cv, { mode: q.get('mode') || 'dome', preserve: q.get('offline') === '1', maxCount: +(q.get('count') || 300000), adaptive: q.get('offline') !== '1' });
+const rt = new ZRuntime(engine); window.engine = engine; window.rt = rt;
+engine.setUniverse(q.get('u') || 'ocean_particles');
+if (q.get('bubble')) fetch(q.get('bubble')).then(r => r.json()).then(c => engine.setBubble(c));
+// --- offline determinístico (render de vídeo): features vêm de arquivo, tempo vem do chamador
+window.zionWarm = (feats, dt) => { for (const f of feats) rt.limiter.apply(f, rt.ctl, dt); };
+window.zionOffline = (t, dt, feat, ctl, uni) => { engine.time = t - dt; engine.phase = (t - dt) * 0.95; engine.yaw = (t - dt) * 0.0085; if (uni && ZUniverses.byKey[uni] && ZUniverses.byKey[uni].index !== engine.uni && engine.uniB < 0) engine.setUniverse(uni); if (ctl) rt.setControl(ctl); rt.step(feat, dt); return true; };
+// --- tempo real: o painel manda estado; a saída só desenha
+if (q.get('offline') !== '1') {
+  const bc = new BroadcastChannel('zion-frequency'); let feat = null, last = performance.now(); bc.onmessage = (e) => { const m = e.data; if (m.type === 'features') feat = m.f; else if (m.type === 'control') rt.setControl(m.ctl); else if (m.type === 'universe') rt.setUniverse(m.key, m.fade || 0); else if (m.type === 'mode') engine.setMode(m.mode); else if (m.type === 'bubble') engine.setBubble(m.cfg); else if (m.type === 'cal') engine.cal = m.cal; else if (m.type === 'pause') rt.paused = m.v; else if (m.type === 'stop') { rt.stopped = true; } else if (m.type === 'start') { rt.stopped = false; rt.paused = false; } else if (m.type === 'infinite') { rt.startInfinite(m.opts); } else if (m.type === 'preset') rt.loadPreset(m.preset); else if (m.type === 'safety') rt.limiter.setConfig(m.cfg); else if (m.type === 'video') { let v = document.getElementById('vid'); if (!m.url) { if (v) { v.pause(); v.remove(); } } else { if (!v) { v = document.createElement('video'); v.id = 'vid'; v.muted = true; v.playsInline = true; v.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;object-fit:contain;background:#000'; document.body.appendChild(v); } v.src = m.url; v.play().catch(()=>{}); } } else if (m.type === 'colors') engine.colorOverride = m.colors ? m.colors.map(ZUniverses.hex2rgb) : null; };
+  function loop(now){ const dt = Math.min(0.1, (now - last) / 1000); last = now; const t0 = performance.now(); rt.step(feat, dt); engine.tickPerf(now - t0 > 0 ? (dt * 1000) : 16); requestAnimationFrame(loop); } requestAnimationFrame(loop);
+  addEventListener('keydown', e => { if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.(); }); cv.addEventListener('click', () => document.documentElement.requestFullscreen?.());
+  bc.postMessage({ type: 'display-ready' });
+}
+</script></html>

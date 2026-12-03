@@ -1,0 +1,7 @@
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const root=path.join(__dirname,'..','app');const srv=http.createServer((q,r)=>{let f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html':'application/octet-stream'});r.end(fs.readFileSync(f))}).listen(0);
+(async()=>{const port=srv.address().port;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('console',m=>console.log('[page]',m.text()));p.on('pageerror',e=>console.log('[err]',e.message));
+await p.goto(`http://localhost:${port}/smoke.html`);const mode=process.argv[2]||'standard';const [w,h]=mode==='dome'?[400,400]:[512,288];
+await p.evaluate(([m,w,h,n])=>setup(m,w,h,n),[mode,w,h,60000]);const out=process.argv[3]||'/tmp/smoke';fs.mkdirSync(out,{recursive:true});
+for(let i=0;i<12;i++){const t0=Date.now();const n=await p.evaluate(([i])=>draw(i,40,{sub:.5,bass:.6,mid:.5,high:.3,energy:.6,beat:0,transition:0}),[i]);const png=await p.locator('#c').screenshot();fs.writeFileSync(`${out}/u${String(i).padStart(2,'0')}.png`,png);console.log(i,n,(Date.now()-t0)+'ms')}
+await b.close();srv.close()})();

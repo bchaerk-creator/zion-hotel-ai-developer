@@ -1,0 +1,88 @@
+{
+ "id": "exp_ocean_particles_20min",
+ "nome": "Experiência · Ocean Particles (20 min)",
+ "versao": 1,
+ "runMode": "preset",
+ "universe": "ocean_particles",
+ "track": "trilha_01_ocean_particles_20min",
+ "duration": 1200,
+ "controls": {
+  "intensity": 1,
+  "brightness": 1,
+  "particles": 1,
+  "speed": 0.9,
+  "sensitivity": 1,
+  "contrast": 1,
+  "hue": 0,
+  "sat": 1,
+  "bg": 0.5,
+  "lowStim": false
+ },
+ "colors": null,
+ "stimuli": {
+  "scent": true,
+  "wind": true,
+  "vibration": true,
+  "fragrance": "oceanica"
+ },
+ "timeline": [
+  {
+   "t": 0,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 255,
+    "g": 150,
+    "b": 60,
+    "w": 10,
+    "i": 0.2
+   }
+  },
+  {
+   "t": 180,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 60,
+    "g": 190,
+    "b": 220,
+    "w": 10,
+    "i": 0.35
+   }
+  },
+  {
+   "t": 600,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 0,
+    "g": 90,
+    "b": 170,
+    "w": 10,
+    "i": 0.3
+   }
+  },
+  {
+   "t": 1000,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 255,
+    "g": 170,
+    "b": 90,
+    "w": 10,
+    "i": 0.3
+   }
+  },
+  {
+   "t": 120,
+   "action": "scent",
+   "channel": "scent",
+   "value": {
+    "on": true,
+    "fragrance": "oceanica",
+    "level": 0.3
+   }
+  }
+ ]
+}

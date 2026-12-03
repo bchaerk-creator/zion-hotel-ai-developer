@@ -1,0 +1,66 @@
+{
+ "id": "exp_infinite_universe_20min",
+ "nome": "Experiência · Infinite Universe (20 min)",
+ "versao": 1,
+ "runMode": "preset",
+ "universe": "infinite_universe",
+ "track": "trilha_02_infinite_universe_20min",
+ "duration": 1200,
+ "controls": {
+  "intensity": 1,
+  "brightness": 1,
+  "particles": 1,
+  "speed": 0.9,
+  "sensitivity": 1,
+  "contrast": 1,
+  "hue": 0,
+  "sat": 1,
+  "bg": 0.5,
+  "lowStim": false
+ },
+ "colors": null,
+ "stimuli": {
+  "scent": true,
+  "wind": true,
+  "vibration": true,
+  "fragrance": "sandalo"
+ },
+ "timeline": [
+  {
+   "t": 0,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 40,
+    "g": 50,
+    "b": 150,
+    "w": 10,
+    "i": 0.2
+   }
+  },
+  {
+   "t": 400,
+   "action": "light",
+   "channel": "light",
+   "value": {
+    "r": 110,
+    "g": 60,
+    "b": 200,
+    "w": 10,
+    "i": 0.35
+   }
+  },
+  {
+   "t": 600,
+   "action": "universe",
+   "key": "nebula",
+   "fade": 25
+  },
+  {
+   "t": 900,
+   "action": "universe",
+   "key": "infinite_universe",
+   "fade": 25
+  }
+ ]
+}

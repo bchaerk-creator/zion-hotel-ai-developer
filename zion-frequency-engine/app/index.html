@@ -1,0 +1,46 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>ZION FREQUENCY · Painel</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/zion.css">
+<header><div><h1>ZION FREQUENCY</h1><small>Immersive Sensory Wellness Experience</small></div><div class="row"><span class="badge" id="bPhys">FÍSICO: SIMULAÇÃO</span><span class="badge" id="bFps">— fps</span><span class="badge" id="bPart">— partículas</span><span class="badge" id="bMode">LIVE MUSIC</span></div></header>
+<main>
+<section class="card"><h2>Pré-visualização</h2><div class="preview" id="pv"><canvas id="cv" width="512" height="512"></canvas><video id="pvVideo" class="hide" playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video></div>
+ <div class="row" style="justify-content:space-between"><div class="timer" id="timer">00:00</div><div id="eq" style="width:55%"></div></div>
+ <div class="row"><button class="primary" id="bStart">INICIAR</button><button id="bPause">PAUSAR</button><button id="bResume">RETOMAR</button><button id="bStop">ENCERRAR</button><button class="danger" id="bKill">INTERROMPER EFEITOS</button></div>
+ <div class="row"><label>Saída do cliente</label><button id="bOpen">Abrir tela cheia (2º monitor)</button><span class="note" id="dispState">saída fechada</span></div>
+ <div class="row"><label>Modo de saída</label><select id="outMode"><option value="standard">1 · STANDARD 16:9</option><option value="wide">2 · WIDE IMMERSION</option><option value="dome" selected>3 · FULLDOME 180°</option><option value="multi">4 · MULTI-PROJECTION</option></select>
+  <label style="min-width:auto">Calibração</label><select id="calSel"><option value="0">desligada</option><option value="1">grade lat/long</option><option value="2">círculos</option><option value="3">pontos de referência</option><option value="4">rampa de cinza</option><option value="5">cores</option></select></div>
+ <p class="note">A saída do cliente mostra exclusivamente a experiência (sem menus). Estímulos físicos só são enviados se o servidor estiver com integração física habilitada; por padrão tudo é <b>simulação</b>. Esta experiência de bem-estar não é tratamento médico.</p></section>
+<section class="card"><div class="tabs" id="tabs"></div>
+ <div id="t_sessao"><h2>Sessão</h2>
+  <div class="row"><label>Modo de funcionamento</label><select id="runMode"><option value="live">LIVE MUSIC (música → imagem)</option><option value="preset">PRESET EXPERIENCE</option><option value="infinite">INFINITE GENERATIVE</option><option value="video">VIDEO EXPERIENCE</option><option value="custom">CUSTOM EXPERIENCE</option></select></div>
+  <div class="row"><label>Universo visual</label><div class="chips" id="uniChips"></div></div>
+  <div class="row"><label>Vídeo (modo VIDEO)</label><select id="videoSel"><option value="">— nenhum —</option></select><span class="note">vídeos fulldome pré-renderizados (pasta demos/)</span></div>
+  <div class="row"><label>Música</label><select id="trackSel"><option value="">— sem música (gerativo) —</option></select><input type="file" id="upload" accept=".mp3,.wav,.flac,audio/*"></div>
+  <div class="row"><label></label><span class="note">Músicas próprias: use somente com direitos de exploração comercial. A música importada gera a experiência visual automaticamente.</span></div>
+  <div class="row"><label>Duração</label><select id="durSel"><option value="1200">20 min</option><option value="1800" selected>30 min</option><option value="2700">45 min</option><option value="3600">60 min</option><option value="120">2 min (teste)</option></select>
+   <label style="min-width:auto">Preset</label><select id="presetSel"><option value="">—</option></select><button id="bLoadPreset">Carregar</button></div>
+  <div class="row"><label>Intensidade</label><input type="range" id="c_intensity" min="0" max="1.2" step="0.01" value="1"><span id="v_intensity">1.00</span></div>
+  <div class="row"><label>Aromas</label><label class="toggle"><input type="checkbox" id="optScent"> ativar</label><select id="fragSel"></select><span class="note">sequência independente da música</span></div>
+  <div class="row"><label>Brisa</label><label class="toggle"><input type="checkbox" id="optWind"> ativar</label><label style="min-width:auto">Vibração</label><label class="toggle"><input type="checkbox" id="optVib"> ativar</label></div>
+  <div class="row"><label>Condução</label><label class="toggle"><input type="radio" name="auto" id="autoMode" checked> automático</label><label class="toggle"><input type="radio" name="auto" id="manMode"> manual</label><label class="toggle"><input type="checkbox" id="lowStim"> baixa estimulação</label></div></div>
+ <div id="t_ajustes" class="hide"><h2>Ajustes ao vivo</h2>
+  <div class="row"><label>Brilho</label><input type="range" id="c_brightness" min="0" max="1.5" step="0.01" value="1"></div>
+  <div class="row"><label>Partículas</label><input type="range" id="c_particles" min="0.05" max="1" step="0.01" value="1"></div>
+  <div class="row"><label>Velocidade</label><input type="range" id="c_speed" min="0.1" max="1.5" step="0.01" value="1"></div>
+  <div class="row"><label>Sensib. musical</label><input type="range" id="c_sensitivity" min="0.2" max="2" step="0.01" value="1"></div>
+  <div class="row"><label>Contraste</label><input type="range" id="c_contrast" min="0.6" max="1.4" step="0.01" value="1"></div>
+  <div class="row"><label>Cor (matiz)</label><input type="range" id="c_hue" min="0" max="1" step="0.005" value="0"></div>
+  <div class="row"><label>Saturação</label><input type="range" id="c_sat" min="0" max="1.6" step="0.01" value="1"></div>
+  <div class="row"><label>Fundo</label><input type="range" id="c_bg" min="0" max="1" step="0.01" value="0.55"></div>
+  <div class="row"><label>Volume</label><input type="range" id="c_volume" min="0" max="1" step="0.01" value="0.8"></div>
+  <div class="row"><label>Paleta própria</label><input type="color" id="col0"><input type="color" id="col1"><input type="color" id="col2"><button id="bColors">Aplicar</button><button id="bColorsReset">Padrão</button></div>
+  <p class="note">Limites de segurança (independentes): brilho máx. 80 %, variação de luminância ≤ 10 %/s, pulso de batida ≤ 6 % e filtrado a ≤ 1,2 Hz, velocidade máx. 1,0. Sem estroboscopia.</p></div>
+ <div id="t_editor" class="hide"><h2>Editor de experiências</h2>
+  <div class="row"><label>Nome</label><input type="text" id="edName" value="Minha experiência Zion"></div>
+  <p class="note">Combina música, universo, paleta, controles e a <b>timeline de estímulos</b> (independente da música). “Salvar” grava um preset em <code>app/presets/user/</code>; “Exportar” baixa o arquivo de configuração.</p>
+  <table id="tlTable"><thead><tr><th>t (s)</th><th>ação</th><th>valor</th><th></th></tr></thead><tbody></tbody></table>
+  <div class="row"><input type="number" id="tlT" value="0" style="width:80px"><select id="tlA"><option value="universe">universo</option><option value="light">luz RGBW</option><option value="wind">brisa</option><option value="scent">aroma</option><option value="vibration">vibração</option></select><input type="text" id="tlV" placeholder="ex.: aurora | #1fa8d8 0.4 | 0.3 | cedro | 0.2" style="flex:1"><button id="tlAdd">Adicionar</button></div>
+  <div class="row"><button id="edSave" class="primary">SALVAR</button><button id="edExport">Exportar JSON</button><input type="file" id="edImport" accept=".json"></div></div>
+ <div id="t_proj" class="hide"><h2>Projeção e calibração da Bubble</h2><div id="projForm"></div><div class="row"><button id="pjMulti">Config. 2 projetores (exemplo)</button><button id="pjSave">Exportar config</button><input type="file" id="pjLoad" accept=".json"></div><pre class="note" id="pjInfo"></pre></div>
+ <div id="t_equip" class="hide"><h2>Equipamentos (simulador)</h2><div class="dev"><div>Luz RGBW<div class="swatch" id="dLight"></div><span id="dLightT"></span></div><div>Brisa (aux.)<br><b id="dWind">0</b></div><div>Aroma<br><b id="dScent">—</b></div><div>Vibração<br><b id="dVib">0</b></div></div>
+  <p class="note">Nenhum comando afeta insuflação, pressurização ou ventilação essencial. A segurança física da Bubble é independente deste software.</p><h2 style="margin-top:14px">Registro</h2><table id="logT"><tbody></tbody></table></div>
+</section></main>
+<script src="js/features.js"></script><script src="js/safety.js"></script><script src="js/projection.js"></script><script src="js/shaders.js"></script><script src="js/universes.js"></script><script src="js/engine.js"></script><script src="js/runtime.js"></script><script src="js/audio.js"></script><script src="js/panel.js"></script></html>
