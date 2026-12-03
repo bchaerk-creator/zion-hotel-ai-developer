@@ -19,7 +19,7 @@ Sem maquiagem: o que **funciona (testado)**, o que é **simulação**, o que **d
 | **Servidor de automação**, **simulador**, **guarda** (tetos, opt-in, aromas independentes, bloqueio de ventilação/insuflação, kill, falha → desliga não essenciais, sem retomada) | 8 testes + e2e |
 | **Qualidade adaptativa** (nº de partículas × tempo de quadro) | observada no e2e: preview caiu para ≈ 10 mil partículas em CPU; limite de partículas pelo operador |
 | **Codificadores** OSC 1.0, ArtDMX, MQTT 3.1.1 (CONNECT/PUBLISH) | 3 testes de bytes |
-| **12 trilhas originais** (síntese procedural; 20 e 30 min; WAV + MP3) | ver `audio/` (geração em lote; `qa` em `docs/` quando concluída) |
+| **12 trilhas originais** (síntese procedural própria; versões de 20 e 30 min = 24 arquivos WAV 24-bit/48 kHz + MP3) | `audio/trilhas/` (fora do Git), prévias de 60 s em `audio/previas/`, medições em `docs/QA_TRILHAS.md`: **todas em −23,0 LUFS, pico ≤ −3,6 dBFS**. **Ressalva:** degraus de volume de até ~11 dB em 1 s em Golden, Zen e Water Flow (sinos/gotas em trechos calmos) — **pendente de suavização** e de **escuta humana** (nenhuma trilha foi ouvida) |
 | 4 vídeos de demonstração × 2 modos, gravações de tela | `demos/` |
 
 ## 🧪 Simulado
